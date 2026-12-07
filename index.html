@@ -1879,11 +1879,14 @@
                 </div>
                 <h3 class="text-sm sm:text-base font-bold text-slate-900 leading-snug">${escapeHtml(item.title)}</h3>
               </div>
-              ${item.url ? `
-                <a href="${safeExternalUrl(item.url)}" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" class="px-2.5 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-xs font-semibold text-slate-700 shrink-0">
-                  원문 ↗
-                </a>
-              ` : ''}
+              <div class="flex items-center gap-1.5 shrink-0">
+                ${item.url ? `
+                  <a href="${safeExternalUrl(item.url)}" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" class="px-2.5 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-xs font-semibold text-slate-700">
+                    원문 ↗
+                  </a>
+                ` : ''}
+                <button type="button" data-del-rental="${item.id}" class="px-2 py-1.5 rounded-lg bg-slate-50 hover:bg-rose-50 text-xs font-semibold text-slate-400 hover:text-rose-600" title="이 공고 숨기기/삭제">✕</button>
+              </div>
             </div>
 
             <div class="grid grid-cols-1 sm:grid-cols-12 gap-2 pt-2 border-t border-slate-100">
@@ -2147,6 +2150,15 @@
       });
 
       document.getElementById('rentalListContainer').addEventListener('click', (e) => {
+        const delBtn = e.target.closest('[data-del-rental]');
+        if (delBtn) {
+          const rid = delBtn.dataset.delRental;
+          state.data.rentals = (state.data.rentals || []).filter(r => r.id !== rid);
+          persistState();
+          renderRentals();
+          showToast('해당 공고를 목록에서 삭제했습니다.');
+          return;
+        }
         const lcBtn = e.target.closest('[data-toggle-lifecycle]');
         if (!lcBtn) return;
         const item = state.data.rentals.find(r => r.id === lcBtn.dataset.toggleLifecycle);
@@ -2242,7 +2254,7 @@
             if (Array.isArray(incoming.coopTargets) && incoming.coopTargets.length > 0) state.data.coopTargets = incoming.coopTargets;
             if (Array.isArray(incoming.rentals)) {
               const existingIds = new Set(state.data.rentals.map(r => r.id));
-              incoming.rentals.filter(nr => !/마트잡|martjob/i.test((nr.org || '') + (nr.url || ''))).forEach(nr => {
+              incoming.rentals.filter(nr => !/마트잡|martjob|휴게소/i.test((nr.org || '') + (nr.title || '') + (nr.url || ''))).forEach(nr => {
                 if (!existingIds.has(nr.id)) { if (!nr.disappearedAt && nr.date) nr.disappearedAt = addDaysStr(nr.date, 10); state.data.rentals.unshift(nr); }
               });
             }
@@ -2324,7 +2336,7 @@
             if (Array.isArray(incoming.coopTargets) && incoming.coopTargets.length > 0) state.data.coopTargets = incoming.coopTargets;
             if (Array.isArray(incoming.rentals)) {
               const existingMap = new Map(state.data.rentals.map(r => [r.id, r]));
-              incoming.rentals.filter(nr => !/마트잡|martjob/i.test((nr.org || '') + (nr.url || ''))).forEach(nr => {
+              incoming.rentals.filter(nr => !/마트잡|martjob|휴게소/i.test((nr.org || '') + (nr.title || '') + (nr.url || ''))).forEach(nr => {
                 if (!existingMap.has(nr.id)) state.data.rentals.unshift(nr);
               });
             }
