@@ -1,0 +1,30 @@
+name: Hourly Meat Prices Parser (EKAPE Public API)
+
+on:
+  schedule:
+    - cron: '5 * * * *' # 매시간 5분 실행 (1시간 주기)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  parse-prices:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - name: Run hourly EKAPE public API parser
+        env:
+          EKAPE_API_KEY: ${{ secrets.EKAPE_API_KEY }}
+        run: python scripts/parse_prices.py
+      - name: Commit updated data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/latest.json
+          git diff --staged --quiet || git commit -m "chore: hourly EKAPE price update"
+          git push

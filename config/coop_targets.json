@@ -1,0 +1,23 @@
+[
+  {
+    "id": "c-tjwy",
+    "region": "대전",
+    "name": "대전원예농협 하나로마트",
+    "url": "https://tjwy.nonghyup.com/bbs/tjwy/313/artclList.do?layout=unknown",
+    "isNoticeUrl": true
+  },
+  {
+    "id": "nh-0564",
+    "region": "세종",
+    "name": "세종서부농협",
+    "url": "https://jknacf.nonghyup.com/bbs/jknacf/6947/artclList.do?layout=unknown",
+    "isNoticeUrl": true
+  },
+  {
+    "id": "nh-0566",
+    "region": "세종",
+    "name": "세종중앙농협",
+    "url": "https://sjc.nonghyup.com/sjc/78923/subview.do",
+    "isNoticeUrl": true
+  }
+]

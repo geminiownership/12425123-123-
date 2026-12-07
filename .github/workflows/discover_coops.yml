@@ -1,0 +1,29 @@
+name: Resolve All 950 Nonghyup Notice Board URLs
+
+on:
+  schedule:
+    - cron: '0 21 * * 0' # 매주 월요일 06:00 KST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  resolve-notices:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - name: Convert all 950 Nonghyup homepages to direct 공지사항 URLs
+        run: python scripts/resolve_notice_urls.py
+      - name: Commit resolved notice URLs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add config/all_coops.json data/latest.json
+          git diff --staged --quiet || git commit -m "chore: resolve all Nonghyup notice board URLs"
+          git push

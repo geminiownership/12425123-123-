@@ -1,0 +1,45 @@
+name: Nationwide Butcher Shop Rental Notices Scraper
+
+on:
+  schedule:
+    # 한국시간(KST, UTC+9) 매일 08:00, 12:00, 16:00 = UTC 23:00, 03:00, 07:00
+    - cron: '0 23,3,7 * * *'
+  workflow_dispatch:
+    inputs:
+      history_pages:
+        description: '각 게시판 과거 페이지 역추적 수 (초기 2020년~ 전수 수집 시 10 입력)'
+        required: false
+        default: '5'
+
+permissions:
+  contents: write
+
+jobs:
+  scrape-rentals:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - name: Ensure nationwide coop directory exists
+        run: |
+          if [ ! -f config/all_coops.json ]; then
+            python scripts/discover_all_coops.py
+          fi
+      - name: Run 3-engine nationwide rental scraper
+        env:
+          NAVER_CLIENT_ID: ${{ secrets.NAVER_CLIENT_ID }}
+          NAVER_CLIENT_SECRET: ${{ secrets.NAVER_CLIENT_SECRET }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python scripts/scrape_rentals.py --workers 24 --history-pages "${{ github.event.inputs.history_pages || '3' }}"
+      - name: Commit updated notices
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/latest.json config/all_coops.json
+          git diff --staged --quiet || git commit -m "chore: update nationwide butcher shop rental notices"
+          git push
