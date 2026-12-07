@@ -1,38 +1,6 @@
 {
   "rentals": [
     {
-      "id": "auto-c3d4efdefbcc",
-      "region": "전남",
-      "province": "전라남도",
-      "org": "백양사농협",
-      "title": "백양사농협 하나로마트 수수료매장(정육코너) 입점업체 모집공고",
-      "date": "2026-12-07",
-      "url": "http://www.xn--980bu5rlrdg7fr2x.kr/bbs/board.php?bo_table=notice&wr_id=83",
-      "sourceSiteUrl": "http://www.백양사농협.kr/",
-      "lifecycle": "게시중",
-      "disappearedAt": "2026-12-17",
-      "renewalDue": "",
-      "status": "미확인",
-      "meetingDate": "",
-      "memo": ""
-    },
-    {
-      "id": "auto-6af4600ccbb7",
-      "region": "경기",
-      "province": "경기도",
-      "org": "고삼농협",
-      "title": "「농림축산식품부 대학장학금」모집 안내",
-      "date": "2026-12-07",
-      "url": "https://www.gosam.co.kr/notice/90?page=3",
-      "sourceSiteUrl": "http://www.gosam.co.kr",
-      "lifecycle": "게시중",
-      "disappearedAt": "2026-12-17",
-      "renewalDue": "",
-      "status": "미확인",
-      "meetingDate": "",
-      "memo": ""
-    },
-    {
       "id": "auto-d6c3910c861f",
       "region": "전남",
       "province": "전라남도",
@@ -60,22 +28,6 @@
       "lifecycle": "게시중",
       "disappearedAt": "2026-12-13",
       "renewalDue": "",
-      "status": "미확인",
-      "meetingDate": "",
-      "memo": ""
-    },
-    {
-      "id": "auto-6e577cebbf26",
-      "region": "경기",
-      "province": "경기도",
-      "org": "정남농협",
-      "title": "정남농협 하나로마트 입점업체(수수료매장) 모집공고",
-      "date": "2026-11-25",
-      "url": "https://jeongnam.nonghyupi.com/xe/index.php?mid=m6_1&document_srl=6720",
-      "sourceSiteUrl": "https://jeongnam.nonghyupi.com/xe/?mid=m6_1",
-      "lifecycle": "공고종료/임대중",
-      "disappearedAt": "2026-12-05",
-      "renewalDue": "2027-11-25",
       "status": "미확인",
       "meetingDate": "",
       "memo": ""
@@ -113,6 +65,54 @@
       "memo": ""
     },
     {
+      "id": "auto-6e577cebbf26",
+      "region": "경기",
+      "province": "경기도",
+      "org": "정남농협",
+      "title": "정남농협 하나로마트 입점업체(수수료매장) 모집공고",
+      "date": "2026-11-13",
+      "url": "https://jeongnam.nonghyupi.com/xe/index.php?mid=m6_1&document_srl=6707",
+      "sourceSiteUrl": "https://jeongnam.nonghyupi.com/xe/?mid=m6_1",
+      "lifecycle": "공고종료/임대중",
+      "disappearedAt": "2026-11-23",
+      "renewalDue": "2027-11-13",
+      "status": "미확인",
+      "meetingDate": "",
+      "memo": ""
+    },
+    {
+      "id": "auto-c3d4efdefbcc",
+      "region": "전남",
+      "province": "전라남도",
+      "org": "백양사농협",
+      "title": "백양사농협 하나로마트 수수료매장(정육코너) 입점업체 모집공고",
+      "date": "2026-07-20",
+      "url": "http://www.xn--980bu5rlrdg7fr2x.kr/bbs/board.php?bo_table=notice&wr_id=83",
+      "sourceSiteUrl": "http://www.백양사농협.kr/",
+      "lifecycle": "공고종료/임대중",
+      "disappearedAt": "2026-07-30",
+      "renewalDue": "2027-07-20",
+      "status": "미확인",
+      "meetingDate": "",
+      "memo": ""
+    },
+    {
+      "id": "auto-6af4600ccbb7",
+      "region": "경기",
+      "province": "경기도",
+      "org": "고삼농협",
+      "title": "「농림축산식품부 대학장학금」모집 안내",
+      "date": "2026-06-27",
+      "url": "https://www.gosam.co.kr/notice/90?page=3",
+      "sourceSiteUrl": "http://www.gosam.co.kr",
+      "lifecycle": "공고종료/임대중",
+      "disappearedAt": "2026-07-07",
+      "renewalDue": "2027-06-27",
+      "status": "미확인",
+      "meetingDate": "",
+      "memo": ""
+    },
+    {
       "id": "auto-1bbb000ed023",
       "region": "경남",
       "province": "경상남도",
@@ -130,6 +130,6 @@
     }
   ],
   "totalCoopsScanned": 949,
-  "rentalsUpdatedAt": "2026-12-07 14:49 KST",
-  "updatedAt": "2026-12-07 14:49 KST"
+  "rentalsUpdatedAt": "2026-12-07 15:56 KST",
+  "updatedAt": "2026-12-07 15:56 KST"
 }
