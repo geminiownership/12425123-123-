@@ -9,9 +9,9 @@
       "date": "2026-12-08",
       "url": "https://bydnh.com/bbs/board.php?bo_table=notify&wr_id=326&page=5",
       "sourceSiteUrl": "https://bydnh.com",
-      "lifecycle": "게시중",
-      "disappearedAt": "2026-12-18",
-      "renewalDue": "",
+      "lifecycle": "공고종료/임대중",
+      "disappearedAt": "2026-12-08",
+      "renewalDue": "2027-12-08",
       "status": "미확인",
       "meetingDate": "",
       "memo": ""
@@ -170,7 +170,7 @@
     }
   ],
   "totalCoopsScanned": 949,
-  "rentalsUpdatedAt": "2026-12-08 12:02 KST",
+  "rentalsUpdatedAt": "2026-12-08 17:37 KST",
   "updatedAt": "2026-12-08 15:26 KST",
   "beef": {
     "label": "한우 (소)",
