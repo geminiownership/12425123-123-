@@ -32,12 +32,15 @@ jobs:
           sudo apt-get install -y -qq openvpn
 
       - name: Connect Surfshark South Korea VPN
-        if: ${{ secrets.SURFSHARK_OVPN != '' && secrets.SURFSHARK_USER != '' && secrets.SURFSHARK_PASS != '' }}
         env:
           SURFSHARK_OVPN: ${{ secrets.SURFSHARK_OVPN }}
           SURFSHARK_USER: ${{ secrets.SURFSHARK_USER }}
           SURFSHARK_PASS: ${{ secrets.SURFSHARK_PASS }}
         run: |
+          if [ -z "$SURFSHARK_OVPN" ] || [ -z "$SURFSHARK_USER" ] || [ -z "$SURFSHARK_PASS" ]; then
+            echo "Surfshark secrets not set, skipping VPN."
+            exit 0
+          fi
           printf '%s\n' "$SURFSHARK_OVPN" > /tmp/kr.ovpn
           printf '%s\n%s\n' "$SURFSHARK_USER" "$SURFSHARK_PASS" > /tmp/auth.txt
           chmod 600 /tmp/auth.txt
@@ -51,7 +54,7 @@ jobs:
             fi
             sleep 2
           done
-          curl -s --max-time 5 https://ipinfo.io/country || true
+          echo "Final IP Country: $(curl -s --max-time 5 https://ipinfo.io/country || echo unknown)"
 
       - name: Run Nonghyup 950 sites rental scraper
         env:
