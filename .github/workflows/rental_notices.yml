@@ -1,4 +1,4 @@
-name: Nationwide Butcher Shop Rental Notices Scraper
+name: Nationwide Nonghyup Rental Scraper (Surfshark KR VPN)
 
 on:
   schedule:
@@ -7,39 +7,71 @@ on:
   workflow_dispatch:
     inputs:
       history_pages:
-        description: '각 게시판 과거 페이지 역추적 수 (초기 2020년~ 전수 수집 시 10 입력)'
+        description: '각 농협 공지사항 과거 페이지 역추적 수 (기본 3, 최초 전수 수집 시 10)'
         required: false
-        default: '5'
+        default: '3'
 
 permissions:
   contents: write
 
 jobs:
-  scrape-rentals:
+  scrape-rentals-kr:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - run: pip install -r requirements.txt
-      - name: Ensure nationwide coop directory exists
+
+      - name: Install Python packages & OpenVPN
         run: |
-          if [ ! -f config/all_coops.json ]; then
-            python scripts/discover_all_coops.py
-          fi
-      - name: Run 3-engine nationwide rental scraper
+          pip install -r requirements.txt
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq openvpn
+
+      - name: Connect Surfshark South Korea VPN
+        if: ${{ secrets.SURFSHARK_OVPN != '' && secrets.SURFSHARK_USER != '' && secrets.SURFSHARK_PASS != '' }}
+        env:
+          SURFSHARK_OVPN: ${{ secrets.SURFSHARK_OVPN }}
+          SURFSHARK_USER: ${{ secrets.SURFSHARK_USER }}
+          SURFSHARK_PASS: ${{ secrets.SURFSHARK_PASS }}
+        run: |
+          printf '%s\n' "$SURFSHARK_OVPN" > /tmp/kr.ovpn
+          printf '%s\n%s\n' "$SURFSHARK_USER" "$SURFSHARK_PASS" > /tmp/auth.txt
+          chmod 600 /tmp/auth.txt
+          sudo openvpn --config /tmp/kr.ovpn --auth-user-pass /tmp/auth.txt --daemon --log /tmp/ovpn.log
+          echo "Waiting for Korea VPN tunnel..."
+          for i in $(seq 1 25); do
+            COUNTRY=$(curl -s --max-time 4 https://ipinfo.io/country || true)
+            if [ "$COUNTRY" = "KR" ]; then
+              echo "Connected! Current IP Country: $COUNTRY"
+              break
+            fi
+            sleep 2
+          done
+          curl -s --max-time 5 https://ipinfo.io/country || true
+
+      - name: Run Nonghyup 950 sites rental scraper
         env:
           NAVER_CLIENT_ID: ${{ secrets.NAVER_CLIENT_ID }}
           NAVER_CLIENT_SECRET: ${{ secrets.NAVER_CLIENT_SECRET }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: python scripts/scrape_rentals.py --workers 24 --history-pages "${{ github.event.inputs.history_pages || '3' }}"
-      - name: Commit updated notices
+        run: python scripts/scrape_rentals.py --workers 20 --history-pages "${{ github.event.inputs.history_pages || '3' }}"
+
+      - name: Disconnect Surfshark VPN before git push
+        if: always()
+        run: |
+          sudo pkill openvpn || true
+          rm -f /tmp/auth.txt /tmp/kr.ovpn
+          sleep 2
+
+      - name: Commit and push updated notices
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data/latest.json config/all_coops.json
-          git diff --staged --quiet || git commit -m "chore: update nationwide butcher shop rental notices"
+          git diff --staged --quiet || git commit -m "chore: update Nonghyup rental notices via KR VPN"
           git push
