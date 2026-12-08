@@ -86,6 +86,40 @@
       "memo": ""
     },
     {
+      "id": "auto-c3d4efdefbcc",
+      "region": "전남",
+      "province": "전라남도",
+      "org": "백양사농협",
+      "title": "백양사농협 하나로마트 수수료매장(정육코너) 입점업체 모집공고",
+      "date": "2026-07-20",
+      "foundAt": "2026-12-08",
+      "url": "http://www.xn--980bu5rlrdg7fr2x.kr/bbs/board.php?bo_table=notice&wr_id=83",
+      "sourceSiteUrl": "http://www.백양사농협.kr/",
+      "lifecycle": "공고종료/임대중",
+      "disappearedAt": "2026-07-30",
+      "renewalDue": "2027-07-20",
+      "status": "미확인",
+      "meetingDate": "",
+      "memo": ""
+    },
+    {
+      "id": "auto-6af4600ccbb7",
+      "region": "경기",
+      "province": "경기도",
+      "org": "고삼농협",
+      "title": "「농림축산식품부 대학장학금」모집 안내",
+      "date": "2026-06-27",
+      "foundAt": "2026-12-08",
+      "url": "https://www.gosam.co.kr/notice/90?page=3",
+      "sourceSiteUrl": "http://www.gosam.co.kr",
+      "lifecycle": "공고종료/임대중",
+      "disappearedAt": "2026-07-07",
+      "renewalDue": "2027-06-27",
+      "status": "미확인",
+      "meetingDate": "",
+      "memo": ""
+    },
+    {
       "id": "auto-1bbb000ed023",
       "region": "경남",
       "province": "경상남도",
@@ -104,6 +138,75 @@
     }
   ],
   "totalCoopsScanned": 949,
-  "rentalsUpdatedAt": "2026-12-08 09:39 KST",
-  "updatedAt": "2026-12-08 09:39 KST"
+  "rentalsUpdatedAt": "2026-12-08 09:57 KST",
+  "updatedAt": "2026-12-08 09:57 KST",
+  "beef": {
+    "label": "한우 (소)",
+    "retailCutLabel": "한우 등심 1등급",
+    "dates": [
+      "12-01",
+      "12-02",
+      "12-03",
+      "12-04",
+      "12-07"
+    ],
+    "wholesale": [
+      18997,
+      20859,
+      18952,
+      18515,
+      16036
+    ],
+    "retail": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "marketHeads": [
+      326448,
+      396324,
+      338498,
+      311786,
+      242619
+    ],
+    "regional": []
+  },
+  "pork": {
+    "label": "한돈 (돼지)",
+    "retailCutLabel": "한돈 삼겹살",
+    "dates": [
+      "12-01",
+      "12-02",
+      "12-03",
+      "12-04",
+      "12-07",
+      "12-08"
+    ],
+    "wholesale": [
+      5515,
+      5320,
+      4996,
+      5439,
+      5452,
+      3057
+    ],
+    "retail": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "marketHeads": [
+      6546,
+      6228,
+      3163,
+      6008,
+      6994,
+      3057
+    ]
+  }
 }
