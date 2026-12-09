@@ -26,9 +26,9 @@
       "foundAt": "2026-12-08",
       "url": "https://www.nonghyup.com/ecenter/bid/bidList.do",
       "sourceSiteUrl": "https://www.nonghyup.com/ecenter/bid/bidList.do",
-      "lifecycle": "게시중",
-      "disappearedAt": "2026-12-14",
-      "renewalDue": "",
+      "lifecycle": "공고종료/임대중",
+      "disappearedAt": "2026-12-09",
+      "renewalDue": "2027-12-09",
       "status": "미확인",
       "meetingDate": "",
       "memo": ""
@@ -170,7 +170,7 @@
     }
   ],
   "totalCoopsScanned": 949,
-  "rentalsUpdatedAt": "2026-12-09 04:21 KST",
+  "rentalsUpdatedAt": "2026-12-09 16:30 KST",
   "updatedAt": "2026-12-09 15:17 KST",
   "beef": {
     "label": "한우 (소)",
