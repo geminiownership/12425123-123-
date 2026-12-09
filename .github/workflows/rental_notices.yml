@@ -64,7 +64,7 @@ jobs:
             done
           fi
 
-          python scripts/scrape_rentals.py --workers 20 --history-pages "${{ github.event.inputs.history_pages || '3' }}"
+          python -u scripts/scrape_rentals.py --workers 45 --history-pages "${{ github.event.inputs.history_pages || '3' }}"
 
       - name: Commit and push updated notices
         run: |
