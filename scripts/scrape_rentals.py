@@ -38,7 +38,7 @@ HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/
 
 MEAT_KEYWORDS = ("정육", "축산", "식육", "한우", "한돈", "정육코너", "정육매장", "축산코너", "축산물")
 RENTAL_KEYWORDS = ("수수료매장", "수수료 매장", "임대매장", "임대 매장", "임대", "임차", "입점업체", "입점", "입찰", "모집", "특약매입")
-EXCLUDE_KEYWORDS = ("채용", "기간제근로자", "직원 모집", "사원모집", "인턴", "아르바이트", "파트타이머", "선거", "대의원", "기한의 이익", "기한이익")
+EXCLUDE_KEYWORDS = ("채용", "기간제근로자", "직원 모집", "사원모집", "인턴", "아르바이트", "파트타이머", "선거", "대의원", "기한의 이익", "기한이익", "휴게소")
 CLOSED_HINTS = ("마감", "종료", "선정결과", "낙찰", "개찰결과", "계약완료")
 EXCLUDE_CHUKHYUP = ("축협", "축산농협", "낙농", "양돈", "양계", "우유")
 
@@ -139,20 +139,70 @@ def infer_region(text: str, fallback: str = "전국") -> tuple:
     return fallback, "전국"
 
 
-def extract_date(text: str) -> str:
-    m = re.search(r"(20[12]\d)[.\-/](\d{1,2})[.\-/](\d{1,2})", text)
+def extract_date_from_text(text: str) -> str:
+    if not text:
+        return ""
+    now = datetime.now(KST)
+    # 1) YYYY.MM.DD / YYYY-MM-DD / YYYY/MM/DD
+    m = re.search(r"(20[12]\d)\s*[.\-/년]\s*(\d{1,2})\s*[.\-/월]\s*(\d{1,2})", text)
     if m:
         return f"{m.group(1)}-{int(m.group(2)):02d}-{int(m.group(3)):02d}"
-    return datetime.now(KST).strftime("%Y-%m-%d")
+    # 2) YY.MM.DD (e.g. 26.12.01)
+    m2 = re.search(r"(?<!\d)(2[0-9])[.\-/](\d{1,2})[.\-/](\d{1,2})(?!\d)", text)
+    if m2:
+        return f"20{m2.group(1)}-{int(m2.group(2)):02d}-{int(m2.group(3)):02d}"
+    # 3) MM.DD / MM-DD without year (e.g. 06.15 -> 2026-06-15)
+    m3 = re.search(r"(?<!\d)(0[1-9]|1[0-2])[.\-/](0[1-9]|[12]\d|3[01])(?!\d)", text)
+    if m3:
+        mo, dy = int(m3.group(1)), int(m3.group(2))
+        yr = now.year if (mo, dy) <= (now.month, now.day) else now.year - 1
+        return f"{yr}-{mo:02d}-{dy:02d}"
+    return ""
+
+
+def fetch_post_written_date(post_url: str) -> str:
+    """목록에서 작성일을 못 찾았을 때 게시물 상세 페이지에 들어가 '등록일/작성일'을 직접 추출"""
+    resp = safe_get(post_url, timeout=10)
+    if not resp:
+        return ""
+    resp.encoding = resp.apparent_encoding or "utf-8"
+    soup = BeautifulSoup(resp.text, "lxml")
+    for tag in soup.select("header, nav, footer, .gnb, .lnb, #header, #footer"):
+        tag.decompose()
+    text = soup.get_text(" ", strip=True)
+    # 우선순위 1: '등록일', '작성일', '게시일', 'Date' 바로 뒤의 날짜
+    m_lbl = re.search(r"(?:등록일|작성일|게시일|Date|posted)[^0-9]{0,12}(20[12]\d[.\-/]\d{1,2}[.\-/]\d{1,2})", text, re.IGNORECASE)
+    if m_lbl:
+        return extract_date_from_text(m_lbl.group(1))
+    # 우선순위 2: 본문 상단 800자 내 첫 번째 날짜
+    return extract_date_from_text(text[:800])
+
+
+def extract_date(a_tag, post_url: str = "") -> str:
+    # 1) <tr>, <li>, <article>, <dd> 등 목록 행 전체에서 먼저 검색
+    row_el = a_tag.find_parent(["tr", "li", "article", "dd"]) or (a_tag.parent.parent if a_tag.parent and a_tag.parent.parent else a_tag.parent)
+    row_text = row_el.get_text(" ", strip=True) if row_el else ""
+    d = extract_date_from_text(row_text)
+    if d:
+        return d
+    # 2) 목록에 날짜가 없으면 상세 게시물 페이지에 직접 들어가 작성일 추출
+    if post_url and post_url.startswith("http"):
+        d2 = fetch_post_written_date(post_url)
+        if d2:
+            return d2
+    return ""
 
 
 def infer_lifecycle(title: str, date_str: str) -> tuple:
     now = datetime.now(KST)
+    if not date_str:
+        # 날짜를 끝내 못 찾은 글은 오늘 글로 둔갑시키지 않고 마감/날짜미상 처리
+        return "공고종료/임대중", "", ""
     is_closed = any(h in title for h in CLOSED_HINTS)
     try:
         dt = datetime.strptime(date_str, "%Y-%m-%d").replace(tzinfo=KST)
     except Exception:
-        dt = now
+        return "공고종료/임대중", "", ""
     deadline_dt = dt + timedelta(days=10)
     deadline_str = deadline_dt.strftime("%Y-%m-%d")
     if now.date() > deadline_dt.date():
@@ -189,6 +239,7 @@ def make_notice(org: str, title: str, url: str, fallback_region: str, date_str: 
         "org": org,
         "title": clean_title,
         "date": date_str,
+        "foundAt": datetime.now(KST).strftime("%Y-%m-%d"),
         "url": url,
         "sourceSiteUrl": source_site_url,
         "lifecycle": lifecycle,
@@ -213,9 +264,8 @@ def scan_html_for_notices(html: str, base_url: str, org: str, region: str, sourc
 
         verdict = classify_title(title)
         if verdict == "confirmed" or (verdict == "needs_body_check" and full_url != base_url and verify_post_body_has_meat(full_url)):
-            row_el = a.find_parent("tr") or a.parent
-            parent_text = row_el.get_text(" ", strip=True) if row_el else ""
-            notices.append(make_notice(org, title, full_url, region, extract_date(parent_text), source_site_url))
+            written_date = extract_date(a, full_url)
+            notices.append(make_notice(org, title, full_url, region, written_date, source_site_url))
             continue
 
         # Board discovery: NEVER stop early at 3; score & prioritize exact '공지사항'/'입찰공고' (excluding 선거)
@@ -234,7 +284,7 @@ def scan_html_for_notices(html: str, base_url: str, org: str, region: str, sourc
     if m_site:
         site_id = m_site.group(1)
         for bbs_no in set(re.findall(r"fnctId=bbs,fnctNo=(\d+)", html)):
-            candidate_boards.append((0, f"{origin}/bbs/{site_id}/{bbs_no}/artclList.do?layout=unknown"))
+            candidate_boards.append((0, f"{origin}/bbs/{site_id}/{bbs_no}/artclList.do"))
 
     candidate_boards.sort(key=lambda x: x[0])
     seen_b, ordered_boards = set(), []
@@ -250,33 +300,55 @@ def crawl_single_site(site: dict, history_pages: int = 3) -> tuple:
     org = site["name"]
     region = site.get("region", "전국")
     found = []
+    stat = {
+        "name": org,
+        "region": region,
+        "url": url,
+        "status": "blocked_or_error",
+        "boards_found": 0,
+        "boards_ok": 0,
+        "matched": 0,
+    }
+
     resp = safe_get(url, timeout=12)
-    if not resp:
-        return url, False, found
+    if not resp or "request blocked" in resp.text.lower():
+        return url, False, found, stat
 
     resp.encoding = resp.apparent_encoding or "utf-8"
     main_notices, board_links = scan_html_for_notices(resp.text, resp.url, org, region, url)
     found.extend(main_notices)
+    stat["boards_found"] = len(board_links)
 
+    if not board_links:
+        stat["status"] = "no_board"
+        stat["matched"] = len(found)
+        return url, True, found, stat
+
+    boards_ok = 0
     for b_url in board_links[:3]:
         for p in range(1, history_pages + 1):
             target_u = b_url if p == 1 else (f"{b_url}&page={p}" if "?" in b_url else f"{b_url}?page={p}")
             rb = safe_get(target_u, timeout=10)
-            if not rb:
+            if not rb or "request blocked" in rb.text.lower():
                 break
+            boards_ok += 1
             rb.encoding = rb.apparent_encoding or "utf-8"
             b_notices, sub_boards = scan_html_for_notices(rb.text, rb.url, org, region, url)
             found.extend(b_notices)
-            # If subview.do revealed a direct /bbs/<site>/<no>/artclList.do, crawl page 1 of it too
             if p == 1:
                 for sb in sub_boards[:1]:
                     if "artclList.do" in sb and sb != b_url:
                         rsb = safe_get(sb, timeout=10)
-                        if rsb:
+                        if rsb and "request blocked" not in rsb.text.lower():
+                            boards_ok += 1
                             rsb.encoding = rsb.apparent_encoding or "utf-8"
                             sb_notices, _ = scan_html_for_notices(rsb.text, rsb.url, org, region, url)
                             found.extend(sb_notices)
-    return url, True, found
+
+    stat["boards_ok"] = boards_ok
+    stat["matched"] = len(found)
+    stat["status"] = "ok" if boards_ok > 0 else "board_error"
+    return url, True, found, stat
 
 
 def search_naver_openapi() -> list:
@@ -304,7 +376,10 @@ def search_naver_openapi() -> list:
                     continue
                 verdict = classify_title(title)
                 if verdict == "confirmed" or (verdict == "needs_body_check" and verify_post_body_has_meat(link)):
-                    results.append(make_notice("네이버 전국 웹검색", title, link, "전국", today, "naver"))
+                    if not safe_get(link, timeout=8):
+                        continue
+                    real_d = fetch_post_written_date(link)
+                    results.append(make_notice("네이버 전국 웹검색", title, link, "전국", real_d, "naver"))
         except Exception:
             continue
     return results
@@ -360,15 +435,17 @@ def main():
     print(f"Scanning {len(unique_sites)} Nonghyup sites (축협 제외, history_pages={args.history_pages})...")
 
     data = json.loads(DATA_PATH.read_text(encoding="utf-8")) if DATA_PATH.exists() else {"rentals": []}
-    existing_map = {r["id"]: r for r in data.get("rentals", [])}
+    existing_map = {r["id"]: r for r in data.get("rentals", []) if not any(ex in (r.get("title", "") + r.get("org", "")) for ex in EXCLUDE_KEYWORDS)}
     seen_this_run = set()
     succeeded_sites = set()
     new_items = []
 
+    health_stats = []
     with ThreadPoolExecutor(max_workers=args.workers) as pool:
         futures = [pool.submit(crawl_single_site, s, args.history_pages) for s in unique_sites]
         for fut in as_completed(futures):
-            site_url, ok, items = fut.result()
+            site_url, ok, items, stat = fut.result()
+            health_stats.append(stat)
             if ok:
                 succeeded_sites.add(site_url)
             for item in items:
@@ -376,6 +453,15 @@ def main():
                 if item["id"] not in existing_map:
                     existing_map[item["id"]] = item
                     new_items.append(item)
+                else:
+                    old = existing_map[item["id"]]
+                    if item.get("date") != old.get("date"):
+                        old["date"] = item["date"]
+                        old["disappearedAt"] = item["disappearedAt"]
+                        old["lifecycle"] = item["lifecycle"]
+                        old["renewalDue"] = item["renewalDue"]
+                    if item.get("url") and ("artclView" in item["url"] or "document_srl" in item["url"]):
+                        old["url"] = item["url"]
 
     for item in search_naver_openapi():
         seen_this_run.add(item["id"])
@@ -402,6 +488,38 @@ def main():
 
     DATA_PATH.parent.mkdir(parents=True, exist_ok=True)
     DATA_PATH.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    # 파싱 검증 요약 집계 및 저장 (data/scrape_health.json)
+    ok_list = [s for s in health_stats if s["status"] == "ok"]
+    no_board_list = [s for s in health_stats if s["status"] == "no_board"]
+    board_err_list = [s for s in health_stats if s["status"] == "board_error"]
+    blocked_list = [s for s in health_stats if s["status"] == "blocked_or_error"]
+    total_cnt = len(health_stats) or 1
+
+    health_report = {
+        "checkedAt": data["rentalsUpdatedAt"],
+        "summary": {
+            "total": len(health_stats),
+            "ok": len(ok_list),
+            "ok_rate_pct": round(len(ok_list) * 100 / total_cnt, 1),
+            "no_board": len(no_board_list),
+            "board_error": len(board_err_list),
+            "blocked_or_error": len(blocked_list),
+        },
+        "failed_sites": blocked_list + board_err_list + no_board_list,
+    }
+    health_path = ROOT / "data" / "scrape_health.json"
+    health_path.write_text(json.dumps(health_report, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    print("\n=== [농협 사이트 파싱 검증 결과] ===")
+    print(f"- 전체 대상: {len(health_stats)}개")
+    print(f"- 정상 파싱 성공(ok): {len(ok_list)}개 ({health_report['summary']['ok_rate_pct']}%)")
+    print(f"- 게시판 못 찾음(no_board): {len(no_board_list)}개")
+    print(f"- 게시판 접속 실패(board_error): {len(board_err_list)}개")
+    print(f"- 접속 차단/오류(blocked_or_error): {len(blocked_list)}개")
+    for s in (blocked_list + board_err_list + no_board_list)[:15]:
+        print(f"  * [{s['status']}] {s['region']} {s['name']} -> {s['url']}")
+
     notify_telegram(new_items, newly_closed)
     print(f"Done: {len(new_items)} new, {len(newly_closed)} closed, total={len(all_rentals)}")
 
