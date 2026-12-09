@@ -268,16 +268,18 @@ def scan_html_for_notices(html: str, base_url: str, org: str, region: str, sourc
             notices.append(make_notice(org, title, full_url, region, written_date, source_site_url))
             continue
 
-        # Board discovery: NEVER stop early at 3; score & prioritize exact '공지사항'/'입찰공고' (excluding 선거)
+        # Board discovery: catch 공지사항/입찰/알림/소식 + 농협 CMS 표준 URL 패턴(선거 제외)
         if full_url.startswith("http") and full_url != base_url and "선거" not in title:
             low_u = full_url.lower()
-            if title in ("공지사항", "공지사항/이벤트", "입찰공고"):
+            if title in ("공지사항", "공지사항/이벤트", "입찰공고", "공지/입찰"):
                 candidate_boards.append((0, full_url))
-            elif "공지" in title or "입찰공고" in title:
+            elif any(k in title for k in ("공지", "입찰", "공고")):
                 candidate_boards.append((1, full_url))
-            elif any(h in low_u for h in ("artcllist", "boardlist", "mid=m6_1", "mid=m7_1", "subview.do")):
-                if any(k in title for k in ("알림", "열린마당", "소식", "더보기", "notice")):
+            elif any(h in low_u for h in ("artcllist", "boardlist", "mid=m6_1", "mid=m7_1", "subview.do", "indexsub.do", "/bbs/")):
+                if any(k in title for k in ("알림", "열린마당", "소식", "더보기", "notice", "게시판", "새소식", "홍보", "광장", "커뮤니티")):
                     candidate_boards.append((2, full_url))
+                elif any(h in low_u for h in ("artcllist", "boardlist", "mid=m6_1", "mid=m7_1")):
+                    candidate_boards.append((3, full_url))
 
     # Also detect K2Web hidden bbs number (e.g. fnctId=bbs,fnctNo=15611 on sjc.nonghyup.com)
     m_site = re.match(r"^([a-z0-9\-]+)\.nonghyup\.com$", parsed.netloc.lower())
@@ -293,6 +295,76 @@ def scan_html_for_notices(html: str, base_url: str, org: str, region: str, sourc
             seen_b.add(u)
             ordered_boards.append(u)
     return notices, ordered_boards[:4]
+
+
+def _is_direct_board_url(u: str) -> bool:
+    low = (u or "").lower()
+    return any(h in low for h in ("artcllist.do", "boardlist.do", "mid=m6_1", "mid=m7_1", "subview.do", "/bbs/", "notice"))
+
+
+def follow_client_redirects(resp, max_hops: int = 2):
+    """농협 루트 홈페이지의 JS(location.href) / meta refresh / frame 리다이렉트를 최대 2회 따라감."""
+    cur = resp
+    for _ in range(max_hops):
+        if not cur or not cur.text:
+            break
+        cur.encoding = cur.apparent_encoding or "utf-8"
+        html = cur.text
+        # 이미 링크가 충분히 많은 본 페이지면 중단
+        if html.lower().count("<a ") >= 15:
+            break
+        target = None
+        m_meta = re.search(r'<meta[^>]+http-equiv=["\']?refresh["\']?[^>]+url=([^"\'>\s]+)', html, re.I)
+        if m_meta:
+            target = m_meta.group(1).strip()
+        if not target:
+            m_js = re.search(r'(?:window\.|top\.|self\.)?location(?:\.href|\.replace)?\s*(?:=|\()\s*["\']([^"\']+)["\']', html, re.I)
+            if m_js:
+                target = m_js.group(1).strip()
+        if not target:
+            m_fr = re.search(r'<(?:i?frame)[^>]+src=["\']([^"\']+)["\']', html, re.I)
+            if m_fr:
+                target = m_fr.group(1).strip()
+        if not target or target.startswith("#") or target.lower().startswith("javascript:"):
+            break
+        next_url = urljoin(cur.url, target)
+        if next_url == cur.url:
+            break
+        nxt = safe_get(next_url, timeout=12)
+        if not nxt or "request blocked" in nxt.text.lower():
+            break
+        cur = nxt
+    return cur
+
+
+def resolve_nonghyup_entry(resp, orig_url: str):
+    """루트 도메인에서 링크를 못 찾았을 때 농협 표준 메인/공지 진입 주소를 자동 탐색."""
+    cur = follow_client_redirects(resp)
+    if cur and cur.text and cur.text.lower().count("<a ") >= 10:
+        return cur
+    parsed = urlparse(orig_url)
+    host = parsed.netloc.lower()
+    probes = []
+    m_nh = re.match(r"^([a-z0-9\-]+)\.nonghyup\.com$", host)
+    if m_nh:
+        sid = m_nh.group(1)
+        probes = [
+            f"https://{host}/{sid}/index.do",
+            f"https://{host}/user/indexMain.do?siteId={sid}",
+        ]
+    elif host.endswith(".nonghyupi.com"):
+        probes = [
+            f"{parsed.scheme}://{host}/xe/?mid=m6_1",
+            f"{parsed.scheme}://{host}/xe/?mid=m7_1",
+            f"{parsed.scheme}://{host}/xe/",
+        ]
+    for p_url in probes:
+        r2 = safe_get(p_url, timeout=10)
+        if r2 and "request blocked" not in r2.text.lower():
+            r2.encoding = r2.apparent_encoding or "utf-8"
+            if r2.text.lower().count("<a ") >= 8:
+                return r2
+    return cur
 
 
 def crawl_single_site(site: dict, history_pages: int = 3) -> tuple:
@@ -314,13 +386,22 @@ def crawl_single_site(site: dict, history_pages: int = 3) -> tuple:
     if not resp or "request blocked" in resp.text.lower():
         return url, False, found, stat
 
+    resp = resolve_nonghyup_entry(resp, url)
     resp.encoding = resp.apparent_encoding or "utf-8"
     main_notices, board_links = scan_html_for_notices(resp.text, resp.url, org, region, url)
     found.extend(main_notices)
     stat["boards_found"] = len(board_links)
+    if board_links:
+        stat["discovered_board_url"] = board_links[0]
 
+    # 이미 공지사항/게시판 직통 주소로 접속된 경우(예: mid=m6_1, artclList.do 등) 정상 파싱(ok) 처리
     if not board_links:
-        stat["status"] = "no_board"
+        if _is_direct_board_url(resp.url) or _is_direct_board_url(url):
+            stat["boards_ok"] = 1
+            stat["status"] = "ok"
+            stat["discovered_board_url"] = resp.url
+        else:
+            stat["status"] = "no_board"
         stat["matched"] = len(found)
         return url, True, found, stat
 
@@ -510,6 +591,28 @@ def main():
     }
     health_path = ROOT / "data" / "scrape_health.json"
     health_path.write_text(json.dumps(health_report, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    # 새로 찾은 공지사항 게시판 주소를 config/all_coops.json에 자동 저장 (다음 실행부터 직통 접속)
+    discovered_map = {
+        s["url"]: s["discovered_board_url"]
+        for s in health_stats
+        if s.get("status") == "ok" and s.get("discovered_board_url") and s["discovered_board_url"] != s["url"]
+    }
+    if discovered_map and ALL_COOPS_PATH.exists():
+        try:
+            coops_list = json.loads(ALL_COOPS_PATH.read_text(encoding="utf-8"))
+            upgraded = 0
+            for c in coops_list:
+                old_u = c.get("url", "")
+                if old_u in discovered_map and not _is_direct_board_url(old_u):
+                    c["url"] = discovered_map[old_u]
+                    c["isNoticeUrl"] = True
+                    upgraded += 1
+            if upgraded > 0:
+                ALL_COOPS_PATH.write_text(json.dumps(coops_list, ensure_ascii=False, indent=2), encoding="utf-8")
+                print(f"[AUTO-UPGRADE] config/all_coops.json 공지사항 직통 주소 {upgraded}개 자동 저장 완료")
+        except Exception as exc:
+            print(f"[WARN] all_coops.json 자동 저장 실패: {exc}")
 
     print("\n=== [농협 사이트 파싱 검증 결과] ===")
     print(f"- 전체 대상: {len(health_stats)}개")
