@@ -55,19 +55,20 @@ NAVER_QUERIES = [
 ]
 
 
-def safe_get(url: str, timeout: int = 12):
-    """http:// 접속 실패 시 https:// 로 자동 재시도"""
+def safe_get(url: str, timeout: int = 6):
+    """http:// 접속 실패 시 https:// 로 자동 재시도 (빠른 4초 연결/6초 응답 제한)"""
     px = os.getenv("KR_PROXY_URL", "").strip()
     proxies = {"http": px, "https": px} if px else None
+    to = (min(4, timeout), timeout)
     try:
-        r = requests.get(url, headers=HEADERS, timeout=timeout, allow_redirects=True, proxies=proxies)
+        r = requests.get(url, headers=HEADERS, timeout=to, allow_redirects=True, proxies=proxies)
         if r.ok:
             return r
     except Exception:
         pass
     if url.startswith("http://"):
         try:
-            r = requests.get("https://" + url[7:], headers=HEADERS, timeout=timeout, allow_redirects=True, proxies=proxies)
+            r = requests.get("https://" + url[7:], headers=HEADERS, timeout=to, allow_redirects=True, proxies=proxies)
             if r.ok:
                 return r
         except Exception:
@@ -359,7 +360,7 @@ def resolve_nonghyup_entry(resp, orig_url: str):
             f"{parsed.scheme}://{host}/xe/",
         ]
     for p_url in probes:
-        r2 = safe_get(p_url, timeout=10)
+        r2 = safe_get(p_url, timeout=6)
         if r2 and "request blocked" not in r2.text.lower():
             r2.encoding = r2.apparent_encoding or "utf-8"
             if r2.text.lower().count("<a ") >= 8:
@@ -382,7 +383,7 @@ def crawl_single_site(site: dict, history_pages: int = 3) -> tuple:
         "matched": 0,
     }
 
-    resp = safe_get(url, timeout=12)
+    resp = safe_get(url, timeout=6)
     if not resp or "request blocked" in resp.text.lower():
         return url, False, found, stat
 
@@ -406,10 +407,10 @@ def crawl_single_site(site: dict, history_pages: int = 3) -> tuple:
         return url, True, found, stat
 
     boards_ok = 0
-    for b_url in board_links[:3]:
+    for b_url in board_links[:2]:
         for p in range(1, history_pages + 1):
             target_u = b_url if p == 1 else (f"{b_url}&page={p}" if "?" in b_url else f"{b_url}?page={p}")
-            rb = safe_get(target_u, timeout=10)
+            rb = safe_get(target_u, timeout=6)
             if not rb or "request blocked" in rb.text.lower():
                 break
             boards_ok += 1
@@ -419,7 +420,7 @@ def crawl_single_site(site: dict, history_pages: int = 3) -> tuple:
             if p == 1:
                 for sb in sub_boards[:1]:
                     if "artclList.do" in sb and sb != b_url:
-                        rsb = safe_get(sb, timeout=10)
+                        rsb = safe_get(sb, timeout=6)
                         if rsb and "request blocked" not in rsb.text.lower():
                             boards_ok += 1
                             rsb.encoding = rsb.apparent_encoding or "utf-8"
@@ -522,11 +523,16 @@ def main():
     new_items = []
 
     health_stats = []
+    done_cnt = 0
     with ThreadPoolExecutor(max_workers=args.workers) as pool:
         futures = [pool.submit(crawl_single_site, s, args.history_pages) for s in unique_sites]
         for fut in as_completed(futures):
             site_url, ok, items, stat = fut.result()
             health_stats.append(stat)
+            done_cnt += 1
+            if done_cnt % 100 == 0 or done_cnt == len(unique_sites):
+                ok_so_far = sum(1 for x in health_stats if x["status"] == "ok")
+                print(f"[진행] {done_cnt}/{len(unique_sites)} 완료 (게시판 파싱 성공 {ok_so_far}개)", flush=True)
             if ok:
                 succeeded_sites.add(site_url)
             for item in items:
