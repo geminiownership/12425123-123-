@@ -280,7 +280,7 @@ def main():
     data["updatedAt"] = now.strftime("%Y-%m-%d %H:%M KST")
 
     # 이전 버그(제주축협 16,000~19,000원대, 돼지 등외 포함)로 오염된 기존 수치 자동 정리
-    sanitize_series(data["beef"], min_w=19500, max_w=42000, min_r=60000, max_r=220000)
+    sanitize_series(data["beef"], min_w=12000, max_w=42000, min_r=60000, max_r=220000)
     sanitize_series(data["pork"], min_w=4200, max_w=10000, min_r=15000, max_r=60000)
 
     updated_days = 0
@@ -294,7 +294,7 @@ def main():
         try:
             beef_auct = fetch_ekape_auction_day(
                 EKAPE_CATTLE_AUCT_URL, api_key, ymd,
-                {"breedCd": "1", "qgradeYn": "N", "defectIncludeYn": "N"},
+                {"breedCd": "024001", "qgradeYn": "N", "defectIncludeYn": "N"},
                 min_valid=19500, max_valid=42000, is_beef=True,
             )
             beef_ret = fetch_ekape_retail_day(api_key, ymd, "4301", 60000, 220000)
