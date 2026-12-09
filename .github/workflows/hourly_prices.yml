@@ -1,4 +1,4 @@
-name: Hourly Meat Prices Parser (EKAPE Public API)
+name: Hourly Meat Prices Parser (EKAPE Official + KR VPN)
 
 on:
   schedule:
@@ -11,16 +11,48 @@ permissions:
 jobs:
   parse-prices:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - run: pip install -r requirements.txt
-      - name: Run hourly EKAPE public API parser
+      - name: Install Python packages & OpenVPN
+        run: |
+          pip install -r requirements.txt
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq openvpn
+      - name: Connect Surfshark KR VPN (if configured) and parse EKAPE prices
         env:
           EKAPE_API_KEY: ${{ secrets.EKAPE_API_KEY }}
-        run: python scripts/parse_prices.py
+          SURFSHARK_OVPN: ${{ secrets.SURFSHARK_OVPN }}
+          SURFSHARK_USER: ${{ secrets.SURFSHARK_USER }}
+          SURFSHARK_PASS: ${{ secrets.SURFSHARK_PASS }}
+        run: |
+          cleanup() {
+            sudo pkill openvpn || true
+            rm -f /tmp/auth.txt /tmp/kr.ovpn
+            sleep 2
+          }
+          trap cleanup EXIT
+
+          if [ -n "$SURFSHARK_OVPN" ] && [ -n "$SURFSHARK_USER" ] && [ -n "$SURFSHARK_PASS" ]; then
+            printf '%s\n' "$SURFSHARK_OVPN" > /tmp/kr.ovpn
+            printf '%s\n%s\n' "$SURFSHARK_USER" "$SURFSHARK_PASS" > /tmp/auth.txt
+            chmod 600 /tmp/auth.txt
+            sudo openvpn --config /tmp/kr.ovpn --auth-user-pass /tmp/auth.txt --daemon --log /tmp/ovpn.log </dev/null >/dev/null 2>&1
+            echo "Waiting for Korea VPN tunnel..."
+            for i in $(seq 1 20); do
+              COUNTRY=$(curl -s --max-time 4 https://ipinfo.io/country || true)
+              if [ "$COUNTRY" = "KR" ]; then
+                echo "Connected! Current IP Country: $COUNTRY"
+                break
+              fi
+              sleep 2
+            done
+          fi
+
+          python scripts/parse_prices.py
       - name: Commit updated data
         run: |
           git config user.name "github-actions[bot]"
