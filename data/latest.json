@@ -1,22 +1,6 @@
 {
   "rentals": [
     {
-      "id": "auto-1c33b6e54ea5",
-      "region": "경북",
-      "province": "경상북도",
-      "org": "북영덕농협",
-      "title": "(긴급)북영덕농협 축산지점 환경개선공사 입찰 공고",
-      "date": "2026-12-08",
-      "url": "https://bydnh.com/bbs/board.php?bo_table=notify&wr_id=326&page=5",
-      "sourceSiteUrl": "https://bydnh.com",
-      "lifecycle": "공고종료/임대중",
-      "disappearedAt": "2026-12-08",
-      "renewalDue": "2027-12-08",
-      "status": "미확인",
-      "meetingDate": "",
-      "memo": ""
-    },
-    {
       "id": "auto-d6c3910c861f",
       "region": "전남",
       "province": "전라남도",
@@ -153,6 +137,23 @@
       "memo": ""
     },
     {
+      "id": "auto-a1853e05f6ef",
+      "region": "경북",
+      "province": "경상북도",
+      "org": "용암농협",
+      "title": "용암참한우 약정사육농가 모집합니다",
+      "date": "2025-12-11",
+      "foundAt": "2026-12-09",
+      "url": "http://www.yongamnonghyup.co.kr/index.php?mid=notice&PHPSESSID=4f54d2eb8930b6ea1993f46c9feddd8a&page=6&document_srl=1156&PHPSESSID=4f54d2eb8930b6ea1993f46c9feddd8a",
+      "sourceSiteUrl": "http://www.yongamnonghyup.co.kr/",
+      "lifecycle": "공고종료/임대중",
+      "disappearedAt": "2025-12-21",
+      "renewalDue": "2026-12-11",
+      "status": "미확인",
+      "meetingDate": "",
+      "memo": ""
+    },
+    {
       "id": "auto-6e92cc002a1f",
       "region": "세종",
       "province": "세종특별자치시",
@@ -167,10 +168,60 @@
       "status": "미확인",
       "meetingDate": "",
       "memo": ""
+    },
+    {
+      "id": "auto-1c33b6e54ea5",
+      "region": "경북",
+      "province": "경상북도",
+      "org": "북영덕농협",
+      "title": "(긴급)북영덕농협 축산지점 환경개선공사 입찰 공고",
+      "date": "2023-10-30",
+      "url": "https://bydnh.com/bbs/board.php?bo_table=notify&wr_id=326&page=5",
+      "sourceSiteUrl": "https://bydnh.com",
+      "lifecycle": "공고종료/임대중",
+      "disappearedAt": "2023-11-09",
+      "renewalDue": "2024-10-29",
+      "status": "미확인",
+      "meetingDate": "",
+      "memo": ""
+    },
+    {
+      "id": "auto-7d789ec96ea3",
+      "region": "경북",
+      "province": "경상북도",
+      "org": "북영덕농협",
+      "title": "북영덕농협 축산지점 환경개선 설계 및 시공 일괄공사 입찰 공고",
+      "date": "2023-06-01",
+      "foundAt": "2026-12-09",
+      "url": "https://bydnh.com/bbs/board.php?bo_table=notify&wr_id=317&page=6",
+      "sourceSiteUrl": "https://bydnh.com",
+      "lifecycle": "공고종료/임대중",
+      "disappearedAt": "2023-06-11",
+      "renewalDue": "2024-05-31",
+      "status": "미확인",
+      "meetingDate": "",
+      "memo": ""
+    },
+    {
+      "id": "auto-77e80acbee85",
+      "region": "세종",
+      "province": "세종특별자치시",
+      "org": "세종서부농협",
+      "title": "공고 제 2020-8호 한우부산물 입찰공고",
+      "date": "2020-08-06",
+      "foundAt": "2026-12-09",
+      "url": "https://jknacf.nonghyup.com/bbs/jknacf/6947/857403/artclView.do",
+      "sourceSiteUrl": "https://jknacf.nonghyup.com/bbs/jknacf/6947/artclList.do?layout=unknown",
+      "lifecycle": "공고종료/임대중",
+      "disappearedAt": "2020-08-16",
+      "renewalDue": "2021-08-06",
+      "status": "미확인",
+      "meetingDate": "",
+      "memo": ""
     }
   ],
   "totalCoopsScanned": 949,
-  "rentalsUpdatedAt": "2026-12-09 16:30 KST",
+  "rentalsUpdatedAt": "2026-12-09 20:36 KST",
   "updatedAt": "2026-12-09 15:17 KST",
   "beef": {
     "label": "한우 (소)",
