@@ -2610,22 +2610,36 @@
             if (incoming.beef) {
               const prevRegional = state.data.beef.regional || DEFAULT_DATA.beef.regional;
               const prevRetail = state.data.beef.retail || DEFAULT_DATA.beef.retail;
-              const hasIncomingRetail = Array.isArray(incoming.beef.retail) && incoming.beef.retail.some(v => v !== null && v > 0);
-              state.data.beef = {
-                ...state.data.beef,
-                ...incoming.beef,
-                regional: (Array.isArray(incoming.beef.regional) && incoming.beef.regional.length > 0) ? incoming.beef.regional : prevRegional,
-                retail: hasIncomingRetail ? incoming.beef.retail : prevRetail
-              };
+              const cleanedW = Array.isArray(incoming.beef.wholesale)
+                ? incoming.beef.wholesale.map(v => (v !== null && v >= 18000 && v <= 42000) ? v : null)
+                : [];
+              const hasValidBeefW = cleanedW.some(v => v !== null);
+              const hasIncomingRetail = Array.isArray(incoming.beef.retail) && incoming.beef.retail.some(v => v !== null && v >= 60000);
+              if (hasValidBeefW) {
+                state.data.beef = {
+                  ...state.data.beef,
+                  ...incoming.beef,
+                  wholesale: cleanedW,
+                  regional: (Array.isArray(incoming.beef.regional) && incoming.beef.regional.length > 0) ? incoming.beef.regional : prevRegional,
+                  retail: hasIncomingRetail ? incoming.beef.retail : prevRetail
+                };
+              }
             }
             if (incoming.pork) {
               const prevRetail = state.data.pork.retail || DEFAULT_DATA.pork.retail;
-              const hasIncomingRetail = Array.isArray(incoming.pork.retail) && incoming.pork.retail.some(v => v !== null && v > 0);
-              state.data.pork = {
-                ...state.data.pork,
-                ...incoming.pork,
-                retail: hasIncomingRetail ? incoming.pork.retail : prevRetail
-              };
+              const cleanedW = Array.isArray(incoming.pork.wholesale)
+                ? incoming.pork.wholesale.map(v => (v !== null && v >= 4200 && v <= 10000) ? v : null)
+                : [];
+              const hasValidPorkW = cleanedW.some(v => v !== null);
+              const hasIncomingRetail = Array.isArray(incoming.pork.retail) && incoming.pork.retail.some(v => v !== null && v >= 15000);
+              if (hasValidPorkW) {
+                state.data.pork = {
+                  ...state.data.pork,
+                  ...incoming.pork,
+                  wholesale: cleanedW,
+                  retail: hasIncomingRetail ? incoming.pork.retail : prevRetail
+                };
+              }
             }
             if (incoming.supplySignals) state.data.supplySignals = incoming.supplySignals;
             if (incoming.packagingPrices) state.data.packagingPrices = incoming.packagingPrices;
@@ -2712,22 +2726,36 @@
             if (incoming.beef) {
               const prevRegional = state.data.beef.regional || DEFAULT_DATA.beef.regional;
               const prevRetail = state.data.beef.retail || DEFAULT_DATA.beef.retail;
-              const hasIncomingRetail = Array.isArray(incoming.beef.retail) && incoming.beef.retail.some(v => v !== null && v > 0);
-              state.data.beef = {
-                ...state.data.beef,
-                ...incoming.beef,
-                regional: (Array.isArray(incoming.beef.regional) && incoming.beef.regional.length > 0) ? incoming.beef.regional : prevRegional,
-                retail: hasIncomingRetail ? incoming.beef.retail : prevRetail
-              };
+              const cleanedW = Array.isArray(incoming.beef.wholesale)
+                ? incoming.beef.wholesale.map(v => (v !== null && v >= 18000 && v <= 42000) ? v : null)
+                : [];
+              const hasValidBeefW = cleanedW.some(v => v !== null);
+              const hasIncomingRetail = Array.isArray(incoming.beef.retail) && incoming.beef.retail.some(v => v !== null && v >= 60000);
+              if (hasValidBeefW) {
+                state.data.beef = {
+                  ...state.data.beef,
+                  ...incoming.beef,
+                  wholesale: cleanedW,
+                  regional: (Array.isArray(incoming.beef.regional) && incoming.beef.regional.length > 0) ? incoming.beef.regional : prevRegional,
+                  retail: hasIncomingRetail ? incoming.beef.retail : prevRetail
+                };
+              }
             }
             if (incoming.pork) {
               const prevRetail = state.data.pork.retail || DEFAULT_DATA.pork.retail;
-              const hasIncomingRetail = Array.isArray(incoming.pork.retail) && incoming.pork.retail.some(v => v !== null && v > 0);
-              state.data.pork = {
-                ...state.data.pork,
-                ...incoming.pork,
-                retail: hasIncomingRetail ? incoming.pork.retail : prevRetail
-              };
+              const cleanedW = Array.isArray(incoming.pork.wholesale)
+                ? incoming.pork.wholesale.map(v => (v !== null && v >= 4200 && v <= 10000) ? v : null)
+                : [];
+              const hasValidPorkW = cleanedW.some(v => v !== null);
+              const hasIncomingRetail = Array.isArray(incoming.pork.retail) && incoming.pork.retail.some(v => v !== null && v >= 15000);
+              if (hasValidPorkW) {
+                state.data.pork = {
+                  ...state.data.pork,
+                  ...incoming.pork,
+                  wholesale: cleanedW,
+                  retail: hasIncomingRetail ? incoming.pork.retail : prevRetail
+                };
+              }
             }
             if (incoming.supplySignals) state.data.supplySignals = incoming.supplySignals;
             if (incoming.packagingPrices) state.data.packagingPrices = incoming.packagingPrices;
