@@ -1,10 +1,12 @@
 """
-1시간 단위 소·돼지 매입단가(도매 경락가) · 소비자가 · 식육포장가격 · 수급상황 신호등 파서
-- 1차(최우선): 축산물품질평가원 축산유통정보 메인(ekapepia.com) 공식 기준값 파싱
-- 2차(보조/추이): 공공데이터포털 OpenAPI (EKAPE_API_KEY)
-  * 핵심 수정: 한우 경락가는 제주축협(c_1101Amt)이 아닌 전국 전체 평균(CTotAmt, CTotCnt)만 사용
-  * defectIncludeYn=N (결함·등외 제외), 한우 품종(judgeBreedNm=한우) 필터
-  * 기존 latest.json에 남아 있던 오류 수치(한우 < 18,000원, 돼지 < 4,200원) 자동 정리
+1시간 단위 소·돼지 매입단가(도매 경락가) · 소비자가 · 권역별 경락가 파서
+- 출처: 축산물품질평가원 공공데이터포털 OpenAPI (EKAPE_API_KEY) + ekapepia.com 보조
+- 핵심 수정 사항:
+  1) CTotAmt/CTotCnt(전국 전체 평균)를 float-safe로 파싱 ("23524.0" 형태도 정상 처리)
+  2) "결함,등외 제외" / "등외제외" / "제주제외" 요약 행을 실수로 버리지 않고 최우선 선택
+  3) judgeSexNm='전체'(성별 합계) & judgeBreedNm='한우' 행 최우선 선택
+  4) 권역별(수도권 CCityAmt, 중부권 CCenterAmt, 영남권 CEastAmt, 호남권 CWestAmt, 전국 CTotAmt) 자동 갱신
+  5) 이전 오류 수치(한우 < 19,500원, 돼지 < 4,200원) 자동 정리
 """
 import json
 import os
@@ -24,7 +26,6 @@ EKAPE_CATTLE_AUCT_URL = "http://data.ekape.or.kr/openapi-data/service/user/grade
 EKAPE_PIG_AUCT_URLS = [
     "http://data.ekape.or.kr/openapi-data/service/user/grade/auct/pigGrade",
     "http://data.ekape.or.kr/openapi-data/service/user/grade/auct/pig",
-    "http://data.ekape.or.kr/openapi-data/service/user/grade/auct/pigJejuGrade",
 ]
 EKAPE_RETAIL_URL = "http://data.ekape.or.kr/openapi-data/service/user/grade/retailPrice"
 
@@ -67,7 +68,7 @@ def load_existing() -> dict:
 
 
 def sanitize_series(series: dict, min_w: int, max_w: int, min_r: int, max_r: int):
-    """이전 파서 버그(제주축협 c_1101Amt ~16,000원, 돼지 등외 ~3,000원 등)로 오염된 수치 제거."""
+    """이전 파서 버그(제주축협 c_1101Amt 16,000~19,000원대, 돼지 등외 포함 등)로 오염된 수치 제거."""
     dates = series.get("dates") or []
     ws = series.get("wholesale") or [None] * len(dates)
     rs = series.get("retail") or [None] * len(dates)
@@ -92,106 +93,73 @@ def sanitize_series(series: dict, min_w: int, max_w: int, min_r: int, max_r: int
     series["marketHeads"] = clean_h
 
 
-def _to_int(s: str):
-    if not s:
+def _parse_num(val: str):
+    if not val:
         return None
-    cleaned = re.sub(r"[^\d]", "", s)
-    return int(cleaned) if cleaned else None
-
-
-def scrape_ekapepia_main() -> dict:
-    """축산물품질평가원 메인(ekapepia.com/home/homeIndex.do)에서 공식 경락가/소비자가/포장가 추출."""
-    result = {}
+    cleaned = val.replace(",", "").strip()
     try:
-        resp = requests.get(EKAPE_HOME_URL, headers=HEADERS, timeout=15)
-        if not resp.ok:
-            print(f"[EKAPE HOME] HTTP {resp.status_code}")
-            return result
-        text = BeautifulSoup(resp.text, "html.parser").get_text(" ", strip=True)
-        text = re.sub(r"\s+", " ", text)
-
-        m_bw = re.search(r"한우\s*경락가격.{0,30}?([\d,]{5,6})\s*원/kg", text)
-        if m_bw:
-            v = _to_int(m_bw.group(1))
-            if v and 18000 <= v <= 42000:
-                result["beef_wholesale"] = v
-
-        m_pw = re.search(r"돼지\s*경락가격.{0,30}?([\d,]{4,5})\s*원/kg", text)
-        if m_pw:
-            v = _to_int(m_pw.group(1))
-            if v and 4200 <= v <= 10000:
-                result["pork_wholesale"] = v
-
-        m_br = re.search(r"한우\s*소비자가.{0,30}?([\d,]{4,6})\s*원/100g", text)
-        if m_br:
-            v = _to_int(m_br.group(1))
-            if v and 7000 <= v <= 25000:
-                result["beef_retail_kg"] = v * 10
-
-        m_pr = re.search(r"돼지\s*소비자가.{0,30}?([\d,]{3,5})\s*원/100g", text)
-        if m_pr:
-            v = _to_int(m_pr.group(1))
-            if v and 1500 <= v <= 6000:
-                result["pork_retail_kg"] = v * 10
-
-        m_dt = re.search(r"(\d{2})년\s*(\d{1,2})월\s*(\d{1,2})일\s*출처\s*:\s*축산물품질평가원", text)
-        if m_dt:
-            result["short_date"] = f"{int(m_dt.group(2)):02d}-{int(m_dt.group(3)):02d}"
-
-        pack = {}
-        m_pb = re.search(
-            r"식육포장\s*가격.{0,60}?한우.{0,40}?([\d,]{5,6})\s*원/kg\s*전월\s*대비\s*([↑↓▲▼+-]?)\s*([\d.]+%)\s*([+-]?[\d,]+).{0,40}?(\d{2}년\s*\d{1,2}월\s*기준)",
-            text,
-        )
-        if m_pb:
-            sign = -1 if m_pb.group(2) in ("↓", "▼", "-") or m_pb.group(4).startswith("-") else 1
-            amt = (_to_int(m_pb.group(4)) or 0) * sign
-            pack["beef"] = {
-                "title": "한우",
-                "cut": "1등급 등심 평균",
-                "price": _to_int(m_pb.group(1)),
-                "unit": "원/kg",
-                "changeLabel": "전월 대비",
-                "changePct": m_pb.group(3),
-                "changeAmt": amt,
-                "baseDate": m_pb.group(5),
-            }
-        m_pp = re.search(
-            r"식육포장\s*가격.{0,220}?돼지.{0,40}?([\d,]{5,6})\s*원/kg\s*전주\s*대비\s*([↑↓▲▼+-]?)\s*([\d.]+%)\s*([+-]?[\d,]+).{0,40}?(\d{2}년\s*\d{1,2}주차\s*기준)",
-            text,
-        )
-        if m_pp:
-            sign = -1 if m_pp.group(2) in ("↓", "▼", "-") or m_pp.group(4).startswith("-") else 1
-            amt = (_to_int(m_pp.group(4)) or 0) * sign
-            pack["pork"] = {
-                "title": "돼지",
-                "cut": "삼겹살",
-                "price": _to_int(m_pp.group(1)),
-                "unit": "원/kg",
-                "changeLabel": "전주 대비",
-                "changePct": m_pp.group(3),
-                "changeAmt": amt,
-                "baseDate": m_pp.group(5),
-            }
-        if pack:
-            result["packagingPrices"] = pack
-
-        print(f"[EKAPE HOME] parsed={result}")
-    except Exception as exc:
-        print(f"[EKAPE HOME WARN] {exc}")
-    return result
+        n = float(cleaned)
+        return round(n) if n > 0 else None
+    except ValueError:
+        return None
 
 
 def _first_int_ci(item, preferred_tags):
-    """대소문자 무시 태그 매칭 (CTotAmt, cTotAmt 등 전국 전체 평균 태그 최우선)."""
+    """대소문자 무시 태그 매칭 + 소수점 문자열('23524.0') 안전 변환."""
     tag_map = {(c.tag or "").lower(): (c.text or "").strip() for c in item}
     for tag in preferred_tags:
         val = tag_map.get(tag.lower())
-        if val:
-            cleaned = val.replace(",", "").strip()
-            if cleaned.isdigit() and int(cleaned) > 0:
-                return int(cleaned)
+        n = _parse_num(val)
+        if n is not None:
+            return n
     return None
+
+
+def _is_excluded_bad_grade(label: str) -> bool:
+    """'등외제외', '결함제외', '제주제외'처럼 '제외'가 붙은 요약 행은 정상(False), 순수 '등외'/'결함'/'제주' 행만 제외(True)."""
+    if not label:
+        return False
+    if "제외" in label:
+        return False
+    return any(bad in label for bad in ("등외", "결함", "제주"))
+
+
+def _score_row(item, is_beef: bool, heads: int) -> int:
+    """전국(결함·등외·제주 제외) 공식 대표 요약 행에 최고 점수 부여."""
+    grade_nm = (item.findtext("gradeNm") or "").strip()
+    sex_nm = (item.findtext("judgeSexNm") or "").strip()
+    skin_nm = (item.findtext("skinNm") or "").strip()
+    score = 0
+
+    if "제외" in grade_nm:
+        score += 100
+    if grade_nm in ("전체", "합계", "평균", "계", "소계") or any(k in grade_nm for k in ("전체", "합계", "평균")):
+        score += 80
+    if sex_nm in ("전체", "합계", "계", ""):
+        score += 40
+    if not is_beef and ("탕박" in skin_nm or "전체" in skin_nm or skin_nm == ""):
+        score += 25
+    # 경락두수가 많은 전국 집계 행 우선
+    score += min(heads // 100, 30)
+    return score
+
+
+def extract_cattle_regional(item) -> list:
+    """auct/cattle 대표 행에서 권역별(수도권/중부권/영남권/호남권/전국 평균) 경락가·두수 추출."""
+    mapping = [
+        ("수도권", "CCityAmt", "CCityCnt"),
+        ("중부권", "CCenterAmt", "CCenterCnt"),
+        ("영남권", "CEastAmt", "CEastCnt"),
+        ("호남권", "CWestAmt", "CWestCnt"),
+        ("전국 평균", "CTotAmt", "CTotCnt"),
+    ]
+    rows = []
+    for label, amt_tag, cnt_tag in mapping:
+        amt = _first_int_ci(item, (amt_tag,))
+        cnt = _first_int_ci(item, (cnt_tag,)) or 0
+        if amt and amt >= 15000:
+            rows.append({"region": label, "avgPrice": amt, "heads": cnt})
+    return rows
 
 
 def fetch_ekape_auction_day(endpoint: str, api_key: str, ymd: str, extra_params: dict, min_valid: int, max_valid: int, is_beef: bool = True):
@@ -206,35 +174,46 @@ def fetch_ekape_auction_day(endpoint: str, api_key: str, ymd: str, extra_params:
     if not items:
         return None
 
-    # 주의: c_1101Amt는 '제주축협' 개별 도매시장 가격! 반드시 CTotAmt(전국 전체 평균)를 최우선 사용!
-    price_tags = ("CTotAmt", "cTotAmt", "totAmt", "avgAmt", "auctAmt", "cattleAmt", "pigAmt", "costAmt")
+    # 돼지는 제주 제외 전국 평균 태그(CExJejuAmt 등)가 있으면 최우선, 그 다음 CTotAmt
+    price_tags = (
+        ("CTotAmt", "cTotAmt", "totAmt", "avgAmt", "auctAmt", "cattleAmt", "costAmt")
+        if is_beef
+        else ("CExJejuAmt", "cExJejuAmt", "exJejuAmt", "CTotAmt", "cTotAmt", "totAmt", "avgAmt", "auctAmt", "pigAmt", "costAmt")
+    )
     cnt_tags = ("CTotCnt", "cTotCnt", "totCnt", "auctCnt", "cattleCnt", "pigCnt")
 
-    weighted_sum = 0
-    weighted_cnt = 0
+    candidates = []
     for item in items:
         breed_nm = (item.findtext("judgeBreedNm") or "").strip()
-        if is_beef and breed_nm and "한우" not in breed_nm:
+        if is_beef and breed_nm and "한우" not in breed_nm and breed_nm not in ("전체", "계"):
             continue
-        grade_nm = (item.findtext("gradeNm") or item.findtext("skinNm") or "").strip()
-        if any(bad in grade_nm for bad in ("등외", "결함", "제주")):
+        grade_nm = (item.findtext("gradeNm") or "").strip()
+        skin_nm = (item.findtext("skinNm") or "").strip()
+        if _is_excluded_bad_grade(grade_nm) or _is_excluded_bad_grade(skin_nm):
             continue
 
         p = _first_int_ci(item, price_tags)
         h = _first_int_ci(item, cnt_tags) or 0
         if p and min_valid <= p <= max_valid:
-            if any(k in grade_nm for k in ("전체", "합계", "평균", "계")) or (is_beef and h >= 500):
-                return {"avg_price": p, "total_heads": h if h > 0 else None}
-            weight = h if h > 0 else 1
-            weighted_sum += p * weight
-            weighted_cnt += weight
+            sc = _score_row(item, is_beef, h)
+            candidates.append((sc, h, p, item, grade_nm, (item.findtext("judgeSexNm") or "").strip(), skin_nm))
 
-    if weighted_cnt > 0:
-        return {"avg_price": round(weighted_sum / weighted_cnt), "total_heads": weighted_cnt}
+    if candidates:
+        candidates.sort(key=lambda x: (x[0], x[1]), reverse=True)
+        sc, h, p, best_item, gnm, snm, sknm = candidates[0]
+        res = {
+            "avg_price": p,
+            "total_heads": h if h > 0 else None,
+            "meta": f"grade={gnm or '-'}, sex={snm or '-'}, skin={sknm or '-'}, heads={h}",
+        }
+        if is_beef:
+            reg = extract_cattle_regional(best_item)
+            if reg:
+                res["regional"] = reg
+        return res
 
-    # 디버그용: 유효값을 못 찾으면 첫 item의 태그와 값 출력
     sample = {c.tag: (c.text or "").strip() for c in items[0]}
-    print(f"[API DEBUG] {endpoint} ({ymd}) no valid nationwide price. sample_keys={list(sample.keys())[:15]}")
+    print(f"[API DEBUG] {endpoint} ({ymd}) no valid price. CTotAmt={sample.get('CTotAmt')} gradeNm={sample.get('gradeNm')} breed={sample.get('judgeBreedNm')}")
     return None
 
 
@@ -292,96 +271,75 @@ def upsert_point(series: dict, short_date: str, wholesale=None, retail=None, hea
 def main():
     load_dotenv()
     now = datetime.now(KST)
+    api_key = os.getenv("EKAPE_API_KEY", "").strip()
+    if not api_key or "여기에" in api_key:
+        print("[SKIP] EKAPE_API_KEY가 설정되지 않아 시세 수집을 건너뜁니다.")
+        return
+
     data = load_existing()
     data["updatedAt"] = now.strftime("%Y-%m-%d %H:%M KST")
 
-    # 기존 latest.json에 남아 있던 오염 수치(제주축협 16,000원대, 돼지 3,000원대) 즉시 정리!
-    sanitize_series(data["beef"], min_w=18000, max_w=42000, min_r=60000, max_r=220000)
+    # 이전 버그(제주축협 16,000~19,000원대, 돼지 등외 포함)로 오염된 기존 수치 자동 정리
+    sanitize_series(data["beef"], min_w=19500, max_w=42000, min_r=60000, max_r=220000)
     sanitize_series(data["pork"], min_w=4200, max_w=10000, min_r=15000, max_r=60000)
 
     updated_days = 0
+    latest_regional = None
 
-    # 1. 축산물품질평가원 공식 메인 페이지 파싱
-    home_data = scrape_ekapepia_main()
-    if home_data:
-        sd = home_data.get("short_date") or now.strftime("%m-%d")
-        if home_data.get("beef_wholesale") or home_data.get("beef_retail_kg"):
-            upsert_point(
-                data["beef"], sd,
-                wholesale=home_data.get("beef_wholesale"),
-                retail=home_data.get("beef_retail_kg"),
+    for offset in range(7, -1, -1):
+        target_dt = now - timedelta(days=offset)
+        ymd = target_dt.strftime("%Y%m%d")
+        short_date = target_dt.strftime("%m-%d")
+
+        try:
+            beef_auct = fetch_ekape_auction_day(
+                EKAPE_CATTLE_AUCT_URL, api_key, ymd,
+                {"breedCd": "1", "qgradeYn": "N", "defectIncludeYn": "N"},
+                min_valid=19500, max_valid=42000, is_beef=True,
             )
-            updated_days += 1
-        if home_data.get("pork_wholesale") or home_data.get("pork_retail_kg"):
-            upsert_point(
-                data["pork"], sd,
-                wholesale=home_data.get("pork_wholesale"),
-                retail=home_data.get("pork_retail_kg"),
-            )
-            updated_days += 1
-        if home_data.get("packagingPrices"):
-            existing_pack = data.get("packagingPrices") or {}
-            existing_pack.update(home_data["packagingPrices"])
-            data["packagingPrices"] = existing_pack
-
-    # 2. 공공데이터포털 OpenAPI 보조 수집 (CTotAmt 전국 전체 평균만 추출)
-    api_key = os.getenv("EKAPE_API_KEY", "").strip()
-    if api_key and "여기에" not in api_key:
-        for offset in range(7, -1, -1):
-            target_dt = now - timedelta(days=offset)
-            ymd = target_dt.strftime("%Y%m%d")
-            short_date = target_dt.strftime("%m-%d")
-
-            skip_beef_w = (home_data.get("short_date") == short_date and home_data.get("beef_wholesale"))
-            skip_pork_w = (home_data.get("short_date") == short_date and home_data.get("pork_wholesale"))
-
-            try:
-                beef_auct = None if skip_beef_w else fetch_ekape_auction_day(
-                    EKAPE_CATTLE_AUCT_URL, api_key, ymd,
-                    {"breedCd": "1", "qgradeYn": "N", "defectIncludeYn": "N"},
-                    min_valid=18000, max_valid=42000, is_beef=True,
+            beef_ret = fetch_ekape_retail_day(api_key, ymd, "4301", 60000, 220000)
+            if beef_auct or beef_ret:
+                upsert_point(
+                    data["beef"], short_date,
+                    wholesale=beef_auct["avg_price"] if beef_auct else None,
+                    retail=beef_ret,
+                    heads=beef_auct["total_heads"] if beef_auct else None,
                 )
-                beef_ret = fetch_ekape_retail_day(api_key, ymd, "4301", 60000, 220000)
-                if beef_auct or beef_ret:
-                    upsert_point(
-                        data["beef"], short_date,
-                        wholesale=beef_auct["avg_price"] if beef_auct else None,
-                        retail=beef_ret,
-                        heads=beef_auct["total_heads"] if beef_auct else None,
-                    )
-                    updated_days += 1
-                    print(f"[한우 {short_date}] 전국경락={beef_auct['avg_price'] if beef_auct else '-'}원/kg")
-            except Exception as exc:
-                print(f"[WARN] Beef {ymd} error: {exc}")
+                if beef_auct and beef_auct.get("regional"):
+                    latest_regional = beef_auct["regional"]
+                updated_days += 1
+                print(f"[한우 {short_date}] 전국경락={beef_auct['avg_price'] if beef_auct else '-'}원/kg ({beef_auct['meta'] if beef_auct else ''})")
+        except Exception as exc:
+            print(f"[WARN] Beef {ymd} error: {exc}")
 
-            try:
-                pork_auct = None
-                if not skip_pork_w:
-                    for _purl in EKAPE_PIG_AUCT_URLS:
-                        try:
-                            pork_auct = fetch_ekape_auction_day(
-                                _purl, api_key, ymd, {"skinYn": "Y"},
-                                min_valid=4200, max_valid=10000, is_beef=False,
-                            )
-                            if pork_auct:
-                                break
-                        except Exception:
-                            continue
-                pork_ret = fetch_ekape_retail_day(api_key, ymd, "4304", 15000, 60000)
-                if pork_auct or pork_ret:
-                    upsert_point(
-                        data["pork"], short_date,
-                        wholesale=pork_auct["avg_price"] if pork_auct else None,
-                        retail=pork_ret,
-                        heads=pork_auct["total_heads"] if pork_auct else None,
+        try:
+            pork_auct = None
+            for _purl in EKAPE_PIG_AUCT_URLS:
+                try:
+                    pork_auct = fetch_ekape_auction_day(
+                        _purl, api_key, ymd, {"skinYn": "Y"},
+                        min_valid=4200, max_valid=10000, is_beef=False,
                     )
-                    updated_days += 1
-                    print(f"[한돈 {short_date}] 전국경락={pork_auct['avg_price'] if pork_auct else '-'}원/kg")
-            except Exception as exc:
-                print(f"[WARN] Pork {ymd} error: {exc}")
+                    if pork_auct:
+                        break
+                except Exception:
+                    continue
+            pork_ret = fetch_ekape_retail_day(api_key, ymd, "4304", 15000, 60000)
+            if pork_auct or pork_ret:
+                upsert_point(
+                    data["pork"], short_date,
+                    wholesale=pork_auct["avg_price"] if pork_auct else None,
+                    retail=pork_ret,
+                    heads=pork_auct["total_heads"] if pork_auct else None,
+                )
+                updated_days += 1
+                print(f"[한돈 {short_date}] 전국경락={pork_auct['avg_price'] if pork_auct else '-'}원/kg ({pork_auct['meta'] if pork_auct else ''})")
+        except Exception as exc:
+            print(f"[WARN] Pork {ymd} error: {exc}")
 
-    # 빈 regional 키로 프론트엔드 권역별 표를 덮어쓰지 않도록 제거
-    if isinstance(data.get("beef"), dict) and not data["beef"].get("regional"):
+    if latest_regional:
+        data["beef"]["regional"] = latest_regional
+    elif isinstance(data.get("beef"), dict) and not data["beef"].get("regional"):
         data["beef"].pop("regional", None)
 
     if not data["beef"].get("dates"):
