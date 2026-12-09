@@ -73,7 +73,7 @@
     "id": "c-nhbid",
     "region": "전국",
     "name": "농협중앙회 통합 입찰공고",
-    "url": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+    "url": "https://www.nonghyup.com/ecenter/notice/noticeList.do",
     "isNoticeUrl": true
   },
   {
@@ -87,91 +87,106 @@
     "id": "nh-0162",
     "region": "대전",
     "name": "기성농협",
-    "url": "http://kisung.nonghyup.com"
+    "url": "https://kisung.nonghyup.com/kisung/43016/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0183",
     "region": "대전",
     "name": "남대전농협",
-    "url": "http://namdaejeon.nonghyup.com"
+    "url": "https://namdaejeon.nonghyup.com/namdaejeon/69839/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0298",
     "region": "대전",
     "name": "동대전농협",
-    "url": "http://podo.nonghyup.com"
+    "url": "https://podo.nonghyup.com/podo/62149/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0425",
     "region": "대전",
     "name": "북대전농협",
-    "url": "http://ndj.nonghyup.com"
+    "url": "https://ndj.nonghyup.com/ndj/43713/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0453",
     "region": "대전",
     "name": "산내농협",
-    "url": "http://sannaenh.nonghyup.com"
+    "url": "https://sannaenh.nonghyup.com/sannaenh/58429/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0499",
     "region": "대전",
     "name": "서대전농협",
-    "url": "http://sdj.nonghyup.com"
+    "url": "https://sdj.nonghyup.com/sdj/60158/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0504",
     "region": "대전",
     "name": "서부농협",
-    "url": "http://daejeonseobu.nonghyup.com"
+    "url": "https://daejeonseobu.nonghyup.com/daejeonseobu/50253/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0609",
     "region": "대전",
     "name": "신탄진농협",
-    "url": "http://sintanjin.nonghyup.com"
+    "url": "https://sintanjin.nonghyup.com/sintanjin/60434/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0762",
     "region": "대전",
     "name": "유성농협",
-    "url": "http://yuseong.nonghyup.com"
+    "url": "https://yuseong.nonghyup.com/yuseong/41194/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0896",
     "region": "대전",
     "name": "진잠농협",
-    "url": "http://jinjam.nonghyup.com"
+    "url": "https://jinjam.nonghyup.com/jinjam/46445/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0964",
     "region": "대전",
     "name": "탄동농협",
-    "url": "http://tandong.nonghyup.com"
+    "url": "https://tandong.nonghyup.com/tandong/67476/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-1068",
     "region": "대전",
     "name": "회덕농협",
-    "url": "http://hoedeok.nonghyup.com"
+    "url": "https://hoedeok.nonghyup.com/user/indexSub.do?codyMenuSeq=699461809&siteId=hoedeok",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0196",
     "region": "세종",
     "name": "남세종농협",
-    "url": "http://namsejong.nonghyup.com"
+    "url": "https://sejonggangnam.nonghyup.com/sejonggangnam/72335/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0310",
     "region": "세종",
     "name": "동세종농협",
-    "url": "http://dongsejong.nonghyup.com"
+    "url": "https://dongsejong.nonghyup.com/dongsejong/69162/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0563",
     "region": "세종",
     "name": "세종동부농협",
-    "url": "http://seojongdb.nonghyup.com"
+    "url": "https://sejongbugang.nonghyup.com/sejongbugang/45693/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0565",
@@ -183,79 +198,92 @@
     "id": "nh-0858",
     "region": "세종",
     "name": "조치원농협",
-    "url": "http://jochiwon.nonghyup.com"
+    "url": "https://jochiwon.nonghyup.com/jochiwon/67244/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0027",
     "region": "전남",
     "name": "강진남부농협",
-    "url": "http://kjnb.nonghyup.com"
+    "url": "https://kjnb.nonghyup.com/kjnb/66424/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0028",
     "region": "전남",
     "name": "강진농협",
-    "url": "http://kangjin.nonghyup.com"
+    "url": "https://kangjin.nonghyup.com/kangjin/98895/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0030",
     "region": "전남",
     "name": "강진한들농협",
-    "url": "http://handeul.nonghyup.com"
+    "url": "https://handeul.nonghyup.com/handeul/66525/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0037",
     "region": "전남",
     "name": "거금도농협",
-    "url": "http://geogeumdo.nonghyup.com"
+    "url": "https://geogeumdo.nonghyup.com/user/indexSub.do?codyMenuSeq=4271541&siteId=geogeumdo",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0054",
     "region": "전남",
     "name": "계곡농협",
-    "url": "http://gyegok.nonghyup.com"
+    "url": "https://gyegok.nonghyup.com/gyegok/81843/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0068",
     "region": "전남",
     "name": "고서농협",
-    "url": "http://goseo.nonghyup.com"
+    "url": "https://goseo.nonghyup.com/goseo/96431/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0078",
     "region": "전남",
     "name": "고흥농협",
-    "url": "http://goheung.nonghyup.com"
+    "url": "https://goheung.nonghyup.com/goheung/75761/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0080",
     "region": "전남",
     "name": "곡성농협",
-    "url": "http://gokseongnh.nonghyup.com"
+    "url": "https://gokseongnh.nonghyup.com/gokseongnh/73772/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0087",
     "region": "전남",
     "name": "공산농협",
-    "url": "http://njgsnh.nonghyup.com"
+    "url": "https://njgsnh.nonghyup.com/njgsnh/66871/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0092",
     "region": "전남",
     "name": "관산농협",
-    "url": "http://gwansannh.nonghyup.com"
+    "url": "https://jhgwansan.nonghyup.com/jhgwansan/81911/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0098",
     "region": "전남",
     "name": "광양농협",
-    "url": "http://www.광양농협.kr"
+    "url": "http://www.xn--hc0b28fgtv1rp.kr/bbs/board1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0099",
     "region": "전남",
     "name": "광양동부농협",
-    "url": "http://jinwol.nonghyupi.com"
+    "url": "https://garak.nonghyupi.com/xe/index.php?mid=m6_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0100",
@@ -267,121 +295,141 @@
     "id": "nh-0113",
     "region": "전남",
     "name": "구례농협",
-    "url": "http://gurye.nonghyup.com"
+    "url": "https://gurye.nonghyup.com/gurye/82047/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0132",
     "region": "전남",
     "name": "군서농협",
-    "url": "http://gunseo.nonghyup.com"
+    "url": "https://gunseo.nonghyup.com/gunseo/71692/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0138",
     "region": "전남",
     "name": "굴비골농협",
-    "url": "http://gulbigol.nonghyup.com"
+    "url": "https://gulbigol.nonghyup.com/gulbigol/34271/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0152",
     "region": "전남",
     "name": "금성농협",
-    "url": "http://kkk.nonghyup.com"
+    "url": "https://kkk.nonghyup.com/kkk/43106/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0157",
     "region": "전남",
     "name": "금정농협",
-    "url": "http://kjnh.nonghyup.com"
+    "url": "https://kjnh.nonghyup.com/kjnh/78653/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0158",
     "region": "전남",
     "name": "금천농협",
-    "url": "http://kc.nonghyup.com"
+    "url": "https://kc.nonghyup.com/kc/65101/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0176",
     "region": "전남",
     "name": "나비골농협",
-    "url": "http://nabigol.nonghyup.com"
+    "url": "https://nabigol.nonghyup.com/nabigol/69768/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0178",
     "region": "전남",
     "name": "나주배원예농협",
-    "url": "http://najupear.nonghyup.com"
+    "url": "https://najupear.nonghyup.com/najupear/84396/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0187",
     "region": "전남",
     "name": "남면농협",
-    "url": "http://nanonh.nonghyup.com"
+    "url": "https://nanonh.nonghyup.com/nanonh/43580/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0197",
     "region": "전남",
     "name": "남신안농협",
-    "url": "http://namsinan.nonghyup.com"
+    "url": "https://namsinan.nonghyup.com/namsinan/86116/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0215",
     "region": "전남",
     "name": "남평농협",
-    "url": "http://np.nonghyup.com"
+    "url": "https://np.nonghyup.com/np/42209/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0227",
     "region": "전남",
     "name": "노안농협",
-    "url": "http://noan.nonghyup.com"
+    "url": "https://noan.nonghyup.com/noan/75113/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0228",
     "region": "전남",
     "name": "노화농협",
-    "url": "http://nohwa.nonghyup.com"
+    "url": "https://nohwa.nonghyup.com/nohwa/56193/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0229",
     "region": "전남",
     "name": "녹동농협",
-    "url": "http://nokdong.nonghyup.com"
+    "url": "https://nokdong.nonghyup.com/nokdong/56240/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0236",
     "region": "전남",
     "name": "능주농협",
-    "url": "http://neungju.nonghyup.com"
+    "url": "https://neungju.nonghyup.com/neungju/56903/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0239",
     "region": "전남",
     "name": "다시농협",
-    "url": "http://dasinh.nonghyup.com"
+    "url": "https://dasinh.nonghyup.com/dasinh/59292/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0240",
     "region": "전남",
     "name": "다압농협",
-    "url": "http://dbnh.nonghyup.com"
+    "url": "https://dbnh.nonghyup.com/dbnh/41371/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0245",
     "region": "전남",
     "name": "담양농협",
-    "url": "http://dydamyang.nonghyup.com"
+    "url": "https://dydamyang.nonghyup.com/dydamyang/71550/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0267",
     "region": "전남",
     "name": "대전농협",
-    "url": "http://dj.nonghyup.com"
+    "url": "https://dj.nonghyup.com/dj/66182/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0280",
     "region": "전남",
     "name": "도곡농협",
-    "url": "http://dogok.nonghyup.com"
+    "url": "https://dogok.nonghyup.com/dogok/83123/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0282",
@@ -393,79 +441,92 @@
     "id": "nh-0284",
     "region": "전남",
     "name": "도초농협",
-    "url": "http://docho.nonghyup.com"
+    "url": "https://docho.nonghyup.com/docho/78590/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0285",
     "region": "전남",
     "name": "동강농협",
-    "url": "http://dongkangari.nonghyup.com"
+    "url": "https://dongkangari.nonghyup.com/dongkangari/55540/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0292",
     "region": "전남",
     "name": "동광양농협",
-    "url": "http://dgynh.nonghyup.com"
+    "url": "https://dgynh.nonghyup.com/dgynh/40699/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0304",
     "region": "전남",
     "name": "동복농협",
-    "url": "http://dongboknh.nonghyup.com"
+    "url": "https://dongboknh.nonghyup.com/dongboknh/78970/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0332",
     "region": "전남",
     "name": "득량농협",
-    "url": "http://deukryang.nonghyup.com"
+    "url": "https://deukryang.nonghyup.com/deukryang/74602/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0333",
     "region": "전남",
     "name": "땅끝농협",
-    "url": "http://ttangkkeut.nonghyup.com"
+    "url": "https://ttangkkeut.nonghyup.com/ttangkkeut/70650/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0337",
     "region": "전남",
     "name": "마한농협",
-    "url": "http://mahan.nonghyup.com"
+    "url": "https://mahan.nonghyup.com/mahan/58234/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0347",
     "region": "전남",
     "name": "목포농협",
-    "url": "http://mokpo.nonghyup.com"
+    "url": "https://mokpo.nonghyup.com/mokpo/51061/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0348",
     "region": "전남",
     "name": "목포원예농협",
-    "url": "http://mokpowonye.nonghyup.com"
+    "url": "https://mokpowonye.nonghyup.com/mokpowonye/49592/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0349",
     "region": "전남",
     "name": "몽탄농협",
-    "url": "http://mongtannh.nonghyup.com"
+    "url": "https://mongtannh.nonghyup.com/mongtannh/14308/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0352",
     "region": "전남",
     "name": "무정농협",
-    "url": "http://moojung.nonghyup.com"
+    "url": "https://moojung.nonghyup.com/moojung/22481/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0358",
     "region": "전남",
     "name": "문내농협",
-    "url": "http://munnae.nonghyup.com"
+    "url": "https://munnae.nonghyup.com/munnae/86242/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0376",
     "region": "전남",
     "name": "백수농협",
-    "url": "http://baeksu.nonghyup.com"
+    "url": "https://baeksu.nonghyup.com/baeksu/46075/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0378",
@@ -477,43 +538,50 @@
     "id": "nh-0382",
     "region": "전남",
     "name": "벌교농협",
-    "url": "http://beolgyo.nonghyup.com"
+    "url": "https://beolgyo.nonghyup.com/beolgyo/59092/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0390",
     "region": "전남",
     "name": "보성농협",
-    "url": "http://boseong.nonghyup.com"
+    "url": "https://boseong.nonghyup.com/boseong/34405/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0396",
     "region": "전남",
     "name": "봉산농협",
-    "url": "http://bs.nonghyup.com"
+    "url": "https://bs.nonghyup.com/bs/63219/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0400",
     "region": "전남",
     "name": "봉황농협",
-    "url": "http://bonghwang.nonghyup.com"
+    "url": "https://bonghwang.nonghyup.com/bonghwang/65848/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0427",
     "region": "전남",
     "name": "북부농협",
-    "url": "http://bb.nonghyup.com"
+    "url": "https://bb.nonghyup.com/bb/78174/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0433",
     "region": "전남",
     "name": "북신안농협",
-    "url": "http://buksinan.nonghyup.com"
+    "url": "https://buksinan.nonghyup.com/buksinan/84760/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0442",
     "region": "전남",
     "name": "북평농협",
-    "url": "http://bukpyeong.nonghyup.com"
+    "url": "https://bukpyeong.nonghyup.com/bukpyeong/34584/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0445",
@@ -525,91 +593,106 @@
     "id": "nh-0454",
     "region": "전남",
     "name": "산동농협",
-    "url": "http://sandongnh.nonghyup.com/"
+    "url": "https://sandongnh.nonghyup.com/sandongnh/85642/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0456",
     "region": "전남",
     "name": "산이농협",
-    "url": "http://sani.nonghyup.com"
+    "url": "https://sani.nonghyup.com/sani/87141/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0459",
     "region": "전남",
     "name": "산포농협",
-    "url": "http://spnh.nonghyup.com"
+    "url": "https://spnh.nonghyup.com/spnh/72530/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0460",
     "region": "전남",
     "name": "삼계농협",
-    "url": "http://essal.nonghyup.com"
+    "url": "https://essal.nonghyup.com/essal/69415/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0465",
     "region": "전남",
     "name": "삼서농협",
-    "url": "http://samseo.nonghyup.com"
+    "url": "https://samseo.nonghyup.com/samseo/85752/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0471",
     "region": "전남",
     "name": "삼향농협",
-    "url": "http://samhyang.nonghyup.com"
+    "url": "https://samhyang.nonghyup.com/samhyang/72189/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0472",
     "region": "전남",
     "name": "삼호농협",
-    "url": "http://samho.nonghyup.com"
+    "url": "https://samho.nonghyup.com/samho/85815/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0519",
     "region": "전남",
     "name": "서영광농협",
-    "url": "http://seoyeonggwang.nonghyup.com"
+    "url": "https://seoyeonggwang.nonghyup.com/seoyeonggwang/60388/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0520",
     "region": "전남",
     "name": "서영암농협",
-    "url": "http://syanh.nonghyup.com"
+    "url": "https://syanh.nonghyup.com/syanh/47874/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0529",
     "region": "전남",
     "name": "서진도농협",
-    "url": "https://seojindo.nonghyup.com"
+    "url": "https://seojindo.nonghyup.com/seojindo/85302/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0541",
     "region": "전남",
     "name": "석곡농협",
-    "url": "http://seokgok.nonghyup.com"
+    "url": "https://seokgok.nonghyup.com/seokgok/62243/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0547",
     "region": "전남",
     "name": "선진농협",
-    "url": "http://seonjin.nonghyup.com"
+    "url": "https://seonjin.nonghyup.com/seonjin/85176/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0567",
     "region": "전남",
     "name": "소안농협",
-    "url": "http://soan.nonghyupi.com/"
+    "url": "http://soan.nonghyupi.com/xe/index.php?mid=m6_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0574",
     "region": "전남",
     "name": "손불농협",
-    "url": "http://sonbul.nonghyup.com"
+    "url": "https://sonbul.nonghyup.com/sonbul/58521/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0586",
     "region": "전남",
     "name": "수북농협",
-    "url": "http://subuknh.nonghyup.com"
+    "url": "https://subuknh.nonghyup.com/subuknh/84349/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0597",
@@ -621,265 +704,309 @@
     "id": "nh-0605",
     "region": "전남",
     "name": "신북농협",
-    "url": "http://shinbuk.nonghyup.com"
+    "url": "https://shinbuk.nonghyup.com/shinbuk/62335/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0607",
     "region": "전남",
     "name": "신안농협",
-    "url": "http://sinan.nonghyup.com"
+    "url": "https://sinan.nonghyup.com/sinan/41767/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0632",
     "region": "전남",
     "name": "안양농협",
-    "url": "http://anyangnh.nonghyup.com"
+    "url": "https://anyangnh.nonghyup.com/anyangnh/98784/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0639",
     "region": "전남",
     "name": "압해농협",
-    "url": "http://ahnh.nonghyup.com"
+    "url": "https://ahnh.nonghyup.com/ahnh/74508/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0656",
     "region": "전남",
     "name": "여수농협",
-    "url": "http://yeosu.nonghyup.com"
+    "url": "https://yeosu.nonghyup.com/yeosu/67707/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0657",
     "region": "전남",
     "name": "여수원예농협",
-    "url": "http://yswonhyup.nonghyup.com/"
+    "url": "https://yswonhyup.nonghyup.com/yswonhyup/38114/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0661",
     "region": "전남",
     "name": "여천농협",
-    "url": "http://yeocheon.nonghyup.com"
+    "url": "https://yeocheon.nonghyup.com/yeocheon/64733/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0666",
     "region": "전남",
     "name": "영광농협",
-    "url": "http://yg.nonghyup.com"
+    "url": "https://yg.nonghyup.com/yg/46357/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0675",
     "region": "전남",
     "name": "영산포농협",
-    "url": "http://ysp.nonghyup.com"
+    "url": "https://ysp.nonghyup.com/ysp/38070/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0677",
     "region": "전남",
     "name": "영암낭주농협",
-    "url": "http://yeongamnangju.nonghyup.com"
+    "url": "https://yeongamnangju.nonghyup.com/yeongamnangju/72627/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0678",
     "region": "전남",
     "name": "영암농협",
-    "url": "http://yanh.nonghyup.com"
+    "url": "https://yanh.nonghyup.com/yanh/70791/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0705",
     "region": "전남",
     "name": "옥과농협",
-    "url": "http://ok.nonghyup.com"
+    "url": "https://ok.nonghyup.com/ok/93427/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0710",
     "region": "전남",
     "name": "옥천농협",
-    "url": "http://www.ocknh.com"
+    "url": "http://ocknh2.nonghyupi.com/xe/index.php?mid=m5_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0718",
     "region": "전남",
     "name": "완도농협",
-    "url": "http://wando.nonghyup.com"
+    "url": "https://wando.nonghyup.com/wando/70744/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0724",
     "region": "전남",
     "name": "용두농협",
-    "url": "http://yongdunh.nonghyup.com"
+    "url": "https://yongdunh.nonghyup.com/yongdunh/80907/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0726",
     "region": "전남",
     "name": "용산농협",
-    "url": "http://yongsan.nonghyup.com/"
+    "url": "https://yongsan.nonghyup.com/yongsan/79865/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0736",
     "region": "전남",
     "name": "운남농협",
-    "url": "http://unnam.nonghyup.com"
+    "url": "https://unnam.nonghyup.com/unnam/70697/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0757",
     "region": "전남",
     "name": "월출산농협",
-    "url": "http://wcs.nonghyup.com"
+    "url": "https://wcs.nonghyup.com/wcs/80809/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0782",
     "region": "전남",
     "name": "이양청풍농협",
-    "url": "http://iyang.nonghyup.com"
+    "url": "https://iyang.nonghyup.com/iyang/80662/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0800",
     "region": "전남",
     "name": "일로농협",
-    "url": "http://illo.nonghyup.com"
+    "url": "https://illo.nonghyup.com/illo/42747/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0810",
     "region": "전남",
     "name": "임자농협",
-    "url": "http://imja.nonghyup.com"
+    "url": "https://imja.nonghyup.com/imja/83423/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0812",
     "region": "전남",
     "name": "입면농협",
-    "url": "http://ipmyeon.nonghyup.com"
+    "url": "https://ipmyeon.nonghyup.com/ipmyeon/66824/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0819",
     "region": "전남",
     "name": "장성농협",
-    "url": "http://jangseongnh.nonghyup.com"
+    "url": "https://jangseongnh.nonghyup.com/jangseongnh/54472/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0831",
     "region": "전남",
     "name": "전남무안농협",
-    "url": "http://muan.nonghyup.com"
+    "url": "https://muan.nonghyup.com/muan/37670/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0832",
     "region": "전남",
     "name": "전남서남부채소농협",
-    "url": "http://snb.nonghyup.com"
+    "url": "https://snb.nonghyup.com/snb/27260/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0840",
     "region": "전남",
     "name": "정남진장흥농협",
-    "url": "http://jnj.nonghyup.com"
+    "url": "https://jnj.nonghyup.com/jnj/47602/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0885",
     "region": "전남",
     "name": "진도농협",
-    "url": "http://jindo.nonghyup.com"
+    "url": "https://jindo.nonghyup.com/jindo/100221/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0892",
     "region": "전남",
     "name": "진상농협",
-    "url": "http://jinsang.nonghyupi.com"
+    "url": "http://jinsang.nonghyupi.com/xe/index.php?mid=m6_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0895",
     "region": "전남",
     "name": "진원농협",
-    "url": "http://jinwonnh.nonghyup.com"
+    "url": "https://jinwonnh.nonghyup.com/jinwonnh/36779/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0921",
     "region": "전남",
     "name": "창평농협",
-    "url": "http://changpyeong.nonghyup.com"
+    "url": "https://changpyeong.nonghyup.com/changpyeong/71268/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0922",
     "region": "전남",
     "name": "천관농협",
-    "url": "http://cg.nonghyup.com"
+    "url": "https://cg.nonghyup.com/cg/81214/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0928",
     "region": "전남",
     "name": "천운농협",
-    "url": "http://www.chnh.kr/"
+    "url": "https://www.chnh.kr/notice",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0929",
     "region": "전남",
     "name": "천지농협",
-    "url": "http://cjnong.nonghyup.com"
+    "url": "https://cjnong.nonghyup.com/cjnong/68502/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0932",
     "region": "전남",
     "name": "청계농협",
-    "url": "http://cheonggye.nonghyup.com"
+    "url": "https://cheonggye.nonghyup.com/cheonggye/73182/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0981",
     "region": "전남",
     "name": "팔영농협",
-    "url": "http://palyoung.nonghyup.com"
+    "url": "https://palyoung.nonghyup.com/user/boardList.do?command=list2&boardId=115060&parent=%2Fuser%2FindexSub.do%3FframePath%3Dunknownboard%26siteId%3Dpalyoung",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0998",
     "region": "전남",
     "name": "풍양농협",
-    "url": "http://poongyang.nonghyup.com"
+    "url": "https://poongyang.nonghyup.com/poongyang/66963/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-1026",
     "region": "전남",
     "name": "함평농협",
-    "url": "http://hpnong.nonghyup.com"
+    "url": "https://hpnong.nonghyup.com/hpnong/96384/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-1034",
     "region": "전남",
     "name": "해남농협",
-    "url": "http://haenam.nonghyup.com"
+    "url": "https://haenam.nonghyup.com/haenam/59550/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-1041",
     "region": "전남",
     "name": "현산농협",
-    "url": "http://hyunsan.nonghyup.com"
+    "url": "https://hyunsan.nonghyup.com/hyunsan/83359/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-1054",
     "region": "전남",
     "name": "화산농협",
-    "url": "http://hwasannh.nonghyup.com/"
+    "url": "https://hwasannh.nonghyup.com/hwasannh/83233/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-1058",
     "region": "전남",
     "name": "화순농협",
-    "url": "http://hwasunnh.nonghyup.com"
+    "url": "https://hwasunnh.nonghyup.com/hwasunnh/73678/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-1065",
     "region": "전남",
     "name": "황룡농협",
-    "url": "http://hwangryong.nonghyup.com"
+    "url": "https://hwangryong.nonghyup.com/hwangryong/83170/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-1066",
     "region": "전남",
     "name": "황산농협",
-    "url": "http://hwangsan.nonghyup.com"
+    "url": "https://hwangsan.nonghyup.com/hwangsan/36109/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-1070",
     "region": "전남",
     "name": "회천농협",
-    "url": "http://hch.nonghyup.com"
+    "url": "https://hch.nonghyup.com/hch/96232/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-1076",
@@ -891,7 +1018,8 @@
     "id": "nh-0057",
     "region": "전북",
     "name": "계화농협",
-    "url": "http://gyehwa.nonghyup.com"
+    "url": "https://gyehwa.nonghyup.com/gyehwa/78424/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0064",
@@ -903,19 +1031,22 @@
     "id": "nh-0075",
     "region": "전북",
     "name": "고창농협",
-    "url": "http://www.gochnh.com"
+    "url": "https://www.gochnh.com/bbs/board.php?bo_table=sub04_01",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0086",
     "region": "전북",
     "name": "공덕농협",
-    "url": "http://nhkd.nonghyup.com"
+    "url": "https://nhkd.nonghyup.com/nhkd/85988/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0111",
     "region": "전북",
     "name": "광활농협",
-    "url": "http://ghnh.nonghyup.com"
+    "url": "https://ghnh.nonghyup.com/ghnh/79737/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0118",
@@ -927,91 +1058,106 @@
     "id": "nh-0124",
     "region": "전북",
     "name": "구이농협",
-    "url": "http://gui.nonghyup.com"
+    "url": "https://gui.nonghyup.com/user/indexSub.do?codyMenuSeq=1721994&siteId=gui",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0127",
     "region": "전북",
     "name": "구천동농협",
-    "url": "http://gucheondong.nonghyup.com"
+    "url": "https://gucheondong.nonghyup.com/gucheondong/40078/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0130",
     "region": "전북",
     "name": "군산농협",
-    "url": "http://gs.nonghyup.com"
+    "url": "https://gs.nonghyup.com/gs/34094/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0131",
     "region": "전북",
     "name": "군산원예농협",
-    "url": "http://kswonhyup.nonghyup.com"
+    "url": "https://kswonhyup.nonghyup.com/kswonhyup/45304/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0146",
     "region": "전북",
     "name": "금마농협",
-    "url": "http://www.ikgeumma.com"
+    "url": "http://www.ikgeumma.com/ver3/community/community1.html",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0147",
     "region": "전북",
     "name": "금만농협",
-    "url": "http://geumman.nonghyup.com"
+    "url": "https://geumman.nonghyup.com/geumman/57895/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0150",
     "region": "전북",
     "name": "금산농협",
-    "url": "http://geumsannh.nonghyup.com"
+    "url": "https://geumsannh.nonghyup.com/geumsannh/48536/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0165",
     "region": "전북",
     "name": "김제농협",
-    "url": "http://gimje.nonghyup.com"
+    "url": "https://gimje.nonghyup.com/gimje/39628/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0166",
     "region": "전북",
     "name": "김제원예농협",
-    "url": "http://kimjewh.nonghyup.com"
+    "url": "https://kimjewh.nonghyup.com/kimjewh/55914/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0191",
     "region": "전북",
     "name": "남부안농협",
-    "url": "http://nambuan.nonghyup.com"
+    "url": "https://nambuan.nonghyup.com/nambuan/14218/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0204",
     "region": "전북",
     "name": "남원농협",
-    "url": "http://namwon.nonghyup.com"
+    "url": "https://namwon.nonghyup.com/namwon/3811/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0206",
     "region": "전북",
     "name": "남원원예농협",
-    "url": "http://nwwnh.nonghyup.com"
+    "url": "https://nwwnh.nonghyup.com/nwwnh/53258/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0220",
     "region": "전북",
     "name": "낭산농협",
-    "url": "http://nangsan.nonghyup.com"
+    "url": "https://nangsan.nonghyup.com/nangsan/63713/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0264",
     "region": "전북",
     "name": "대야농협",
-    "url": "http://kissal.nonghyup.com"
+    "url": "https://kissal.nonghyup.com/kissal/80102/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0288",
     "region": "전북",
     "name": "동계농협",
-    "url": "http://donggye.nonghyup.com"
+    "url": "https://donggye.nonghyup.com/donggye/68974/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0294",
@@ -1023,61 +1169,71 @@
     "id": "nh-0295",
     "region": "전북",
     "name": "동김제농협",
-    "url": "http://dongkimjae.nonghyup.com"
+    "url": "https://dongkimjae.nonghyup.com/dongkimjae/36020/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0339",
     "region": "전북",
     "name": "망성농협",
-    "url": "http://mangsung.nonghyup.com"
+    "url": "https://mangsung.nonghyup.com/mangsung/46212/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0353",
     "region": "전북",
     "name": "무주농협",
-    "url": "http://muju.nonghyup.com"
+    "url": "https://muju.nonghyup.com/muju/75902/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0372",
     "region": "전북",
     "name": "백구농협",
-    "url": "http://backgu.nonghyup.com"
+    "url": "https://backgu.nonghyup.com/backgu/55250/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0374",
     "region": "전북",
     "name": "백산농협",
-    "url": "http://baeksan.nonghyupi.com"
+    "url": "http://baeksan.nonghyupi.com/xe/index.php?mid=m5_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0380",
     "region": "전북",
     "name": "백운농협",
-    "url": "http://baekun.nonghyup.com"
+    "url": "https://baekun.nonghyup.com/baekun/57524/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0386",
     "region": "전북",
     "name": "변산농협",
-    "url": "http://byeonsan.nonghyup.com"
+    "url": "https://byeonsan.nonghyup.com/byeonsan/71221/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0395",
     "region": "전북",
     "name": "봉동농협",
-    "url": "http://bongdongnh.nonghyup.com"
+    "url": "https://bongdongnh.nonghyup.com/bongdongnh/52215/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0404",
     "region": "전북",
     "name": "부귀농협",
-    "url": "http://bugwi.nonghyup.com"
+    "url": "https://bugwi.nonghyup.com/bugwi/34495/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0411",
     "region": "전북",
     "name": "부안농협",
-    "url": "http://buannh.nonghyup.com"
+    "url": "https://buannh.nonghyup.com/buannh/68079/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0412",
@@ -1089,61 +1245,71 @@
     "id": "nh-0437",
     "region": "전북",
     "name": "북익산농협",
-    "url": "http://bukiksan.nonghyup.com"
+    "url": "https://bukiksan.nonghyup.com/bukiksan/34539/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0438",
     "region": "전북",
     "name": "북전주농협",
-    "url": "http://www.bukjeonju.com"
+    "url": "http://www.bukjeonju.com/HOME/index.php?_zidx=1567656447_1_1567656452&bmode=view&bnum=250",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0464",
     "region": "전북",
     "name": "삼례농협",
-    "url": "http://samrye.nonghyup.com"
+    "url": "https://samrye.nonghyup.com/samrye/70171/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0474",
     "region": "전북",
     "name": "상관농협",
-    "url": "http://sgnh.nonghyup.com"
+    "url": "https://sgnh.nonghyup.com/sgnh/43898/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0489",
     "region": "전북",
     "name": "샘골농협",
-    "url": "http://samgol.nonghyup.com"
+    "url": "https://samgol.nonghyup.com/samgol/92290/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0495",
     "region": "전북",
     "name": "서군산농협",
-    "url": "http://sergunsan.nonghyup.com"
+    "url": "https://sergunsan.nonghyup.com/sergunsan/75996/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0515",
     "region": "전북",
     "name": "서순창농협",
-    "url": "http://seosunchang.nonghyup.com"
+    "url": "https://seosunchang.nonghyup.com/seosunchang/64411/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0527",
     "region": "전북",
     "name": "서익산농협",
-    "url": "http://seoiksan.nonghyup.com"
+    "url": "https://seoiksan.nonghyup.com/seoiksan/43624/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0551",
     "region": "전북",
     "name": "성당농협",
-    "url": "http://sungdang.nonghyup.com"
+    "url": "https://sungdang.nonghyup.com/sungdang/56682/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0568",
     "region": "전북",
     "name": "소양농협",
-    "url": "http://soyang.nonghyup.com"
+    "url": "https://soyang.nonghyup.com/soyang/37760/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0595",
@@ -1155,151 +1321,176 @@
     "id": "nh-0610",
     "region": "전북",
     "name": "신태인농협",
-    "url": "http://st.nonghyup.com"
+    "url": "https://st.nonghyup.com/st/84634/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0655",
     "region": "전북",
     "name": "여산농협",
-    "url": "http://yeosan.nonghyup.com"
+    "url": "https://yeosan.nonghyup.com/yeosan/67661/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0696",
     "region": "전북",
     "name": "오산농협",
-    "url": "http://osannh.nonghyup.com"
+    "url": "https://osannh.nonghyup.com/osannh/51561/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0698",
     "region": "전북",
     "name": "오수관촌농협",
-    "url": "http://osunh.nonghyup.com"
+    "url": "https://osunh.nonghyup.com/osunh/73480/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0706",
     "region": "전북",
     "name": "옥구농협",
-    "url": "http://okku.nonghyup.com"
+    "url": "https://okku.nonghyup.com/okku/58337/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0708",
     "region": "전북",
     "name": "옥산농협",
-    "url": "http://nhoksan.nonghyup.com"
+    "url": "https://nhoksan.nonghyup.com/nhoksan/40256/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0719",
     "region": "전북",
     "name": "왕궁농협",
-    "url": "http://wanggung.nonghyup.com"
+    "url": "https://wanggung.nonghyup.com/wanggung/46401/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0731",
     "region": "전북",
     "name": "용진농협",
-    "url": "http://yj.nonghyup.com"
+    "url": "https://yj.nonghyup.com/yj/50522/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0737",
     "region": "전북",
     "name": "운봉농협",
-    "url": "http://unbong.nonghyup.com"
+    "url": "https://unbong.nonghyup.com/unbong/87188/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0739",
     "region": "전북",
     "name": "운주농협",
-    "url": "http://wjnh.nonghyup.com"
+    "url": "https://wjnh.nonghyup.com/wjnh/81778/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0781",
     "region": "전북",
     "name": "이서농협",
-    "url": "http://iseo.nonghyup.com"
+    "url": "https://iseo.nonghyup.com/iseo/96478/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0789",
     "region": "전북",
     "name": "익산농협",
-    "url": "http://iksan.nonghyup.com"
+    "url": "https://iksan.nonghyup.com/iksan/96122/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0790",
     "region": "전북",
     "name": "익산원예농협",
-    "url": "http://iksanwonhyup.nonghyup.com"
+    "url": "https://iksanwonhyup.nonghyup.com/iksanwonhyup/58037/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0807",
     "region": "전북",
     "name": "임실농협",
-    "url": "http://imsil.nonghyup.com"
+    "url": "https://imsil.nonghyup.com/imsil/83487/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0809",
     "region": "전북",
     "name": "임실치즈농협",
-    "url": "http://www.ischeese.co.kr/"
+    "url": "http://www.ischeese.co.kr/default/customer/customer_1.php?tit=01&sub=09",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0815",
     "region": "전북",
     "name": "장계농협",
-    "url": "http://jg.nonghyupi.com"
+    "url": "http://jg.nonghyupi.com/xe/index.php?mid=m6_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0821",
     "region": "전북",
     "name": "장수농협",
-    "url": "http://jangsu.nonghyup.com"
+    "url": "https://jangsu.nonghyup.com/jangsu/65009/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0833",
     "region": "전북",
     "name": "전북인삼농협",
-    "url": "http://nhjbinsam.com"
+    "url": "http://nhjbinsam.com/pages/customer1.html",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0836",
     "region": "전북",
     "name": "전주농협",
-    "url": "http://jjnh.nonghyup.com"
+    "url": "https://jjnh.nonghyup.com/jjnh/40122/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0846",
     "region": "전북",
     "name": "정읍농협",
-    "url": "http://jeongeup.nonghyup.com/"
+    "url": "https://jeongeup.nonghyup.com/jeongeup/71047/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0847",
     "region": "전북",
     "name": "정읍원예농협",
-    "url": "http://jwonhyup.nonghyup.com"
+    "url": "https://jwonhyup.nonghyup.com/jwonhyup/59882/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0876",
     "region": "전북",
     "name": "지리산농협",
-    "url": "http://ijirisan.nonghyup.com"
+    "url": "https://ijirisan.nonghyup.com/ijirisan/68550/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0888",
     "region": "전북",
     "name": "진봉농협",
-    "url": "http://jingbongnh.nonghyup.com"
+    "url": "https://jingbongnh.nonghyup.com/jingbongnh/98848/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0893",
     "region": "전북",
     "name": "진안농협",
-    "url": "http://jinan.nonghyup.com"
+    "url": "https://jinan.nonghyup.com/jinan/39086/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0956",
     "region": "전북",
     "name": "춘향골농협",
-    "url": "http://chg.nonghyup.com"
+    "url": "https://chg.nonghyup.com/chg/4313/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0963",
@@ -1311,43 +1502,50 @@
     "id": "nh-0970",
     "region": "전북",
     "name": "태인농협",
-    "url": "http://taein.nonghyup.com"
+    "url": "https://taein.nonghyup.com/taein/37981/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-1006",
     "region": "전북",
     "name": "하서농협",
-    "url": "http://haseo.nonghyup.com"
+    "url": "https://haseo.nonghyup.com/haseo/80055/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-1056",
     "region": "전북",
     "name": "화산농협",
-    "url": "http://hwasan.nonghyup.com"
+    "url": "https://hwasan.nonghyup.com/hwasan/44634/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-1064",
     "region": "전북",
     "name": "황등농협",
-    "url": "http://hwangdeung.nonghyup.com"
+    "url": "https://hwangdeung.nonghyup.com/hwangdeung/66673/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-1067",
     "region": "전북",
     "name": "황토현농협",
-    "url": "http://hwangtohyeon.nonghyup.com"
+    "url": "https://hwangtohyeon.nonghyup.com/hwangtohyeon/42478/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-1071",
     "region": "전북",
     "name": "회현농협",
-    "url": "http://hoehyeon.nonghyup.com"
+    "url": "https://hoehyeon.nonghyup.com/hoehyeon/66576/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-1075",
     "region": "전북",
     "name": "흥덕농협",
-    "url": "http://heungdeok.nonghyup.com"
+    "url": "https://heungdeok.nonghyup.com/heungdeok/81983/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0011",
@@ -1359,49 +1557,57 @@
     "id": "nh-0014",
     "region": "충남",
     "name": "강경농협",
-    "url": "http://kgnh.nonghyup.com"
+    "url": "https://kgnh.nonghyup.com/kgnh/69715/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0044",
     "region": "충남",
     "name": "결성농협",
-    "url": "http://ks.nonghyup.com"
+    "url": "https://ks.nonghyup.com/ks/63483/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0055",
     "region": "충남",
     "name": "계룡농협",
-    "url": "http://gyeryong.nonghyup.com"
+    "url": "https://gyeryong.nonghyup.com/gyeryong/64871/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0059",
     "region": "충남",
     "name": "고대농협",
-    "url": "http://kodae.nonghyup.com"
+    "url": "https://kodae.nonghyup.com/kodae/61721/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0060",
     "region": "충남",
     "name": "고덕농협",
-    "url": "http://gd.nonghyup.com"
+    "url": "https://gd.nonghyup.com/gd/36734/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0063",
     "region": "충남",
     "name": "고북농협",
-    "url": "http://gobuk.nonghyup.com"
+    "url": "https://gobuk.nonghyup.com/gobuk/100532/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0090",
     "region": "충남",
     "name": "공주농협",
-    "url": "http://gongju.nonghyup.com"
+    "url": "https://gongju.nonghyup.com/gongju/61156/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0096",
     "region": "충남",
     "name": "광석농협",
-    "url": "http://kwangsuk.nonghyup.com"
+    "url": "https://kwangsuk.nonghyup.com/kwangsuk/41459/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0097",
@@ -1413,43 +1619,50 @@
     "id": "nh-0108",
     "region": "충남",
     "name": "광천농협",
-    "url": "http://gwangcheon.nonghyupi.com/"
+    "url": "https://garak.nonghyupi.com/xe/index.php?mid=m6_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0115",
     "region": "충남",
     "name": "구룡농협",
-    "url": "http://guryong.nonghyup.com"
+    "url": "https://guryong.nonghyup.com/guryong/64641/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0128",
     "region": "충남",
     "name": "구항농협",
-    "url": "http://guhang.nonghyup.com"
+    "url": "https://guhang.nonghyup.com/guhang/34183/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0139",
     "region": "충남",
     "name": "규암농협",
-    "url": "http://kyuam.nonghyup.com"
+    "url": "https://kyuam.nonghyup.com/kyuam/84261/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0141",
     "region": "충남",
     "name": "근흥농협",
-    "url": "http://geunheung.nonghyup.com"
+    "url": "https://geunheung.nonghyup.com/geunheung/71644/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0145",
     "region": "충남",
     "name": "금마농협",
-    "url": "http://gmnh.nonghyupi.com"
+    "url": "http://gmnh.nonghyupi.com/xe/index.php?mid=m6_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0149",
     "region": "충남",
     "name": "금산농협",
-    "url": "http://geumsanbank.nonghyup.com"
+    "url": "https://geumsanbank.nonghyup.com/geumsanbank/45649/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0185",
@@ -1461,73 +1674,85 @@
     "id": "nh-0216",
     "region": "충남",
     "name": "남포농협",
-    "url": "http://nampo.nonghyup.com"
+    "url": "https://nampo.nonghyup.com/nampo/52951/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0226",
     "region": "충남",
     "name": "노성농협",
-    "url": "http://noseong.nonghyup.com"
+    "url": "https://noseong.nonghyup.com/noseong/101315/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0232",
     "region": "충남",
     "name": "논산계룡농협",
-    "url": "http://nsgyeryong.nonghyup.com"
+    "url": "https://nsgyeryong.nonghyup.com/nsgyeryong/70027/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0234",
     "region": "충남",
     "name": "논산농협",
-    "url": "http://nsnh.nonghyup.com"
+    "url": "https://nsnh.nonghyup.com/nsnh/21993/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0248",
     "region": "충남",
     "name": "당진농협",
-    "url": "http://dangjin.nonghyup.com"
+    "url": "https://dangjin.nonghyup.com/dangjin/68692/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0258",
     "region": "충남",
     "name": "대산농협",
-    "url": "http://daesan.nonghyup.com"
+    "url": "https://daesan.nonghyup.com/daesan/41327/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0275",
     "region": "충남",
     "name": "대호지농협",
-    "url": "http://dhg.nonghyup.com"
+    "url": "https://dhg.nonghyup.com/dhg/35572/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0277",
     "region": "충남",
     "name": "덕산농협",
-    "url": "http://dsnh.nonghyup.com"
+    "url": "https://dsnh.nonghyup.com/dsnh/79230/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0307",
     "region": "충남",
     "name": "동부여농협",
-    "url": "http://dongbuyeo.nonghyupi.com/"
+    "url": "http://dongbuyeo.nonghyupi.com/xe/index.php?mid=m6_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0309",
     "region": "충남",
     "name": "동서천농협",
-    "url": "http://dongseocheon.nonghyup.com"
+    "url": "https://dongseocheon.nonghyup.com/dongseocheon/36064/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0316",
     "region": "충남",
     "name": "동천안농협",
-    "url": "http://dcanh.nonghyup.com"
+    "url": "https://dcanh.nonghyup.com/dcanh/45207/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0331",
     "region": "충남",
     "name": "둔포농협",
-    "url": "http://dunponh.nonghyup.com"
+    "url": "https://dunponh.nonghyup.com/dunponh/69216/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0338",
@@ -1539,19 +1764,22 @@
     "id": "nh-0342",
     "region": "충남",
     "name": "면천농협",
-    "url": "http://mcnh.nonghyup.com"
+    "url": "https://mcnh.nonghyup.com/mcnh/86369/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0369",
     "region": "충남",
     "name": "반포농협",
-    "url": "http://banpo.nonghyup.com"
+    "url": "https://banpo.nonghyup.com/banpo/33960/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0371",
     "region": "충남",
     "name": "배방농협",
-    "url": "http://baebang.nonghyup.com"
+    "url": "https://baebang.nonghyup.com/baebang/55447/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0381",
@@ -1563,199 +1791,232 @@
     "id": "nh-0405",
     "region": "충남",
     "name": "부리농협",
-    "url": "http://buri.nonghyup.com"
+    "url": "https://buri.nonghyup.com/buri/34898/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0410",
     "region": "충남",
     "name": "부석농협",
-    "url": "http://sbs.nonghyup.com"
+    "url": "https://sbs.nonghyup.com/sbs/43350/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0413",
     "region": "충남",
     "name": "부여농협",
-    "url": "http://buyeonh.nonghyup.com"
+    "url": "https://buyeonh.nonghyup.com/buyeonh/82798/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0415",
     "region": "충남",
     "name": "부적농협",
-    "url": "http://bujuk.nonghyup.com"
+    "url": "https://bujuk.nonghyup.com/bujuk/77227/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0446",
     "region": "충남",
     "name": "사곡농협",
-    "url": "http://sagok.nonghyup.com"
+    "url": "https://sagok.nonghyup.com/sagok/87078/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0479",
     "region": "충남",
     "name": "상월농협",
-    "url": "http://sangwol.nonghyup.com"
+    "url": "https://sangwol.nonghyup.com/sangwol/45407/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0501",
     "region": "충남",
     "name": "서부농협",
-    "url": "http://sb.nonghyup.com"
+    "url": "https://sb.nonghyup.com/sb/85578/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0506",
     "region": "충남",
     "name": "서부여농협",
-    "url": "http://seobuyeo.nonghyup.com"
+    "url": "https://seobuyeo.nonghyup.com/seobuyeo/64135/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0507",
     "region": "충남",
     "name": "서산농협",
-    "url": "http://seosan.nonghyup.com"
+    "url": "https://seosan.nonghyup.com/seosan/43809/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0508",
     "region": "충남",
     "name": "서산인삼농협",
-    "url": "https://seosaninsam.nonghyup.com"
+    "url": "https://seosaninsam.nonghyup.com/seosaninsam/2474/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0513",
     "region": "충남",
     "name": "서서천농협",
-    "url": "http://sscnh.nonghyup.com"
+    "url": "https://sscnh.nonghyup.com/sscnh/70415/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0531",
     "region": "충남",
     "name": "서천농협",
-    "url": "http://scnh.nonghyup.com"
+    "url": "https://scnh.nonghyup.com/scnh/64039/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0542",
     "region": "충남",
     "name": "석문농협",
-    "url": "http://sukmun.nonghyup.com"
+    "url": "https://sukmun.nonghyup.com/sukmun/70462/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0545",
     "region": "충남",
     "name": "선도농협",
-    "url": "http://seondo.nonghyup.com"
+    "url": "https://seondo.nonghyup.com/seondo/50883/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0549",
     "region": "충남",
     "name": "성거농협",
-    "url": "http://seonggeo.nonghyupi.com"
+    "url": "http://seonggeo.nonghyupi.com/xe/index.php?mid=m7_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0552",
     "region": "충남",
     "name": "성동농협",
-    "url": "http://seongdong.nonghyup.com"
+    "url": "https://seongdong.nonghyup.com/seongdong/67152/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0555",
     "region": "충남",
     "name": "성연농협",
-    "url": "http://seongyeonnh.nonghyup.com"
+    "url": "https://seongyeonnh.nonghyup.com/user/indexSub.do?codyMenuSeq=6528223&siteId=seongyeonnh",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0558",
     "region": "충남",
     "name": "성환농협",
-    "url": "http://seonghwan.nonghyup.com"
+    "url": "https://seonghwan.nonghyup.com/seonghwan/85239/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0559",
     "region": "충남",
     "name": "세도농협",
-    "url": "http://sedo.nonghyup.com"
+    "url": "https://sedo.nonghyup.com/sedo/72288/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0560",
     "region": "충남",
     "name": "세종공주원예농협",
-    "url": "http://sjkjwy.nonghyup.com"
+    "url": "https://sjkjwy.nonghyup.com/sjkjwy/62435/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0569",
     "region": "충남",
     "name": "소원농협",
-    "url": "http://sowonnh.nonghyup.com"
+    "url": "https://sowonnh.nonghyup.com/sowonnh/82988/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0575",
     "region": "충남",
     "name": "송산농협",
-    "url": "http://songsan.nonghyup.com"
+    "url": "https://songsan.nonghyup.com/songsan/43988/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0577",
     "region": "충남",
     "name": "송악농협",
-    "url": "http://songak.nonghyup.com"
+    "url": "https://songak.nonghyup.com/songak/54746/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0578",
     "region": "충남",
     "name": "송악농협",
-    "url": "http://songark.nonghyup.com"
+    "url": "https://songark.nonghyup.com/songark/76127/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0593",
     "region": "충남",
     "name": "순성농협",
-    "url": "http://sunseong.nonghyup.com"
+    "url": "https://sunseong.nonghyup.com/sunseong/84571/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0608",
     "region": "충남",
     "name": "신양농협",
-    "url": "http://sinyang.nonghyup.com"
+    "url": "https://sinyang.nonghyup.com/sinyang/54000/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0611",
     "region": "충남",
     "name": "신평농협",
-    "url": "http://spnonghyup.nonghyup.com"
+    "url": "https://spnonghyup.nonghyup.com/spnonghyup/92956/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0613",
     "region": "충남",
     "name": "신풍농협",
-    "url": "http://sinpung.nonghyup.com"
+    "url": "https://sinpung.nonghyup.com/sinpung/62389/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0616",
     "region": "충남",
     "name": "아산원예농협",
-    "url": "http://asanwnh.nonghyup.com"
+    "url": "https://asanwnh.nonghyup.com/asanwnh/63126/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0625",
     "region": "충남",
     "name": "안면도농협",
-    "url": "http://anmyundo.nonghyupi.com/"
+    "url": "http://anmyundo.nonghyupi.com/xe/index.php?mid=m6_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0651",
     "region": "충남",
     "name": "양촌농협",
-    "url": "http://yangchon.nonghyup.com"
+    "url": "https://yangchon.nonghyup.com/yangchon/67569/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0662",
     "region": "충남",
     "name": "연무농협",
-    "url": "http://ymnh.nonghyup.com"
+    "url": "https://ymnh.nonghyup.com/ymnh/51606/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0665",
     "region": "충남",
     "name": "염치농협",
-    "url": "http://yeomchi.nonghyup.com"
+    "url": "https://yeomchi.nonghyup.com/yeomchi/54792/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0682",
@@ -1767,109 +2028,127 @@
     "id": "nh-0689",
     "region": "충남",
     "name": "예산농협",
-    "url": "http://yesan.nonghyup.com"
+    "url": "https://yesan.nonghyup.com/yesan/51472/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0690",
     "region": "충남",
     "name": "예산능금농협",
-    "url": "http://appleyesan.nonghyup.com"
+    "url": "https://appleyesan.nonghyup.com/appleyesan/59046/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0691",
     "region": "충남",
     "name": "예산중앙농협",
-    "url": "http://ysja.nonghyup.com"
+    "url": "https://ysja.nonghyup.com/ysja/62911/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0701",
     "region": "충남",
     "name": "오천농협",
-    "url": "http://ocheon.nonghyup.com"
+    "url": "https://ocheon.nonghyup.com/ocheon/98681/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0714",
     "region": "충남",
     "name": "온양농협",
-    "url": "http://oynh.nonghyup.com"
+    "url": "https://oynh.nonghyup.com/oynh/58383/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0733",
     "region": "충남",
     "name": "우강농협",
-    "url": "http://wookang.nonghyup.com"
+    "url": "https://wookang.nonghyup.com/wookang/38996/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0734",
     "region": "충남",
     "name": "우성농협",
-    "url": "http://woosung.nonghyup.com"
+    "url": "https://woosung.nonghyup.com/woosung/39764/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0738",
     "region": "충남",
     "name": "운산농협",
-    "url": "http://unsan.nonghyup.com"
+    "url": "https://unsan.nonghyup.com/unsan/82352/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0746",
     "region": "충남",
     "name": "웅천농협",
-    "url": "http://ungcheon.nonghyup.com"
+    "url": "https://ungcheon.nonghyup.com/ungcheon/44165/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0750",
     "region": "충남",
     "name": "원북농협",
-    "url": "http://wonbuk.nonghyup.com"
+    "url": "https://wonbuk.nonghyup.com/wonbuk/28649/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0761",
     "region": "충남",
     "name": "유구농협",
-    "url": "http://yugu.nonghyup.com"
+    "url": "https://yugu.nonghyup.com/yugu/71315/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0767",
     "region": "충남",
     "name": "음봉농협",
-    "url": "http://umbong.nonghyup.com"
+    "url": "https://umbong.nonghyup.com/umbong/75266/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0770",
     "region": "충남",
     "name": "음암농협",
-    "url": "http://eumam.nonghyup.com"
+    "url": "https://eumam.nonghyup.com/eumam/46311/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0771",
     "region": "충남",
     "name": "의당농협",
-    "url": "http://uidang.nonghyup.com"
+    "url": "https://uidang.nonghyup.com/uidang/64503/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0785",
     "region": "충남",
     "name": "이인농협",
-    "url": "http://iin.nonghyup.com"
+    "url": "https://iin.nonghyup.com/iin/36244/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0794",
     "region": "충남",
     "name": "인주농협",
-    "url": "http://injunh.nonghyup.com"
+    "url": "https://injunh.nonghyup.com/injunh/66773/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0813",
     "region": "충남",
     "name": "입장농협",
-    "url": "http://www.ibjang.nong21.co.kr"
+    "url": "http://ibjang.nonghyupi.com/xe/index.php?mid=m7_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0816",
     "region": "충남",
     "name": "장곡농협",
-    "url": "http://janggok.nonghyup.com"
+    "url": "https://janggok.nonghyup.com/janggok/38816/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0823",
@@ -1881,61 +2160,71 @@
     "id": "nh-0825",
     "region": "충남",
     "name": "장항농협",
-    "url": "http://janghangnh.nonghyup.com"
+    "url": "https://janghangnh.nonghyup.com/janghangnh/71807/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0842",
     "region": "충남",
     "name": "정미농협",
-    "url": "http://jungmi.nonghyup.com"
+    "url": "https://jungmi.nonghyup.com/jungmi/37134/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0843",
     "region": "충남",
     "name": "정산농협",
-    "url": "http://jeongsan.nonghyup.com"
+    "url": "https://jeongsan.nonghyup.com/jeongsan/67198/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0845",
     "region": "충남",
     "name": "정안농협",
-    "url": "http://www.albam4u.com"
+    "url": "http://www.albam4u.com/bsr/board.php?bo_table=notice",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0860",
     "region": "충남",
     "name": "주산농협",
-    "url": "http://jusan.nonghyup.com"
+    "url": "https://jusan.nonghyup.com/jusan/51651/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0873",
     "region": "충남",
     "name": "지곡농협",
-    "url": "http://jigok.nonghyup.com"
+    "url": "https://jigok.nonghyup.com/jigok/44932/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0882",
     "region": "충남",
     "name": "직산농협",
-    "url": "http://jiksan.nonghyup.com"
+    "url": "https://jiksan.nonghyup.com/jiksan/36600/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0891",
     "region": "충남",
     "name": "진산농협",
-    "url": "http://nhjinsan.nonghyup.com"
+    "url": "https://nhjinsan.nonghyup.com/nhjinsan/56055/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0923",
     "region": "충남",
     "name": "천북농협",
-    "url": "http://cheonbuk.nonghyupi.com"
+    "url": "http://cheonbuk.nonghyupi.com/xe/index.php?mid=m6_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0925",
     "region": "충남",
     "name": "천안농협",
-    "url": "http://canh.nonghyup.com"
+    "url": "https://canh.nonghyup.com/canh/54209/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0926",
@@ -1947,25 +2236,29 @@
     "id": "nh-0939",
     "region": "충남",
     "name": "청소농협",
-    "url": "http://cheongso.nonghyup.com"
+    "url": "https://cheongso.nonghyup.com/cheongso/66016/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0942",
     "region": "충남",
     "name": "청양농협",
-    "url": "http://cheongyang.nonghyup.com"
+    "url": "https://cheongyang.nonghyup.com/cheongyang/59194/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0959",
     "region": "충남",
     "name": "충서원예농협",
-    "url": "http://cswy.nonghyup.com"
+    "url": "https://cswy.nonghyup.com/cswy/35299/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0965",
     "region": "충남",
     "name": "탄천농협",
-    "url": "http://tannong.nonghyup.com"
+    "url": "https://tannong.nonghyup.com/tannong/72577/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0967",
@@ -1977,31 +2270,36 @@
     "id": "nh-0969",
     "region": "충남",
     "name": "태안농협",
-    "url": "http://taeannh.nonghyup.com"
+    "url": "https://taeannh.nonghyup.com/taeannh/44076/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0978",
     "region": "충남",
     "name": "판교농협",
-    "url": "http://pangyonh.nonghyup.com"
+    "url": "https://pangyonh.nonghyup.com/pangyonh/66917/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-1019",
     "region": "충남",
     "name": "한산농협",
-    "url": "http://www.hansan.nonghyupi.com"
+    "url": "http://hansan.nonghyupi.com/xe/index.php?mid=m6_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-1028",
     "region": "충남",
     "name": "합덕농협",
-    "url": "http://hapduk.nonghyup.com"
+    "url": "https://hapduk.nonghyup.com/hapduk/35796/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-1036",
     "region": "충남",
     "name": "해미농협",
-    "url": "http://haemi.nonghyup.com"
+    "url": "https://haemi.nonghyup.com/haemi/51875/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-1045",
@@ -2013,97 +2311,113 @@
     "id": "nh-1046",
     "region": "충남",
     "name": "홍북농협",
-    "url": "http://hongbuk.nonghyup.com"
+    "url": "https://hongbuk.nonghyup.com/hongbuk/42299/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-1048",
     "region": "충남",
     "name": "홍성농협",
-    "url": "http://hsnong.nonghyup.com"
+    "url": "https://hsnong.nonghyup.com/hsnong/45738/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-1057",
     "region": "충남",
     "name": "화성농협",
-    "url": "http://cgs.nonghyup.com"
+    "url": "https://cgs.nonghyup.com/cgs/35031/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0012",
     "region": "충북",
     "name": "감곡농협",
-    "url": "http://gamgok.nonghyup.com"
+    "url": "https://gamgok.nonghyup.com/gamgok/39266/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0016",
     "region": "충북",
     "name": "강내농협",
-    "url": "http://gn.nonghyup.com"
+    "url": "https://gn.nonghyup.com/gn/37045/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0110",
     "region": "충북",
     "name": "광혜원농협",
-    "url": "http://khwon.nonghyupi.com/"
+    "url": "http://khwon.nonghyupi.com/xe/index.php?mid=m6_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0135",
     "region": "충북",
     "name": "군자농협",
-    "url": "http://gunja.nonghyupi.com"
+    "url": "http://gunja.nonghyupi.com/xe/index.php?mid=m8_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0154",
     "region": "충북",
     "name": "금성농협",
-    "url": "http://jcks.nonghyup.com"
+    "url": "https://jcks.nonghyup.com/jcks/80715/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0156",
     "region": "충북",
     "name": "금왕농협",
-    "url": "http://www.kum.nong21.co.kr/"
+    "url": "http://kum.nong21.co.kr/xe/index.php?mid=m6_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0189",
     "region": "충북",
     "name": "남보은농협",
-    "url": "http://namboeun.nonghyup.com"
+    "url": "https://namboeun.nonghyup.com/namboeun/71995/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0210",
     "region": "충북",
     "name": "남제천농협",
-    "url": "http://namchechon.nonghyup.com"
+    "url": "https://namchechon.nonghyup.com/namchechon/2720/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0214",
     "region": "충북",
     "name": "남청주농협",
-    "url": "http://namcheongju.nonghyup.com"
+    "url": "https://namcheongju.nonghyup.com/namcheongju/49368/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0224",
     "region": "충북",
     "name": "내수농협",
-    "url": "http://naesu.nonghyup.com"
+    "url": "https://naesu.nonghyup.com/naesu/66623/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0242",
     "region": "충북",
     "name": "단양농협",
-    "url": "http://dynh.nonghyup.com"
+    "url": "https://dynh.nonghyup.com/dynh/48919/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0243",
     "region": "충북",
     "name": "단양소백농협",
-    "url": "http://dysb.nonghyup.com"
+    "url": "https://dysb.nonghyup.com/dysb/69264/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0262",
     "region": "충북",
     "name": "대소농협",
-    "url": "http://daeso.nonghyup.com"
+    "url": "https://daeso.nonghyup.com/daeso/71409/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0273",
@@ -2115,55 +2429,64 @@
     "id": "nh-0278",
     "region": "충북",
     "name": "덕산농협",
-    "url": "http://deoksannh.nonghyup.com"
+    "url": "https://deoksannh.nonghyup.com/deoksannh/35482/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0319",
     "region": "충북",
     "name": "동청주농협",
-    "url": "http://miwonnacf.nonghyup.com"
+    "url": "https://miwonnacf.nonghyup.com/miwonnacf/71901/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0322",
     "region": "충북",
     "name": "동충주농협",
-    "url": "http://umjung.nonghyup.com"
+    "url": "https://umjung.nonghyup.com/umjung/45070/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0341",
     "region": "충북",
     "name": "맹동농협",
-    "url": "http://md.nonghyup.com"
+    "url": "https://md.nonghyup.com/md/61894/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0360",
     "region": "충북",
     "name": "문백농협",
-    "url": "http://munbaek.nonghyup.com"
+    "url": "https://munbaek.nonghyup.com/munbaek/63621/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0379",
     "region": "충북",
     "name": "백운농협",
-    "url": "http://bwnh.nonghyup.com"
+    "url": "https://bwnh.nonghyup.com/bwnh/99942/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0392",
     "region": "충북",
     "name": "보은농협",
-    "url": "http://boeun.nonghyup.com"
+    "url": "https://boeun.nonghyup.com/boeun/78313/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0397",
     "region": "충북",
     "name": "봉양농협",
-    "url": "http://cjbynh.nonghyup.com"
+    "url": "https://cjbynh.nonghyup.com/cjbynh/41283/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0423",
     "region": "충북",
     "name": "북단양농협",
-    "url": "http://bukdanyang.nonghyup.com/"
+    "url": "https://bukdanyang.nonghyup.com/bukdanyang/51920/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0440",
@@ -2175,85 +2498,99 @@
     "id": "nh-0444",
     "region": "충북",
     "name": "불정농협",
-    "url": "http://bj.nonghyup.com"
+    "url": "https://bj.nonghyup.com/bj/34050/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0457",
     "region": "충북",
     "name": "산척농협",
-    "url": "http://sancheok.nonghyup.com"
+    "url": "https://sancheok.nonghyup.com/sancheok/21813/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0466",
     "region": "충북",
     "name": "삼성농협",
-    "url": "http://samsung.nonghyupi.com/"
+    "url": "http://samsung.nonghyupi.com/xe/index.php?mid=m6_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0490",
     "region": "충북",
     "name": "생극농협",
-    "url": "http://saenggeuk.nonghyup.com"
+    "url": "https://saenggeuk.nonghyup.com/saenggeuk/52846/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0534",
     "region": "충북",
     "name": "서청주농협",
-    "url": "http://seocheongju.nonghyup.com"
+    "url": "https://seocheongju.nonghyup.com/seocheongju/41723/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0536",
     "region": "충북",
     "name": "서충주농협",
-    "url": "http://scj.nonghyup.com"
+    "url": "https://scj.nonghyup.com/scj/40477/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0588",
     "region": "충북",
     "name": "수안보농협",
-    "url": "http://suanbonh.nonghyup.com"
+    "url": "https://suanbonh.nonghyup.com/suanbonh/37837/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0670",
     "region": "충북",
     "name": "영동농협",
-    "url": "http://yd.nonghyup.com"
+    "url": "https://yd.nonghyup.com/yd/60768/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0697",
     "region": "충북",
     "name": "오송농협",
-    "url": "http://osong.nonghyup.com"
+    "url": "https://osong.nonghyup.com/osong/42568/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0700",
     "region": "충북",
     "name": "오창농협",
-    "url": "http://ochangnh.nonghyup.com"
+    "url": "https://ochangnh.nonghyup.com/ochangnh/60020/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0707",
     "region": "충북",
     "name": "옥산농협",
-    "url": "http://oksan.nonghyup.com"
+    "url": "https://oksan.nonghyup.com/oksan/57161/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0711",
     "region": "충북",
     "name": "옥천농협",
-    "url": "http://oc.nonghyup.com/user/indexMain.do?siteId=oc"
+    "url": "https://oc.nonghyup.com/oc/50062/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0768",
     "region": "충북",
     "name": "음성농협",
-    "url": "http://eumseong.nonghyup.com"
+    "url": "https://eumseong.nonghyup.com/eumseong/36199/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0783",
     "region": "충북",
     "name": "이원농협",
-    "url": "http://leewonnh.nonghyup.com"
+    "url": "https://leewonnh.nonghyup.com/leewonnh/47919/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0784",
@@ -2265,91 +2602,106 @@
     "id": "nh-0852",
     "region": "충북",
     "name": "제천농협",
-    "url": "http://jcac.nonghyup.com"
+    "url": "https://jcac.nonghyup.com/jcac/69315/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0859",
     "region": "충북",
     "name": "주덕농협",
-    "url": "http://judeok.nonghyup.com"
+    "url": "https://judeok.nonghyup.com/judeok/37090/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0870",
     "region": "충북",
     "name": "중원농협",
-    "url": "http://jungwon.nonghyup.com"
+    "url": "https://jungwon.nonghyup.com/jungwon/37222/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0872",
     "region": "충북",
     "name": "증평농협",
-    "url": "http://jpnacf.nonghyup.com"
+    "url": "https://jpnacf.nonghyup.com/jpnacf/51964/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0912",
     "region": "충북",
     "name": "진천농협",
-    "url": "http://jcnh.nonghyup.com"
+    "url": "https://jcnh.nonghyup.com/jcnh/55868/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0933",
     "region": "충북",
     "name": "청남농협",
-    "url": "http://cheongnam.nonghyup.com"
+    "url": "https://cheongnam.nonghyup.com/cheongnam/55397/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0938",
     "region": "충북",
     "name": "청산농협",
-    "url": "http://cheongsan.nonghyup.com"
+    "url": "https://cheongsan.nonghyup.com/cheongsan/46820/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0945",
     "region": "충북",
     "name": "청주농협",
-    "url": "http://cheongjunh.nonghyup.com"
+    "url": "https://cheongjunh.nonghyup.com/cheongjunh/63342/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0947",
     "region": "충북",
     "name": "청천농협",
-    "url": "http://cheongcheon.nonghyup.com"
+    "url": "https://cheongcheon.nonghyup.com/cheongcheon/39856/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0949",
     "region": "충북",
     "name": "초평농협",
-    "url": "http://cpnh.nonghyup.com"
+    "url": "https://cpnh.nonghyup.com/cpnh/35209/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0950",
     "region": "충북",
     "name": "추풍령농협",
-    "url": "http://chupungryung.nonghyup.com"
+    "url": "https://chupungryung.nonghyup.com/chupungryung/81415/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0957",
     "region": "충북",
     "name": "충북원예농협",
-    "url": "https://cbapple.nonghyup.com"
+    "url": "https://cbapple.nonghyup.com/cbapple/34942/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0958",
     "region": "충북",
     "name": "충북인삼농협",
-    "url": "http://cbinsam.nonghyup.com"
+    "url": "https://cbinsam.nonghyup.com/cbinsam/63282/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0960",
     "region": "충북",
     "name": "충주농협",
-    "url": "http://cj.nonghyup.com"
+    "url": "https://cj.nonghyup.com/cj/68455/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-1010",
     "region": "충북",
     "name": "학산농협",
-    "url": "http://hsnonghyup.nonghyup.com"
+    "url": "https://hsnonghyup.nonghyup.com/hsnonghyup/51830/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-1040",
@@ -2361,97 +2713,113 @@
     "id": "nh-1063",
     "region": "충북",
     "name": "황간농협",
-    "url": "http://hg.nonghyup.com"
+    "url": "https://hg.nonghyup.com/hg/69667/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0010",
     "region": "강원",
     "name": "간동농협",
-    "url": "http://gandong.nonghyup.com"
+    "url": "https://gandong.nonghyup.com/gandong/50703/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0021",
     "region": "강원",
     "name": "강릉농협",
-    "url": "http://kr.nonghyup.com"
+    "url": "https://kr.nonghyup.com/kr/47379/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0022",
     "region": "강원",
     "name": "강릉원예농협",
-    "url": "http://gnwy.nonghyup.com"
+    "url": "https://gnwy.nonghyup.com/gnwy/78377/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0026",
     "region": "강원",
     "name": "강원인삼농협",
-    "url": "http://www.gangwoninsam.co.kr"
+    "url": "https://www.gangwoninsam.co.kr/board/free/list.html?board_no=1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0031",
     "region": "강원",
     "name": "강현농협",
-    "url": "http://ganghyun.nonghyup.com"
+    "url": "https://ganghyun.nonghyup.com/ganghyun/48403/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0040",
     "region": "강원",
     "name": "거진농협",
-    "url": "http://kujinnh.nonghyup.com"
+    "url": "https://kujinnh.nonghyup.com/kujinnh/82939/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0085",
     "region": "강원",
     "name": "공근농협",
-    "url": "http://gonggeun.nonghyup.com"
+    "url": "https://gonggeun.nonghyup.com/gonggeun/33737/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0140",
     "region": "강원",
     "name": "근덕농협",
-    "url": "http://gdnh.nonghyup.com"
+    "url": "https://gdnh.nonghyup.com/gdnh/71597/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0142",
     "region": "강원",
     "name": "금강농협",
-    "url": "http://gumgang.nonghyup.com"
+    "url": "https://gumgang.nonghyup.com/gumgang/34316/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0161",
     "region": "강원",
     "name": "기린농협",
-    "url": "http://injekirin.nonghyup.com"
+    "url": "https://injekirin.nonghyup.com/injekirin/83677/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0175",
     "region": "강원",
     "name": "김화농협",
-    "url": "http://kimhwanh.nonghyup.com"
+    "url": "https://kimhwanh.nonghyup.com/kimhwanh/84197/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0193",
     "region": "강원",
     "name": "남산농협",
-    "url": "http://namsannh.nonghyup.com"
+    "url": "https://namsannh.nonghyup.com/namsannh/26644/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0207",
     "region": "강원",
     "name": "남원주농협",
-    "url": "http://namwonju.nonghyup.com"
+    "url": "https://namwonju.nonghyup.com/namwonju/45022/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0222",
     "region": "강원",
     "name": "내면농협",
-    "url": "http://nm.nonghyup.com"
+    "url": "https://nm.nonghyup.com/user/indexSub.do?codyMenuSeq=4602235&siteId=nm",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0225",
     "region": "강원",
     "name": "내촌농협",
-    "url": "http://naechon.nonghyup.com"
+    "url": "https://naechon.nonghyup.com/naechon/43446/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0251",
@@ -2475,7 +2843,8 @@
     "id": "nh-0279",
     "region": "강원",
     "name": "도계농협",
-    "url": "http://dogyenh.nonghyup.com"
+    "url": "https://dogyenh.nonghyup.com/dogyenh/71503/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0301",
@@ -2487,169 +2856,197 @@
     "id": "nh-0311",
     "region": "강원",
     "name": "동송농협",
-    "url": "http://cheorwonrice.nonghyup.com"
+    "url": "https://cheorwonrice.nonghyup.com/cheorwonrice/57665/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0317",
     "region": "강원",
     "name": "동철원농협",
-    "url": "http://galmal.nonghyup.com"
+    "url": "https://galmal.nonghyup.com/galmal/53669/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0321",
     "region": "강원",
     "name": "동춘천농협",
-    "url": "http://dchnh.nonghyup.com"
+    "url": "https://dchnh.nonghyup.com/dchnh/40654/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0324",
     "region": "강원",
     "name": "동해농협",
-    "url": "http://dhnh.nonghyup.com"
+    "url": "https://dhnh.nonghyup.com/dhnh/35661/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0327",
     "region": "강원",
     "name": "동횡성농협",
-    "url": "http://dhs.nonghyup.com"
+    "url": "https://dhs.nonghyup.com/dhs/71456/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0329",
     "region": "강원",
     "name": "둔내농협",
-    "url": "http://dunnae.nonghyup.com"
+    "url": "https://dunnae.nonghyup.com/dunnae/36154/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0355",
     "region": "강원",
     "name": "묵호농협",
-    "url": "http://mukho.nonghyup.com"
+    "url": "https://mukho.nonghyup.com/mukho/45501/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0359",
     "region": "강원",
     "name": "문막농협",
-    "url": "http://munmak.nonghyup.com"
+    "url": "https://munmak.nonghyup.com/munmak/71948/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0398",
     "region": "강원",
     "name": "봉평농협",
-    "url": "http://bongpyeong.nonghyupi.com"
+    "url": "http://bongpyeong.nonghyupi.com/xe/index.php?mid=m6_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0420",
     "region": "강원",
     "name": "북강릉농협",
-    "url": "http://bkr.nonghyup.com"
+    "url": "https://bkr.nonghyup.com/bkr/65771/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0451",
     "region": "강원",
     "name": "사천농협",
-    "url": "http://scnh.nonghyupi.com"
+    "url": "http://scnh.nonghyupi.com/xe/index.php?mid=m6_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0468",
     "region": "강원",
     "name": "삼척농협",
-    "url": "http://samcheok.nonghyup.com"
+    "url": "https://samcheok.nonghyup.com/samcheok/63992/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0493",
     "region": "강원",
     "name": "서광농협",
-    "url": "http://seokwang.nonghyup.com"
+    "url": "https://seokwang.nonghyup.com/seokwang/73433/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0514",
     "region": "강원",
     "name": "서석농협",
-    "url": "http://seoseok.nonghyup.com"
+    "url": "https://seoseok.nonghyup.com/seoseok/45117/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0535",
     "region": "강원",
     "name": "서춘천농협",
-    "url": "http://sccnh.nonghyup.com"
+    "url": "https://sccnh.nonghyup.com/sccnh/72239/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0539",
     "region": "강원",
     "name": "서홍천농협",
-    "url": "http://shc.nonghyup.com"
+    "url": "https://shc.nonghyup.com/shc/51199/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0570",
     "region": "강원",
     "name": "소초농협",
-    "url": "http://www.socho.or.kr"
+    "url": "http://www.socho.or.kr/notice",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0572",
     "region": "강원",
     "name": "속초농협",
-    "url": "http://sokcho.nonghyup.com"
+    "url": "https://sokcho.nonghyup.com/sokcho/40565/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0604",
     "region": "강원",
     "name": "신림농협",
-    "url": "http://shinlimnh.nonghyup.com"
+    "url": "https://shinlimnh.nonghyup.com/shinlimnh/89013/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0606",
     "region": "강원",
     "name": "신북농협",
-    "url": "http://sinbuk.nonghyup.com"
+    "url": "https://sinbuk.nonghyup.com/sinbuk/75167/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0637",
     "region": "강원",
     "name": "안흥농협",
-    "url": "http://anheung.nonghyup.com"
+    "url": "https://anheung.nonghyup.com/anheung/33692/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0642",
     "region": "강원",
     "name": "양구군농협",
-    "url": "http://yanggu.nonghyup.com"
+    "url": "https://yanggu.nonghyup.com/yanggu/62763/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0649",
     "region": "강원",
     "name": "양양농협",
-    "url": "http://yyangnh.nonghyup.com"
+    "url": "https://yyangnh.nonghyup.com/yyangnh/54838/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0681",
     "region": "강원",
     "name": "영월농협",
-    "url": "http://www.donggangmaru.com"
+    "url": "https://www.donggangmaru.com/board/free/list.html?board_no=1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0688",
     "region": "강원",
     "name": "예미농협",
-    "url": "http://yemi.nonghyup.com"
+    "url": "https://yemi.nonghyup.com/yemi/24238/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0704",
     "region": "강원",
     "name": "옥계농협",
-    "url": "http://okgye.nonghyup.com"
+    "url": "https://okgye.nonghyup.com/okgye/72042/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0749",
     "region": "강원",
     "name": "원덕농협",
-    "url": "http://wdnh.nonghyup.com"
+    "url": "https://wdnh.nonghyup.com/wdnh/60572/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0752",
     "region": "강원",
     "name": "원주농협",
-    "url": "http://wj.nonghyup.com"
+    "url": "https://wj.nonghyup.com/wj/62717/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0753",
@@ -2661,31 +3058,36 @@
     "id": "nh-0792",
     "region": "강원",
     "name": "인제농협",
-    "url": "http://inje.nonghyup.com"
+    "url": "https://inje.nonghyup.com/inje/83551/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0804",
     "region": "강원",
     "name": "임계농협",
-    "url": "http://imgyenh.nonghyup.com"
+    "url": "https://imgyenh.nonghyup.com/imgyenh/88065/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0844",
     "region": "강원",
     "name": "정선농협",
-    "url": "http://jeongseon.nonghyup.com"
+    "url": "https://jeongseon.nonghyup.com/jeongseon/59733/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0889",
     "region": "강원",
     "name": "진부농협",
-    "url": "http://jinbu.nonghyup.com"
+    "url": "https://jinbu.nonghyup.com/jinbu/83936/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0931",
     "region": "강원",
     "name": "철원농협",
-    "url": "http://cheolwonnh.nonghyup.com"
+    "url": "https://cheolwonnh.nonghyup.com/cheolwonnh/88642/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0952",
@@ -2697,73 +3099,85 @@
     "id": "nh-0953",
     "region": "강원",
     "name": "춘천농협",
-    "url": "http://chuncheon.nonghyup.com"
+    "url": "https://chuncheon.nonghyup.com/user/indexSub.do?codyMenuSeq=991587764&siteId=chuncheon",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0954",
     "region": "강원",
     "name": "춘천원예농협",
-    "url": "http://chuncheonwonye.nonghyup.com"
+    "url": "https://chuncheonwonye.nonghyup.com/chuncheonwonye/53525/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0968",
     "region": "강원",
     "name": "태백농협",
-    "url": "http://tbnh.nonghyup.com"
+    "url": "https://tbnh.nonghyup.com/tbnh/51379/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0971",
     "region": "강원",
     "name": "토성농협",
-    "url": "http://toseong.nonghyup.com"
+    "url": "https://toseong.nonghyup.com/toseong/46489/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0979",
     "region": "강원",
     "name": "판부농협",
-    "url": "http://panboo.nonghyupi.com"
+    "url": "http://panboo.nonghyupi.com/xe/index.php?mid=m6_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0985",
     "region": "강원",
     "name": "평창농협",
-    "url": "http://pyeongchang.nonghyup.com"
+    "url": "https://pyeongchang.nonghyup.com/pyeongchang/60066/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-1008",
     "region": "강원",
     "name": "하조대농협",
-    "url": "http://hajodae.nonghyup.com"
+    "url": "https://hajodae.nonghyup.com/hajodae/59606/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-1018",
     "region": "강원",
     "name": "한반도농협",
-    "url": "http://hanbandonh.nonghyup.com"
+    "url": "https://hanbandonh.nonghyup.com/hanbandonh/69617/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-1050",
     "region": "강원",
     "name": "홍천농협",
-    "url": "http://hongcheon.nonghyup.com"
+    "url": "https://hongcheon.nonghyup.com/user/indexSub.do?codyMenuSeq=12844709&siteId=hongcheon",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-1061",
     "region": "강원",
     "name": "화천농협",
-    "url": "http://hwacheon.nonghyup.com"
+    "url": "https://hwacheon.nonghyup.com/hwacheon/47334/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-1062",
     "region": "강원",
     "name": "화촌농협",
-    "url": "http://hwachon.nonghyupi.com"
+    "url": "http://hwachon.nonghyupi.com/xe/index.php?mid=m5_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-1072",
     "region": "강원",
     "name": "횡성농협",
-    "url": "http://kwhsnh.nonghyup.com"
+    "url": "https://kwhsnh.nonghyup.com/kwhsnh/99369/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0001",
@@ -2775,43 +3189,50 @@
     "id": "nh-0004",
     "region": "경기",
     "name": "가산농협",
-    "url": "http://gasan.nonghyup.com"
+    "url": "https://gasan.nonghyup.com/gasan/80539/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0008",
     "region": "경기",
     "name": "가평군농협",
-    "url": "http://gpn.nonghyup.com"
+    "url": "https://gpn.nonghyup.com/gpn/42254/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0035",
     "region": "경기",
     "name": "개군농협",
-    "url": "http://www.gaegunnh.co.kr/"
+    "url": "http://gaegunnh.co.kr/bbs/board.php?bo_table=notice",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0036",
     "region": "경기",
     "name": "개성인삼농협",
-    "url": "http://www.nonghyup-gs.com/"
+    "url": "http://www.nonghyup-gs.com/%ec%b1%84%ec%9a%a9%ea%b3%b5%ea%b3%a0/",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0045",
     "region": "경기",
     "name": "경기동부원예농협",
-    "url": "https://dongbuwonye.nonghyup.com"
+    "url": "https://dongbuwonye.nonghyup.com/dongbuwonye/40744/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0046",
     "region": "경기",
     "name": "경기동부인삼농협",
-    "url": "http://kginsam.nonghyup.com"
+    "url": "https://kginsam.nonghyup.com/kginsam/84132/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0067",
     "region": "경기",
     "name": "고삼농협",
-    "url": "http://www.gosam.co.kr"
+    "url": "https://www.gosam.co.kr/bbs/board.php?bo_table=notice",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0077",
@@ -2823,241 +3244,281 @@
     "id": "nh-0083",
     "region": "경기",
     "name": "곤지암농협",
-    "url": "http://gonjiam.nonghyup.com"
+    "url": "https://gonjiam.nonghyup.com/gonjiam/40924/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0091",
     "region": "경기",
     "name": "과천농협",
-    "url": "http://gwacheon.nonghyup.com"
+    "url": "https://gwacheon.nonghyup.com/gwacheon/59495/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0094",
     "region": "경기",
     "name": "관인농협",
-    "url": "http://kinh.nonghyup.com"
+    "url": "https://kinh.nonghyup.com/kinh/65147/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0095",
     "region": "경기",
     "name": "광명농협",
-    "url": "http://gmnacf.nonghyup.com"
+    "url": "https://gmnacf.nonghyup.com/gmnacf/52394/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0101",
     "region": "경기",
     "name": "광적농협",
-    "url": "http://gwangjeok.nonghyup.com"
+    "url": "https://gwangjeok.nonghyup.com/gwangjeok/46167/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0103",
     "region": "경기",
     "name": "광주농협",
-    "url": "http://gjnh.nonghyup.com"
+    "url": "https://gjnh.nonghyup.com/gjnh/50748/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0109",
     "region": "경기",
     "name": "광탄농협",
-    "url": "http://kwangtan.nonghyup.com"
+    "url": "https://kwangtan.nonghyup.com/kwangtan/61771/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0117",
     "region": "경기",
     "name": "구리농협",
-    "url": "http://guri.nonghyup.com"
+    "url": "https://guri.nonghyup.com/bbs/guri/12619/1680167/artclView.do?layout=unknown",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0123",
     "region": "경기",
     "name": "구성농협",
-    "url": "http://gusung.nonghyup.com"
+    "url": "https://gusung.nonghyup.com/gusung/34629/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0136",
     "region": "경기",
     "name": "군자농협",
-    "url": "http://gunja.nonghyup.com"
+    "url": "https://gunja.nonghyup.com/gunja/39673/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0137",
     "region": "경기",
     "name": "군포농협",
-    "url": "http://gunpo.nonghyup.com"
+    "url": "https://gunpo.nonghyup.com/gunpo/59444/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0143",
     "region": "경기",
     "name": "금광농협",
-    "url": "http://geumgwang.nonghyup.com"
+    "url": "https://geumgwang.nonghyup.com/geumgwang/49007/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0148",
     "region": "경기",
     "name": "금사농협",
-    "url": "http://keumsa.nonghyup.com"
+    "url": "https://keumsa.nonghyup.com/keumsa/61675/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0159",
     "region": "경기",
     "name": "금촌농협",
-    "url": "http://kumchon.nonghyupi.com"
+    "url": "http://kumchon.nonghyupi.com/xe/index.php?mid=m6_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0163",
     "region": "경기",
     "name": "기흥농협",
-    "url": "https://giheung.nonghyup.com"
+    "url": "https://giheung.nonghyup.com/giheung/40879/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0170",
     "region": "경기",
     "name": "김포농협",
-    "url": "http://kimpo.nonghyup.com"
+    "url": "https://kimpo.nonghyup.com/kimpo/55960/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0172",
     "region": "경기",
     "name": "김포파주인삼농협",
-    "url": "http://www.gimpopajuinsam.com"
+    "url": "http://www.gimpopajuinsam.com/?c=user&mcd=opencenter_notice",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0186",
     "region": "경기",
     "name": "남면농협",
-    "url": "http://nmnh.nonghyup.com"
+    "url": "https://nmnh.nonghyup.com/nmnh/49458/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0192",
     "region": "경기",
     "name": "남사농협",
-    "url": "http://namsa.nonghyup.com"
+    "url": "https://namsa.nonghyup.com/namsa/69886/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0199",
     "region": "경기",
     "name": "남양농협",
-    "url": "http://namyangnh.nonghyup.com"
+    "url": "https://namyangnh.nonghyup.com/namyangnh/44524/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0256",
     "region": "경기",
     "name": "대덕농협",
-    "url": "http://daedeok.nonghyup.com"
+    "url": "https://daedeok.nonghyup.com/daedeok/57711/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0263",
     "region": "경기",
     "name": "대신농협",
-    "url": "http://daesin.nonghyup.com"
+    "url": "https://daesin.nonghyup.com/daesin/35388/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0265",
     "region": "경기",
     "name": "대월농협",
-    "url": "http://daewoll.nonghyup.com"
+    "url": "https://daewoll.nonghyup.com/daewoll/38771/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0283",
     "region": "경기",
     "name": "도척농협",
-    "url": "http://docheok.nonghyupi.com"
+    "url": "http://docheok.nonghyupi.com/xe/index.php?mid=m7_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0299",
     "region": "경기",
     "name": "동두천농협",
-    "url": "http://dongducheon.nonghyup.com"
+    "url": "https://dongducheon.nonghyup.com/dongducheon/63854/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0323",
     "region": "경기",
     "name": "동탄농협",
-    "url": "http://dongtan.nonghyup.com"
+    "url": "https://dongtan.nonghyup.com/dongtan/40789/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0334",
     "region": "경기",
     "name": "마도농협",
-    "url": "http://mado.nonghyup.com"
+    "url": "https://mado.nonghyup.com/mado/47269/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0336",
     "region": "경기",
     "name": "마장농협",
-    "url": "http://majang.nonghyup.com"
+    "url": "https://majang.nonghyup.com/majang/37582/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0344",
     "region": "경기",
     "name": "모가농협",
-    "url": "http://moga.nonghyup.com/"
+    "url": "https://moga.nonghyup.com/moga/99224/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0346",
     "region": "경기",
     "name": "모현농협",
-    "url": "http://mohyunnh.nonghyup.com"
+    "url": "https://mohyunnh.nonghyup.com/mohyunnh/43398/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0363",
     "region": "경기",
     "name": "미금농협",
-    "url": "http://migeum.nonghyup.com"
+    "url": "https://migeum.nonghyup.com/migeum/86306/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0364",
     "region": "경기",
     "name": "미양농협",
-    "url": "http://miyang.nonghyup.com"
+    "url": "https://miyang.nonghyup.com/miyang/48297/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0368",
     "region": "경기",
     "name": "반월농협",
-    "url": "http://banwol.nonghyup.com"
+    "url": "https://banwol.nonghyup.com/banwol/59246/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0375",
     "region": "경기",
     "name": "백석농협",
-    "url": "http://baekseok.nonghyup.com"
+    "url": "https://baekseok.nonghyup.com/baekseok/33871/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0377",
     "region": "경기",
     "name": "백암농협",
-    "url": "http://baegam.nonghyup.com"
+    "url": "https://baegam.nonghyup.com/baegam/55299/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0384",
     "region": "경기",
     "name": "벽제농협",
-    "url": "http://bjnh.nonghyup.com"
+    "url": "https://bjnh.nonghyup.com/bjnh/34227/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0387",
     "region": "경기",
     "name": "별내농협",
-    "url": "http://byeolnaenh.nonghyup.com"
+    "url": "https://byeolnaenh.nonghyup.com/byeolnaenh/40609/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0388",
     "region": "경기",
     "name": "보개농협",
-    "url": "http://bogae.nonghyup.com"
+    "url": "https://bogae.nonghyup.com/bogae/56147/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0406",
     "region": "경기",
     "name": "부발농협",
-    "url": "http://bubal.nonghyup.com"
+    "url": "https://bubal.nonghyup.com/bubal/42011/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0416",
     "region": "경기",
     "name": "부천농협",
-    "url": "http://bucheon.nonghyup.com"
+    "url": "https://bucheon.nonghyup.com/bucheon/55351/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0417",
@@ -3069,25 +3530,29 @@
     "id": "nh-0422",
     "region": "경기",
     "name": "북내농협",
-    "url": "http://bungnae.nonghyupi.com"
+    "url": "https://garak.nonghyupi.com/xe/index.php?mid=m6_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0432",
     "region": "경기",
     "name": "북시흥농협",
-    "url": "http://buksiheung.nonghyup.com"
+    "url": "https://buksiheung.nonghyup.com/buksiheung/34853/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0441",
     "region": "경기",
     "name": "북파주농협",
-    "url": "http://bukpaju.nonghyup.com"
+    "url": "https://bukpaju.nonghyup.com/bukpaju/77578/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0467",
     "region": "경기",
     "name": "삼죽농협",
-    "url": "http://samjuk.nonghyup.com"
+    "url": "https://samjuk.nonghyup.com/samjuk/22623/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0502",
@@ -3099,133 +3564,155 @@
     "id": "nh-0516",
     "region": "경기",
     "name": "서신농협",
-    "url": "http://seosinnh.nonghyup.com"
+    "url": "https://seosinnh.nonghyup.com/seosinnh/50447/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0518",
     "region": "경기",
     "name": "서안성농협",
-    "url": "http://seoanseong.nonghyup.com"
+    "url": "https://seoanseong.nonghyup.com/seoanseong/24193/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0521",
     "region": "경기",
     "name": "서운농협",
-    "url": "http://seoun.nonghyup.com"
+    "url": "https://seoun.nonghyup.com/seoun/62289/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0540",
     "region": "경기",
     "name": "서화성농협",
-    "url": "http://seohwaseong.nonghyup.com"
+    "url": "https://seohwaseong.nonghyup.com/seohwaseong/56525/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0548",
     "region": "경기",
     "name": "설성농협",
-    "url": "http://seolsung.nonghyup.com"
+    "url": "https://seolsung.nonghyup.com/seolsung/60342/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0550",
     "region": "경기",
     "name": "성남농협",
-    "url": "http://seongnam.nonghyup.com"
+    "url": "https://seongnam.nonghyup.com/seongnam/64181/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0562",
     "region": "경기",
     "name": "세종대왕농협",
-    "url": "http://neungseo.nonghyupi.com/"
+    "url": "http://sejongdaewangi.com/xe/index.php?mid=m7_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0571",
     "region": "경기",
     "name": "소흘농협",
-    "url": "http://sohl.nonghyup.com"
+    "url": "https://sohl.nonghyup.com/sohl/49636/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0576",
     "region": "경기",
     "name": "송산농협",
-    "url": "http://songsannh.nonghyup.com/user/indexMain.do?siteId=songsansagang"
+    "url": "https://songsannh.nonghyup.com/songsannh/49725/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0580",
     "region": "경기",
     "name": "송탄농협",
-    "url": "http://stac.nonghyup.com"
+    "url": "https://stac.nonghyup.com/stac/62530/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0582",
     "region": "경기",
     "name": "송포농협",
-    "url": "http://songpo.nonghyup.com"
+    "url": "https://songpo.nonghyup.com/songpo/37715/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0584",
     "region": "경기",
     "name": "수동농협",
-    "url": "http://sudong.nonghyup.com"
+    "url": "https://sudong.nonghyup.com/sudong/64457/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0589",
     "region": "경기",
     "name": "수원농협",
-    "url": "http://suwon.nonghyup.com"
+    "url": "https://suwon.nonghyup.com/suwon/96743/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0590",
     "region": "경기",
     "name": "수원원예농협",
-    "url": "http://suwonwonye.nonghyup.com"
+    "url": "https://suwonwonye.nonghyup.com/suwonwonye/70509/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0592",
     "region": "경기",
     "name": "수지농협",
-    "url": "http://suji.nonghyup.com"
+    "url": "https://suji.nonghyup.com/suji/60526/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0599",
     "region": "경기",
     "name": "신교하농협",
-    "url": "http://shingyoha.nonghyup.com"
+    "url": "https://shingyoha.nonghyup.com/shingyoha/67290/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0600",
     "region": "경기",
     "name": "신김포농협",
-    "url": "http://singimpo.nonghyup.com"
+    "url": "https://singimpo.nonghyup.com/singimpo/56636/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0602",
     "region": "경기",
     "name": "신도농협",
-    "url": "http://sindo.nonghyup.com"
+    "url": "https://sindo.nonghyup.com/sindo/46123/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0603",
     "region": "경기",
     "name": "신둔농협",
-    "url": "http://sindoon.nonghyup.com"
+    "url": "https://sindoon.nonghyup.com/user/indexSub.do?codyMenuSeq=7680329&siteId=sindoon",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0626",
     "region": "경기",
     "name": "안산농협",
-    "url": "http://ansan.nonghyup.com"
+    "url": "https://ansan.nonghyup.com/ansan/60914/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0627",
     "region": "경기",
     "name": "안성농협",
-    "url": "http://anseong.nonghyup.com"
+    "url": "https://anseong.nonghyup.com/anseong/33782/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0628",
     "region": "경기",
     "name": "안성원예농협",
-    "url": "http://asgs.nonghyup.com"
+    "url": "https://asgs.nonghyup.com/asgs/57572/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0629",
@@ -3237,313 +3724,365 @@
     "id": "nh-0631",
     "region": "경기",
     "name": "안양농협",
-    "url": "http://anyang.nonghyup.com"
+    "url": "https://anyang.nonghyup.com/anyang/33827/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0633",
     "region": "경기",
     "name": "안양원예농협",
-    "url": "http://aywy.nonghyup.com/"
+    "url": "https://aywy.nonghyup.com/aywy/2969/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0636",
     "region": "경기",
     "name": "안중농협",
-    "url": "http://anjung.nonghyup.com"
+    "url": "https://anjung.nonghyup.com/anjung/77291/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0644",
     "region": "경기",
     "name": "양동농협",
-    "url": "http://ydnh.nonghyup.com"
+    "url": "https://ydnh.nonghyup.com/ydnh/52709/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0647",
     "region": "경기",
     "name": "양서농협",
-    "url": "http://ysnh.nonghyup.com"
+    "url": "https://ysnh.nonghyup.com/ysnh/79356/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0648",
     "region": "경기",
     "name": "양성농협",
-    "url": "http://yss.nonghyup.com"
+    "url": "https://yss.nonghyup.com/yss/47224/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0650",
     "region": "경기",
     "name": "양주농협",
-    "url": "http://yangju.nonghyup.com"
+    "url": "https://yangju.nonghyup.com/yangju/44343/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0652",
     "region": "경기",
     "name": "양평농협",
-    "url": "http://yp.nonghyup.com"
+    "url": "https://yp.nonghyup.com/yp/72674/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0659",
     "region": "경기",
     "name": "여주농협",
-    "url": "http://yeoju.nonghyup.com/"
+    "url": "https://yeoju.nonghyup.com/yeoju/41855/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0663",
     "region": "경기",
     "name": "연천농협",
-    "url": "http://ycnacf.nonghyup.com"
+    "url": "https://ycnacf.nonghyup.com/ycnacf/93256/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0673",
     "region": "경기",
     "name": "영북농협",
-    "url": "http://youngbuk.nonghyup.com"
+    "url": "https://youngbuk.nonghyup.com/youngbuk/56729/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0685",
     "region": "경기",
     "name": "영중농협",
-    "url": "http://youngjung.nonghyup.com"
+    "url": "https://youngjung.nonghyup.com/youngjung/64779/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0695",
     "region": "경기",
     "name": "오산농협",
-    "url": "http://osan.nonghyup.com"
+    "url": "https://osan.nonghyup.com/osan/63900/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0699",
     "region": "경기",
     "name": "오정농협",
-    "url": "http://ohjung.nonghyup.com"
+    "url": "https://ohjung.nonghyup.com/ohjung/85878/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0703",
     "region": "경기",
     "name": "오포농협",
-    "url": "http://opo.nonghyupi.com"
+    "url": "http://opo.nonghyupi.com/xe/index.php?mid=m7_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0716",
     "region": "경기",
     "name": "와부농협",
-    "url": "http://wabu.nonghyup.com"
+    "url": "https://wabu.nonghyup.com/wabu/26776/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0725",
     "region": "경기",
     "name": "용문농협",
-    "url": "http://www.yongmunnacf.com"
+    "url": "http://www.yongmunnacf.com/xe/index.php?mid=m2_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0729",
     "region": "경기",
     "name": "용인농협",
-    "url": "http://yongin.nonghyup.com"
+    "url": "https://yongin.nonghyup.com/yongin/44387/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0748",
     "region": "경기",
     "name": "원당농협",
-    "url": "http://wondang.nonghyup.com"
+    "url": "https://wondang.nonghyup.com/wondang/4831/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0751",
     "region": "경기",
     "name": "원삼농협",
-    "url": "http://wonsam.nonghyup.com"
+    "url": "https://wonsam.nonghyup.com/wonsam/45815/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0755",
     "region": "경기",
     "name": "월롱농협",
-    "url": "http://wolrong.nonghyup.com"
+    "url": "https://wolrong.nonghyup.com/wolrong/52802/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0764",
     "region": "경기",
     "name": "율면농협",
-    "url": "http://www.yulmyeon.nonghyupi.com/"
+    "url": "http://yulmyeon.nonghyupi.com/xe/index.php?mid=m7_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0766",
     "region": "경기",
     "name": "은현농협",
-    "url": "http://eh.nonghyup.com"
+    "url": "https://eh.nonghyup.com/eh/61018/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0777",
     "region": "경기",
     "name": "의왕농협",
-    "url": "http://uiwang.nonghyup.com"
+    "url": "https://uiwang.nonghyup.com/uiwang/44120/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0778",
     "region": "경기",
     "name": "의정부농협",
-    "url": "http://ujb.nonghyup.com"
+    "url": "https://ujb.nonghyup.com/ujb/28843/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0779",
     "region": "경기",
     "name": "이동농협",
-    "url": "http://edongnh.nonghyup.com"
+    "url": "https://edongnh.nonghyup.com/edongnh/41415/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0786",
     "region": "경기",
     "name": "이천농협",
-    "url": "http://nhicheon.nonghyup.com"
+    "url": "https://nhicheon.nonghyup.com/nhicheon/53370/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0799",
     "region": "경기",
     "name": "일동농협",
-    "url": "http://ildongnh.nonghyup.com"
+    "url": "https://ildongnh.nonghyup.com/ildongnh/39041/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0801",
     "region": "경기",
     "name": "일산농협",
-    "url": "http://ilsan.nonghyup.com"
+    "url": "https://ilsan.nonghyup.com/ilsan/42792/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0803",
     "region": "경기",
     "name": "일죽농협",
-    "url": "http://iljuk.nonghyup.com"
+    "url": "https://iljuk.nonghyup.com/iljuk/61305/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0811",
     "region": "경기",
     "name": "임진농협",
-    "url": "http://imjin.nonghyup.com"
+    "url": "https://imjin.nonghyup.com/imjin/68598/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0826",
     "region": "경기",
     "name": "장호원농협",
-    "url": "http://janghowon.nonghyup.com"
+    "url": "https://janghowon.nonghyup.com/janghowon/54426/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0827",
     "region": "경기",
     "name": "장흥농협",
-    "url": "http://jangheung.nonghyup.com"
+    "url": "https://jangheung.nonghyup.com/jangheung/4042/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0829",
     "region": "경기",
     "name": "전곡농협",
-    "url": "http://jeongok.nonghyup.com"
+    "url": "https://jeongok.nonghyup.com/jeongok/83872/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0837",
     "region": "경기",
     "name": "점동농협",
-    "url": "http://jeomdong.nonghyupi.com"
+    "url": "http://jeomdong.nonghyupi.com/xe/index.php?mid=m6_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0854",
     "region": "경기",
     "name": "조리농협",
-    "url": "http://jori.nonghyup.com"
+    "url": "https://jori.nonghyup.com/jori/42882/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0856",
     "region": "경기",
     "name": "조암농협",
-    "url": "http://joam.nonghyup.com"
+    "url": "https://joam.nonghyup.com/joam/84067/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0862",
     "region": "경기",
     "name": "죽산농협",
-    "url": "http://juksannh.nonghyup.com"
+    "url": "https://juksannh.nonghyup.com/juksannh/42926/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0865",
     "region": "경기",
     "name": "중부농협",
-    "url": "http://jbnh.nonghyupi.com"
+    "url": "http://nhssnh.nonghyupi.com/xe/index.php?mid=m7_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0875",
     "region": "경기",
     "name": "지도농협",
-    "url": "http://jido.nonghyup.com"
+    "url": "https://jido.nonghyup.com/jido/52665/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0881",
     "region": "경기",
     "name": "지평농협",
-    "url": "http://jpnh.nonghyup.com"
+    "url": "https://jpnh.nonghyup.com/jpnh/67382/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0884",
     "region": "경기",
     "name": "진건농협",
-    "url": "http://jingun.nonghyup.com"
+    "url": "https://jingun.nonghyup.com/jingun/48447/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0898",
     "region": "경기",
     "name": "진접농협",
-    "url": "http://jinjub.nonghyup.com"
+    "url": "https://jinjub.nonghyup.com/jinjub/39132/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0930",
     "region": "경기",
     "name": "천현농협",
-    "url": "http://chnh.nonghyup.com"
+    "url": "https://chnh.nonghyup.com/chnh/68408/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0944",
     "region": "경기",
     "name": "청운농협",
-    "url": "http://cheongun.nonghyup.com"
+    "url": "https://cheongun.nonghyup.com/cheongun/73240/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0966",
     "region": "경기",
     "name": "탄현농협",
-    "url": "http://thanhyun.nonghyup.com"
+    "url": "https://thanhyun.nonghyup.com/thanhyun/38026/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0974",
     "region": "경기",
     "name": "퇴촌농협",
-    "url": "http://dknh.nonghyup.com"
+    "url": "https://tcnh.nonghyup.com/tcnh/73287/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0975",
     "region": "경기",
     "name": "파주농협",
-    "url": "http://paju.nonghyup.com"
+    "url": "https://paju.nonghyup.com/paju/46732/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0977",
     "region": "경기",
     "name": "판교낙생농협",
-    "url": "http://naksaeng.nonghyup.com"
+    "url": "https://naksaeng.nonghyup.com/naksaeng/53077/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0982",
     "region": "경기",
     "name": "팔탄농협",
-    "url": "http://paltan.nonghyup.com"
+    "url": "https://paltan.nonghyup.com/paltan/40389/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0983",
     "region": "경기",
     "name": "팽성농협",
-    "url": "http://paengseong.nonghyup.com"
+    "url": "https://paengseong.nonghyup.com/paengseong/53955/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0987",
     "region": "경기",
     "name": "평택농협",
-    "url": "http://pyeongtaek.nonghyup.com"
+    "url": "https://pyeongtaek.nonghyup.com/pyeongtaek/67106/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0988",
@@ -3555,49 +4094,57 @@
     "id": "nh-0990",
     "region": "경기",
     "name": "포곡농협",
-    "url": "http://pogok.nonghyup.com"
+    "url": "https://pogok.nonghyup.com/pogok/21948/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0991",
     "region": "경기",
     "name": "포천농협",
-    "url": "http://pocheon.nonghyup.com"
+    "url": "https://pocheon.nonghyup.com/pocheon/72089/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-1000",
     "region": "경기",
     "name": "하남농협",
-    "url": "http://nhhanam.nonghyup.com"
+    "url": "https://nhhanam.nonghyup.com/nhhanam/53208/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-1015",
     "region": "경기",
     "name": "한국화훼농협",
-    "url": "http://kflower.nonghyup.com"
+    "url": "https://kflower.nonghyup.com/kflower/101107/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-1044",
     "region": "경기",
     "name": "호법농협",
-    "url": "http://hobeop.nonghyup.com"
+    "url": "https://hobeop.nonghyup.com/hobeop/82161/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-1053",
     "region": "경기",
     "name": "화도농협",
-    "url": "http://hwado.nonghyup.com"
+    "url": "https://hwado.nonghyup.com/hwado/50567/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-1069",
     "region": "경기",
     "name": "회천농협",
-    "url": "http://hoecheon.nonghyup.com"
+    "url": "https://hoecheon.nonghyup.com/hoecheon/52486/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-1077",
     "region": "경기",
     "name": "흥천농협",
-    "url": "http://hcnacf.nonghyup.com"
+    "url": "https://hcnacf.nonghyup.com/hcnacf/73819/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0005",
@@ -3609,49 +4156,57 @@
     "id": "nh-0006",
     "region": "경남",
     "name": "가야농협",
-    "url": "http://gaya.nonghyup.com"
+    "url": "https://haeinsa.nonghyup.com:443/haeinsa/4727/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0038",
     "region": "경남",
     "name": "거제농협",
-    "url": "http://geoje.nonghyupi.com/"
+    "url": "http://geoje2.nonghyupi.com/xe/index.php?mid=m6_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0039",
     "region": "경남",
     "name": "거제해금강농협",
-    "url": "http://dongbunh.nonghyupi.com"
+    "url": "http://dongbunh.nonghyupi.com/xe/index.php?mid=m5_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0041",
     "region": "경남",
     "name": "거창농협",
-    "url": "http://geochang.nonghyup.com"
+    "url": "https://geochang.nonghyup.com/geochang/79559/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0042",
     "region": "경남",
     "name": "거창사과농협",
-    "url": "http://kcapple.nonghyup.com/"
+    "url": "https://kcapple.nonghyup.com/kcapple/71854/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0047",
     "region": "경남",
     "name": "경남단감원예농협",
-    "url": "http://dangam.nonghyupi.com"
+    "url": "http://dangam.nonghyupi.com/xe/index.php?mid=m2_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0069",
     "region": "경남",
     "name": "고성농협",
-    "url": "http://goseong.nonghyup.com"
+    "url": "https://goseong.nonghyup.com/goseong/52441/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0070",
     "region": "경남",
     "name": "고성동부농협",
-    "url": "http://ksdongbu.nonghyup.com"
+    "url": "https://ksdongbu.nonghyup.com/ksdongbu/37493/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0121",
@@ -3663,133 +4218,155 @@
     "id": "nh-0129",
     "region": "경남",
     "name": "군북농협",
-    "url": "http://kunbuk.nonghyup.com"
+    "url": "https://kunbuk.nonghyup.com/kunbuk/99130/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0144",
     "region": "경남",
     "name": "금남농협",
-    "url": "http://kn.nonghyup.com"
+    "url": "https://kn.nonghyup.com/kn/40166/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0155",
     "region": "경남",
     "name": "금오농협",
-    "url": "http://kumoh.nonghyup.com"
+    "url": "https://hadongkumoh.nonghyup.com/hadongkumoh/43259/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0173",
     "region": "경남",
     "name": "김해농협",
-    "url": "http://gimhae.nonghyupi.com"
+    "url": "http://gimhae.nonghyupi.com/xe/index.php?mid=m7_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0181",
     "region": "경남",
     "name": "남거창농협",
-    "url": "http://namgeochang.nonghyup.com"
+    "url": "https://namgeochang.nonghyup.com/namgeochang/66727/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0188",
     "region": "경남",
     "name": "남밀양농협",
-    "url": "http://namynacf.nonghyup.com"
+    "url": "https://namynacf.nonghyup.com/namynacf/59928/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0211",
     "region": "경남",
     "name": "남지농협",
-    "url": "http://namji.nonghyup.com"
+    "url": "https://namji.nonghyup.com/namji/40212/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0212",
     "region": "경남",
     "name": "남창원농협",
-    "url": "http://namchangwon.nonghyup.com"
+    "url": "https://namchangwon.nonghyup.com/namchangwon/99725/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0218",
     "region": "경남",
     "name": "남해농협",
-    "url": "http://nh.nonghyup.com"
+    "url": "https://nh.nonghyup.com/nh/86052/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0223",
     "region": "경남",
     "name": "내서농협",
-    "url": "http://naeseo.nonghyup.com"
+    "url": "https://seochangwon.nonghyup.com/seochangwon/43491/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0257",
     "region": "경남",
     "name": "대동농협",
-    "url": "http://ddnh.nonghyup.com"
+    "url": "https://ddnh.nonghyup.com/ddnh/78472/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0260",
     "region": "경남",
     "name": "대산농협",
-    "url": "http://hamandaesan.nonghyup.com"
+    "url": "https://hamandaesan.nonghyup.com/hamandaesan/45551/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0261",
     "region": "경남",
     "name": "대산농협",
-    "url": "http://ds.nonghyup.com"
+    "url": "https://ds.nonghyup.com/ds/74696/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0286",
     "region": "경남",
     "name": "동거창농협",
-    "url": "http://donggeochang.nonghyup.com"
+    "url": "https://donggeochang.nonghyup.com/donggeochang/79033/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0290",
     "region": "경남",
     "name": "동고성농협",
-    "url": "http://donggs.nonghyup.com"
+    "url": "https://donggs.nonghyup.com/donggs/68927/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0296",
     "region": "경남",
     "name": "동남해농협",
-    "url": "http://dongnamhae.nonghyup.com"
+    "url": "https://dongnamhae.nonghyup.com/dongnamhae/63946/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0305",
     "region": "경남",
     "name": "동부농협",
-    "url": "http://dongbu.nonghyup.com"
+    "url": "https://dongbu.nonghyup.com/dongbu/68833/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0313",
     "region": "경남",
     "name": "동읍농협",
-    "url": "http://duac.nonghyup.com"
+    "url": "https://duac.nonghyup.com/duac/45162/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0315",
     "region": "경남",
     "name": "동창원농협",
-    "url": "http://dongchangwon.nonghyup.com"
+    "url": "https://dongchangwon.nonghyup.com/dongchangwon/68881/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0330",
     "region": "경남",
     "name": "둔덕농협",
-    "url": "http://dundeok.nonghyupi.com"
+    "url": "http://dundeok.nonghyupi.com/xe/index.php?mid=m5_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0335",
     "region": "경남",
     "name": "마산시농협",
-    "url": "http://masansi.nonghyup.com"
+    "url": "https://masansi.nonghyup.com/masansi/53867/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0350",
     "region": "경남",
     "name": "무안농협",
-    "url": "http://mymuan.nonghyup.com/"
+    "url": "https://mymuan.nonghyup.com/mymuan/49191/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0361",
@@ -3801,7 +4378,8 @@
     "id": "nh-0365",
     "region": "경남",
     "name": "밀양농협",
-    "url": "http://my.nonghyup.com"
+    "url": "https://my.nonghyup.com/my/63667/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0403",
@@ -3813,91 +4391,106 @@
     "id": "nh-0407",
     "region": "경남",
     "name": "부북농협",
-    "url": "http://bubuk.nonghyup.com"
+    "url": "https://bubuk.nonghyup.com/bubuk/74555/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0428",
     "region": "경남",
     "name": "북부농협",
-    "url": "http://bukbu.nonghyup.com"
+    "url": "https://bukbu.nonghyup.com/bukbu/77492/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0439",
     "region": "경남",
     "name": "북창원농협",
-    "url": "http://bukchangwon.nonghyup.com"
+    "url": "https://bukchangwon.nonghyup.com/bukchangwon/77671/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0447",
     "region": "경남",
     "name": "사남농협",
-    "url": "http://sanam.nonghyupi.com"
+    "url": "http://sanam.nonghyupi.com/xe/index.php?mid=m6_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0448",
     "region": "경남",
     "name": "사등농협",
-    "url": "http://sadeung.nonghyupi.com/"
+    "url": "http://sadeung.nonghyupi.com/xe/index.php?mid=m6_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0450",
     "region": "경남",
     "name": "사천농협",
-    "url": "http://sacheon.nonghyupi.com"
+    "url": "http://sacheon.nonghyupi.com/xe/index.php?mid=m6_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0455",
     "region": "경남",
     "name": "산양농협",
-    "url": "http://sanyangnh.nonghyup.com"
+    "url": "https://sanyangnh.nonghyup.com/sanyangnh/41149/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0458",
     "region": "경남",
     "name": "산청군농협",
-    "url": "http://www.nscf.co.kr/"
+    "url": "http://nscf.co.kr/xe/index.php?mid=board_QnbN57",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0463",
     "region": "경남",
     "name": "삼랑진농협",
-    "url": "http://samrangjin.nonghyup.com"
+    "url": "https://samrangjin.nonghyup.com/samrangjin/60112/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0469",
     "region": "경남",
     "name": "삼천포농협",
-    "url": "http://scp.nonghyup.com"
+    "url": "https://scp.nonghyup.com/scp/56479/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0470",
     "region": "경남",
     "name": "삼칠농협",
-    "url": "http://samchil.nonghyup.com"
+    "url": "https://donghaman.nonghyup.com/donghaman/72136/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0475",
     "region": "경남",
     "name": "상남농협",
-    "url": "http://sangnam.nonghyup.com"
+    "url": "https://sangnam.nonghyup.com/sangnam/70274/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0476",
     "region": "경남",
     "name": "상동농협",
-    "url": "http://sd.nonghyup.com"
+    "url": "https://sd.nonghyup.com/sd/75949/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0477",
     "region": "경남",
     "name": "상북농협",
-    "url": "http://sangbuk.nonghyup.com"
+    "url": "https://sangbuk.nonghyup.com/sangbuk/21768/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0483",
     "region": "경남",
     "name": "새고성농협",
-    "url": "http://saegoseong.nonghyup.com"
+    "url": "https://saegoseong.nonghyup.com/saegoseong/62195/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0485",
@@ -3909,49 +4502,57 @@
     "id": "nh-0488",
     "region": "경남",
     "name": "새통영농협",
-    "url": "http://saetongyeong.nonghyup.com/"
+    "url": "https://saetongyeong.nonghyup.com/saetongyeong/21903/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0491",
     "region": "경남",
     "name": "생림농협",
-    "url": "http://saengnim.nonghyupi.com/"
+    "url": "http://saengnim.nonghyupi.com/xe/index.php?mid=m6_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0537",
     "region": "경남",
     "name": "서포농협",
-    "url": "http://seopo.nonghyupi.com"
+    "url": "http://seopo.nonghyupi.com/xe/index.php?mid=m5_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0583",
     "region": "경남",
     "name": "수동농협",
-    "url": "http://hamyangsudong.nonghyup.com"
+    "url": "https://hamyangsudong.nonghyup.com/hamyangsudong/35254/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0587",
     "region": "경남",
     "name": "수승대농협",
-    "url": "http://ssd.nonghyup.com"
+    "url": "https://ssd.nonghyup.com/ssd/37804/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0614",
     "region": "경남",
     "name": "신현농협",
-    "url": "https://shnh.nonghyup.com/"
+    "url": "https://shnh.nonghyup.com/shnh/58475/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0646",
     "region": "경남",
     "name": "양산농협",
-    "url": "http://dysnong.nonghyupi.com/"
+    "url": "http://dysnong.nonghyupi.com/xe/index.php?mid=m7_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0664",
     "region": "경남",
     "name": "연초농협",
-    "url": "http://yeoncho.nonghyupi.com"
+    "url": "http://yeoncho.nonghyupi.com/xe/index.php?mid=m5_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0674",
@@ -3963,37 +4564,43 @@
     "id": "nh-0709",
     "region": "경남",
     "name": "옥종농협",
-    "url": "http://okjong.nonghyup.com"
+    "url": "https://okjong.nonghyup.com/user/indexSub.do?codyMenuSeq=27319427&siteId=okjong",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0723",
     "region": "경남",
     "name": "용남농협",
-    "url": "http://yongnamnh.nonghyup.com"
+    "url": "https://yongnamnh.nonghyup.com/yongnamnh/60621/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0732",
     "region": "경남",
     "name": "용현농협",
-    "url": "http://yonghyeon.nonghyup.com"
+    "url": "https://yonghyeon.nonghyup.com/yonghyeon/73339/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0735",
     "region": "경남",
     "name": "우포농협",
-    "url": "http://up.nonghyup.com"
+    "url": "https://up.nonghyup.com/up/46869/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0744",
     "region": "경남",
     "name": "웅동농협",
-    "url": "http://ungdong.nonghyup.com"
+    "url": "https://ungdong.nonghyup.com/ungdong/44209/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0745",
     "region": "경남",
     "name": "웅상농협",
-    "url": "http://www.ungsang.com/"
+    "url": "http://ungsang.com/xe/index.php?mid=m6_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0747",
@@ -4011,91 +4618,106 @@
     "id": "nh-0772",
     "region": "경남",
     "name": "의령농협",
-    "url": "http://uir.nonghyup.com"
+    "url": "https://uir.nonghyup.com/uir/62625/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0780",
     "region": "경남",
     "name": "이방농협",
-    "url": "http://ibang.nonghyup.com"
+    "url": "https://ibang.nonghyup.com/ibang/42613/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0802",
     "region": "경남",
     "name": "일운농협",
-    "url": "http://www.ilwoonnh.com"
+    "url": "http://ilwoonnh.com/xe/index.php?mid=notice",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0818",
     "region": "경남",
     "name": "장목농협",
-    "url": "http://jangmok.nonghyupi.com"
+    "url": "http://jangmok.nonghyupi.com/xe/index.php?mid=m6_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0822",
     "region": "경남",
     "name": "장승포농협",
-    "url": "http://jangseungpo.nonghyupi.com/"
+    "url": "http://jangseungpo.nonghyupi.com/xe/index.php?mid=m6_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0824",
     "region": "경남",
     "name": "장유농협",
-    "url": "http://jangyunh.nonghyup.com"
+    "url": "https://jangyunh.nonghyup.com/jangyunh/48492/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0841",
     "region": "경남",
     "name": "정동농협",
-    "url": "http://jeongdong.nonghyupi.com"
+    "url": "http://jeongdong.nonghyupi.com/xe/index.php?mid=m6_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0861",
     "region": "경남",
     "name": "주촌농협",
-    "url": "http://juchonnh.nonghyup.com"
+    "url": "https://juchonnh.nonghyup.com/juchonnh/89124/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0874",
     "region": "경남",
     "name": "지곡농협",
-    "url": "http://jigok.nonghyup.com/"
+    "url": "https://jigok.nonghyup.com/jigok/44932/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0877",
     "region": "경남",
     "name": "지리산마천농협",
-    "url": "http://jmc.nonghyup.com"
+    "url": "https://jmc.nonghyup.com/user/indexSub.do?codyMenuSeq=23955156&siteId=jmc",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0878",
     "region": "경남",
     "name": "지리산청학농협",
-    "url": "http://cheonghak.nonghyup.com"
+    "url": "https://cheonghak.nonghyup.com/cheonghak/65938/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0887",
     "region": "경남",
     "name": "진례농협",
-    "url": "http://jrac.nonghyup.com"
+    "url": "https://jrac.nonghyup.com/jrac/49280/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0890",
     "region": "경남",
     "name": "진북농협",
-    "url": "http://jinbuk.nonghyup.com"
+    "url": "https://jinbuk.nonghyup.com/jinbuk/61474/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0894",
     "region": "경남",
     "name": "진영농협",
-    "url": "http://jinyoung.nonghyup.com"
+    "url": "https://jinyoung.nonghyup.com/jinyoung/61568/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0897",
     "region": "경남",
     "name": "진전농협",
-    "url": "http://www.jjnonghyup.com"
+    "url": "https://www.jjnonghyup.com/bbs/board.php?bo_table=board_comm1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0899",
@@ -4107,43 +4729,50 @@
     "id": "nh-0900",
     "region": "경남",
     "name": "진주금산농협",
-    "url": "http://geumsan.nonghyup.com"
+    "url": "https://geumsan.nonghyup.com/geumsan/36823/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0901",
     "region": "경남",
     "name": "진주남부농협",
-    "url": "http://jinjunambu.nonghyup.com"
+    "url": "https://jinjunambu.nonghyup.com/user/indexSub.do?codyMenuSeq=2023748&siteId=jinjunambu",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0902",
     "region": "경남",
     "name": "진주대곡농협",
-    "url": "http://daegok.nonghyup.com"
+    "url": "https://daegok.nonghyup.com/daegok/35343/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0903",
     "region": "경남",
     "name": "진주동부농협",
-    "url": "http://jinjudongbu.nonghyup.com"
+    "url": "https://jinjudongbu.nonghyup.com/jinjudongbu/69367/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0904",
     "region": "경남",
     "name": "진주문산농협",
-    "url": "http://munsannh.nonghyup.com"
+    "url": "https://munsannh.nonghyup.com/munsannh/75066/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0905",
     "region": "경남",
     "name": "진주북부농협",
-    "url": "http://ijinju.nonghyup.com"
+    "url": "https://ijinju.nonghyup.com/ijinju/73631/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0906",
     "region": "경남",
     "name": "진주서부농협",
-    "url": "http://jinjuseobu.nonghyup.com"
+    "url": "https://jinjuseobu.nonghyup.com/jinjuseobu/36690/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0907",
@@ -4155,37 +4784,43 @@
     "id": "nh-0908",
     "region": "경남",
     "name": "진주원예농협",
-    "url": "http://jinjuwonye.nonghyup.com"
+    "url": "https://jinjuwonye.nonghyup.com/jinjuwonye/38861/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0909",
     "region": "경남",
     "name": "진주중부농협",
-    "url": "http://jbnh.nonghyup.com"
+    "url": "https://jbnh.nonghyup.com/bbs/jbnh/13510/1679677/artclView.do?layout=unknown",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0910",
     "region": "경남",
     "name": "진주진양농협",
-    "url": "https://jinjujinyang.nonghyup.com"
+    "url": "https://jinjujinyang.nonghyup.com/jinjujinyang/2651/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0914",
     "region": "경남",
     "name": "진해농협",
-    "url": "http://jinhae.nonghyup.com"
+    "url": "https://jinhae.nonghyup.com/jinhae/61520/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0917",
     "region": "경남",
     "name": "창선농협",
-    "url": "http://changsun.nonghyup.com"
+    "url": "https://changsun.nonghyup.com/changsun/77801/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0919",
     "region": "경남",
     "name": "창원원예농협",
-    "url": "http://changwonwonhyup.nonghyup.com"
+    "url": "https://changwonwonhyup.nonghyup.com/changwonwonhyup/47557/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0920",
@@ -4197,19 +4832,22 @@
     "id": "nh-0934",
     "region": "경남",
     "name": "청도농협",
-    "url": "http://chongdo.nonghyup.com"
+    "url": "https://chongdo.nonghyup.com/user/indexSub.do?codyMenuSeq=2679060&siteId=chongdo",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0972",
     "region": "경남",
     "name": "통영농협",
-    "url": "http://ty.nonghyup.com"
+    "url": "https://ty.nonghyup.com/ty/39945/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-1002",
     "region": "경남",
     "name": "하동농협",
-    "url": "http://hadong.nonghyup.com"
+    "url": "https://hadong.nonghyup.com/hadong/34808/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-1004",
@@ -4221,61 +4859,71 @@
     "id": "nh-1009",
     "region": "경남",
     "name": "하청농협",
-    "url": "http://hachung.nonghyupi.com"
+    "url": "http://hachung.nonghyupi.com/xe/index.php?mid=m6_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-1017",
     "region": "경남",
     "name": "한림농협",
-    "url": "http://hanlm.nonghyup.com"
+    "url": "https://hanlm.nonghyup.com/user/indexSub.do?codyMenuSeq=2749695&siteId=hanlm",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-1020",
     "region": "경남",
     "name": "한산농협",
-    "url": "http://hansan.nonghyup.com"
+    "url": "https://hansan.nonghyup.com/hansan/86771/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-1023",
     "region": "경남",
     "name": "함양농협",
-    "url": "http://jhn.nonghyup.com"
+    "url": "https://jhn.nonghyup.com/jhn/54517/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-1029",
     "region": "경남",
     "name": "합천농협",
-    "url": "http://hcjb.nonghyup.com"
+    "url": "https://hcjb.nonghyup.com/hcjb/55727/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-1030",
     "region": "경남",
     "name": "합천동부농협",
-    "url": "http://hcdongbu.nonghyup.com"
+    "url": "https://hcdongbu.nonghyup.com/hcdongbu/75808/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-1031",
     "region": "경남",
     "name": "합천새남부농협",
-    "url": "http://hapcheonsaenambu.nonghyup.com"
+    "url": "https://hapcheonsaenambu.nonghyup.com/hapcheonsaenambu/71758/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-1033",
     "region": "경남",
     "name": "합천호농협",
-    "url": "http://hapcheonhonh.nonghyup.com"
+    "url": "https://hapcheonhonh.nonghyup.com/hapcheonhonh/35616/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-1052",
     "region": "경남",
     "name": "화개악양농협",
-    "url": "http://hwagaeakyang.nonghyup.com"
+    "url": "https://hwagaeakyang.nonghyup.com/user/indexSub.do?codyMenuSeq=673967144&siteId=hwagaeakyang",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0003",
     "region": "경북",
     "name": "가산농협",
-    "url": "http://kasan.nonghyup.com"
+    "url": "https://kasan.nonghyup.com/kasan/54604/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0013",
@@ -4287,7 +4935,8 @@
     "id": "nh-0015",
     "region": "경북",
     "name": "강구농협",
-    "url": "http://www.ganggunh.com/"
+    "url": "https://ganggunh.com/bbs/board.php?bo_table=ggb_noti&wr_id=477",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0017",
@@ -4299,55 +4948,64 @@
     "id": "nh-0049",
     "region": "경북",
     "name": "경산농협",
-    "url": "http://kyungsan.nonghyup.com"
+    "url": "https://kyungsan.nonghyup.com/kyungsan/43304/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0052",
     "region": "경북",
     "name": "경주농협",
-    "url": "http://gyeongju.nonghyupi.com/"
+    "url": "http://gyeongju.nonghyupi.com/xe/index.php?mid=m6_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0058",
     "region": "경북",
     "name": "고경농협",
-    "url": "http://gokyung.nonghyup.com"
+    "url": "https://gokyung.nonghyup.com/gokyung/37357/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0061",
     "region": "경북",
     "name": "고령농협",
-    "url": "http://goryeongnh.nonghyup.com"
+    "url": "https://goryeongnh.nonghyup.com/goryeongnh/69515/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0073",
     "region": "경북",
     "name": "고아농협",
-    "url": "http://goa.nonghyup.com"
+    "url": "https://goa.nonghyup.com/goa/50838/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0084",
     "region": "경북",
     "name": "공검농협",
-    "url": "http://gonggeom.nonghyup.com"
+    "url": "https://gonggeom.nonghyup.com/gonggeom/37402/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0089",
     "region": "경북",
     "name": "공성농협",
-    "url": "http://gongsung.nonghyup.com"
+    "url": "https://gongsung.nonghyup.com/gongsung/39357/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0116",
     "region": "경북",
     "name": "구룡포농협",
-    "url": "http://guryongpo.nonghyup.com"
+    "url": "https://guryongpo.nonghyup.com/guryongpo/75019/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0119",
     "region": "경북",
     "name": "구미농협",
-    "url": "http://kumi.nonghyup.com"
+    "url": "https://kumi.nonghyup.com/kumi/37537/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0122",
@@ -4359,19 +5017,22 @@
     "id": "nh-0153",
     "region": "경북",
     "name": "금성농협",
-    "url": "http://gsnice.nonghyup.com"
+    "url": "https://gsnice.nonghyup.com/gsnice/79801/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0160",
     "region": "경북",
     "name": "금호농협",
-    "url": "http://kumho.nonghyup.com"
+    "url": "https://kumho.nonghyup.com/kumho/89990/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0167",
     "region": "경북",
     "name": "김천농협",
-    "url": "http://www.kchanaro.co.kr"
+    "url": "https://kchanaro.nonghyup.com/kchanaro/66325/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0169",
@@ -4383,49 +5044,57 @@
     "id": "nh-0180",
     "region": "경북",
     "name": "낙동농협",
-    "url": "http://nakdong.nonghyup.com"
+    "url": "https://nakdong.nonghyup.com/nakdong/41547/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0194",
     "region": "경북",
     "name": "남상주농협",
-    "url": "http://namsangju.nonghyup.com"
+    "url": "https://namsangju.nonghyup.com/namsangju/73537/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0198",
     "region": "경북",
     "name": "남안동농협",
-    "url": "http://www.n-andong.com"
+    "url": "https://n-andong.com/adshop/index.php?doc=program/board.php&bo_table=notice_iljik",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0201",
     "region": "경북",
     "name": "남영양농협",
-    "url": "http://www.ipam21.com"
+    "url": "https://ipam21.com/new/bbs/board.php?bo_table=notice",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0202",
     "region": "경북",
     "name": "남예천농협",
-    "url": "http://www.yecheon21.com/pungyang/"
+    "url": "https://namycnh.com/shop/index.php?doc=program/board.php&bo_table=pungyangnotice",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0203",
     "region": "경북",
     "name": "남울진농협",
-    "url": "http://namuljin.nonghyup.com"
+    "url": "https://namuljin.nonghyup.com/namuljin/24103/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0213",
     "region": "경북",
     "name": "남청송농협",
-    "url": "http://www.namcheongsong.com/"
+    "url": "http://namcheongsong.com/new/bbs/board.php?bo_table=notfice",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0217",
     "region": "경북",
     "name": "남포항농협",
-    "url": "http://nampohang.nonghyup.com"
+    "url": "https://nampohang.nonghyup.com/nampohang/94265/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0221",
@@ -4437,13 +5106,15 @@
     "id": "nh-0238",
     "region": "경북",
     "name": "다산농협",
-    "url": "http://nhdasan.nonghyup.com"
+    "url": "https://nhdasan.nonghyup.com/nhdasan/54649/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0241",
     "region": "경북",
     "name": "다인농협",
-    "url": "https://dain.nonghyup.com"
+    "url": "https://dain.nonghyup.com/dain/51740/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0250",
@@ -4455,7 +5126,8 @@
     "id": "nh-0259",
     "region": "경북",
     "name": "대산농협",
-    "url": "http://dsnh.nonghyupi.com"
+    "url": "http://dsnh.nonghyupi.com/xe/index.php?mid=m7_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0287",
@@ -4467,19 +5139,22 @@
     "id": "nh-0289",
     "region": "경북",
     "name": "동고령농협",
-    "url": "http://dongkoryung.nonghyup.com"
+    "url": "https://dongkoryung.nonghyup.com/dongkoryung/42110/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0293",
     "region": "경북",
     "name": "동구미농협",
-    "url": "http://donggumi.nonghyup.com"
+    "url": "https://donggumi.nonghyup.com/donggumi/2592/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0302",
     "region": "경북",
     "name": "동명농협",
-    "url": "https://dongmyung.nonghyup.com"
+    "url": "https://dongmyung.nonghyup.com/dongmyung/59362/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0303",
@@ -4491,85 +5166,99 @@
     "id": "nh-0312",
     "region": "경북",
     "name": "동안동농협",
-    "url": "http://www.dongandong.com/"
+    "url": "https://dongandong.com/dongandong/87736/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0318",
     "region": "경북",
     "name": "동청도농협",
-    "url": "http://cdsd.nonghyup.com"
+    "url": "https://cdsd.nonghyup.com/cdsd/77735/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0325",
     "region": "경북",
     "name": "동해농협",
-    "url": "http://donghaenh.nonghyup.com"
+    "url": "https://donghaenh.nonghyup.com/donghaenh/79103/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0340",
     "region": "경북",
     "name": "매전농협",
-    "url": "http://mj.nonghyup.com"
+    "url": "https://mj.nonghyup.com/mj/49324/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0345",
     "region": "경북",
     "name": "모서농협",
-    "url": "http://moseo.nonghyup.com"
+    "url": "https://moseo.nonghyup.com/moseo/37626/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0351",
     "region": "경북",
     "name": "무을농협",
-    "url": "http://muul.nonghyup.com"
+    "url": "https://muul.nonghyup.com/muul/66479/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0356",
     "region": "경북",
     "name": "문경농협",
-    "url": "http://mk.nonghyup.com"
+    "url": "https://mk.nonghyup.com/mk/49413/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0362",
     "region": "경북",
     "name": "물야농협",
-    "url": "http://mulya.nonghyup.com"
+    "url": "https://mulya.nonghyup.com/mulya/61940/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0385",
     "region": "경북",
     "name": "벽진농협",
-    "url": "http://byeokjin.nonghyup.com"
+    "url": "https://byeokjin.nonghyup.com/byeokjin/86559/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0399",
     "region": "경북",
     "name": "봉화농협",
-    "url": "http://bonghwa.nonghyup.com"
+    "url": "https://bonghwa.nonghyup.com/bonghwa/34360/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0426",
     "region": "경북",
     "name": "북면농협",
-    "url": "http://bukmyeon.nonghyup.com"
+    "url": "https://bukmyeon.nonghyup.com/bukmyeon/89936/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0430",
     "region": "경북",
     "name": "북삼농협",
-    "url": "http://buksamnh.nonghyup.com"
+    "url": "https://buksamnh.nonghyup.com/buksamnh/34674/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0434",
     "region": "경북",
     "name": "북안농협",
-    "url": "http://bukan.nonghyup.com"
+    "url": "https://bukan.nonghyup.com/bukan/48829/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0435",
     "region": "경북",
     "name": "북안동농협",
-    "url": "http://www.andongma.com/"
+    "url": "http://andongma.com/board/bbs/board.php?bo_table=nettice",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0436",
@@ -4587,31 +5276,36 @@
     "id": "nh-0449",
     "region": "경북",
     "name": "사벌농협",
-    "url": "http://sanong.nonghyup.com"
+    "url": "https://sabeol.nonghyup.com/sabeol/43214/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0480",
     "region": "경북",
     "name": "상주농협",
-    "url": "http://sangju.nonghyupi.com/"
+    "url": "http://sangju.nonghyupi.com/xe/index.php?mid=m7_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0481",
     "region": "경북",
     "name": "상주원예농협",
-    "url": "http://sjwh.nonghyup.com"
+    "url": "https://sjwh.nonghyup.com/sjwh/84982/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0484",
     "region": "경북",
     "name": "새김천농협",
-    "url": "http://eomo.nonghyupi.com"
+    "url": "https://garak.nonghyupi.com/xe/index.php?mid=m6_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0486",
     "region": "경북",
     "name": "새의성농협",
-    "url": "http://saeus.nonghyup.com"
+    "url": "https://saeus.nonghyup.com/saeus/56384/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0487",
@@ -4623,67 +5317,78 @@
     "id": "nh-0500",
     "region": "경북",
     "name": "서문경농협",
-    "url": "http://smk.nonghyup.com"
+    "url": "https://smk.nonghyup.com/smk/67429/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0503",
     "region": "경북",
     "name": "서부농협",
-    "url": "http://www.sbnh.nonghyupi.com/xe/"
+    "url": "http://sbnh.nonghyupi.com/xe/index.php?mid=m6_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0510",
     "region": "경북",
     "name": "서상주농협",
-    "url": "http://seosangju.nonghyup.com"
+    "url": "https://seosangju.nonghyup.com/seosangju/49503/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0517",
     "region": "경북",
     "name": "서안동농협",
-    "url": "http://www.s-andong.com/"
+    "url": "https://s-andong.com/board/index.php?doc=program/board.php&bo_table=newm36",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0526",
     "region": "경북",
     "name": "서의성농협",
-    "url": "http://susnh.nonghyup.com"
+    "url": "https://susnh.nonghyup.com/susnh/38906/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0533",
     "region": "경북",
     "name": "서청도농협",
-    "url": "http://scd.nonghyup.com"
+    "url": "https://scd.nonghyup.com/scd/40433/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0538",
     "region": "경북",
     "name": "서포항농협",
-    "url": "http://sph.nonghyup.com"
+    "url": "https://sph.nonghyup.com/sph/51334/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0543",
     "region": "경북",
     "name": "석적농협",
-    "url": "http://seokjeok.nonghyup.com"
+    "url": "https://seokjeok.nonghyup.com/seokjeok/45598/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0544",
     "region": "경북",
     "name": "선남농협",
-    "url": "http://sunnam.nonghyup.com"
+    "url": "https://sunnam.nonghyup.com/sunnam/88916/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0546",
     "region": "경북",
     "name": "선산농협",
-    "url": "http://seonsan.nonghyup.com"
+    "url": "https://seonsan.nonghyup.com/seonsan/64273/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0556",
     "region": "경북",
     "name": "성주농협",
-    "url": "http://seongju.nonghyup.com/user/indexMain.do?siteId=tjdwnshdguq"
+    "url": "https://seongju.nonghyup.com/seongju/70321/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0557",
@@ -4695,7 +5400,8 @@
     "id": "nh-0585",
     "region": "경북",
     "name": "수륜농협",
-    "url": "http://suryun.nonghyup.com"
+    "url": "https://suryun.nonghyup.com/suryun/62578/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0598",
@@ -4707,19 +5413,22 @@
     "id": "nh-0601",
     "region": "경북",
     "name": "신녕농협",
-    "url": "http://sn.nonghyup.com"
+    "url": "https://sn.nonghyup.com/sn/70368/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0612",
     "region": "경북",
     "name": "신포항농협",
-    "url": "http://sinpohang.nonghyup.com"
+    "url": "https://sinpohang.nonghyup.com/user/indexSub.do?codyMenuSeq=1882145&siteId=sinpohang",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0615",
     "region": "경북",
     "name": "쌍림농협",
-    "url": "http://ssanglim.nonghyup.com"
+    "url": "https://ssanglim.nonghyup.com/ssanglim/80762/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0618",
@@ -4731,85 +5440,99 @@
     "id": "nh-0619",
     "region": "경북",
     "name": "안강농협",
-    "url": "http://angang.nonghyup.com"
+    "url": "https://angang.nonghyup.com/angang/67940/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0620",
     "region": "경북",
     "name": "안계농협",
-    "url": "http://angye.nonghyup.com"
+    "url": "https://angye.nonghyup.com/angye/60868/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0622",
     "region": "경북",
     "name": "안동농협",
-    "url": "http://www.adnacf.co.kr"
+    "url": "https://adnacf.co.kr/web/bbs/board.php?bo_table=notice",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0624",
     "region": "경북",
     "name": "안동와룡농협",
-    "url": "http://www.waryong21.com"
+    "url": "https://waryong21.com/new/bbs/intro.php",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0635",
     "region": "경북",
     "name": "안정농협",
-    "url": "http://anjungnh.nonghyup.com"
+    "url": "https://anjungnh.nonghyup.com/anjungnh/77354/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0638",
     "region": "경북",
     "name": "압량농협",
-    "url": "http://apryang.nonghyup.com"
+    "url": "https://apryang.nonghyup.com/apryang/77421/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0641",
     "region": "경북",
     "name": "약목농협",
-    "url": "http://yakmok.nonghyup.com"
+    "url": "https://yakmok.nonghyup.com/yakmok/46257/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0643",
     "region": "경북",
     "name": "양남농협",
-    "url": "http://yangnam.nonghyupi.com/xe/"
+    "url": "http://yangnam.nonghyupi.com/xe/index.php?mid=m6_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0668",
     "region": "경북",
     "name": "영덕농협",
-    "url": "http://www.yeongdeoknh.com/"
+    "url": "https://yeongdeoknh.com/bbs/board.php?bo_table=notice",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0676",
     "region": "경북",
     "name": "영순농협",
-    "url": "http://youngsun.nonghyup.com"
+    "url": "https://youngsun.nonghyup.com/youngsun/60667/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0680",
     "region": "경북",
     "name": "영양농협",
-    "url": "http://yeongyang.nonghyup.com"
+    "url": "https://yeongyang.nonghyup.com/yeongyang/82114/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0683",
     "region": "경북",
     "name": "영주농협",
-    "url": "http://yeongju.nonghyupi.com"
+    "url": "http://yeongju.nonghyupi.com/xe/index.php?mid=m6_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0686",
     "region": "경북",
     "name": "영천농협",
-    "url": "http://yc.nonghyup.com"
+    "url": "https://yc.nonghyup.com/yc/67615/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0693",
     "region": "경북",
     "name": "예천농협",
-    "url": "http://ycnh.nonghyup.com"
+    "url": "https://ycnh.nonghyup.com/ycnh/90100/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0702",
@@ -4821,19 +5544,22 @@
     "id": "nh-0717",
     "region": "경북",
     "name": "와촌농협",
-    "url": "http://wachon.nonghyup.com"
+    "url": "https://wachon.nonghyup.com/wachon/33226/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0720",
     "region": "경북",
     "name": "왜관농협",
-    "url": "http://wgnacf.nonghyup.com"
+    "url": "https://wgnacf.nonghyup.com/wgnacf/2829/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0721",
     "region": "경북",
     "name": "외동농협",
-    "url": "http://oedong.nonghyup.com"
+    "url": "https://oedong.nonghyup.com/oedong/53307/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0722",
@@ -4845,37 +5571,43 @@
     "id": "nh-0727",
     "region": "경북",
     "name": "용성농협",
-    "url": "http://ys.nonghyup.com"
+    "url": "https://ys.nonghyup.com/ys/44842/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0728",
     "region": "경북",
     "name": "용암농협",
-    "url": "http://www.yongamnonghyup.co.kr/"
+    "url": "http://www.yongamnonghyup.co.kr/notice?PHPSESSID=e296da82dc57b8ed95e4360aff1ca401",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0740",
     "region": "경북",
     "name": "울릉농협",
-    "url": "http://ulleung.nonghyupi.com"
+    "url": "http://ulleung.nonghyupi.com/xe/index.php?mid=m6_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0742",
     "region": "경북",
     "name": "울진농협",
-    "url": "http://uljin.nonghyup.com"
+    "url": "https://uljin.nonghyup.com/uljin/51423/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0743",
     "region": "경북",
     "name": "울진중앙농협",
-    "url": "http://ujja.nonghyup.com"
+    "url": "https://ujja.nonghyup.com/ujja/29124/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0758",
     "region": "경북",
     "name": "월항농협",
-    "url": "http://wolhang.nonghyup.com"
+    "url": "https://wolhang.nonghyup.com/wolhang/39492/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0765",
@@ -4887,7 +5619,8 @@
     "id": "nh-0774",
     "region": "경북",
     "name": "의성농협",
-    "url": "http://us.nonghyup.com"
+    "url": "https://us.nonghyup.com/us/62671/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0775",
@@ -4899,25 +5632,29 @@
     "id": "nh-0791",
     "region": "경북",
     "name": "인동농협",
-    "url": "http://indong.nonghyup.com"
+    "url": "https://indong.nonghyup.com/indong/52620/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0805",
     "region": "경북",
     "name": "임고농협",
-    "url": "http://imgo.nonghyupi.com"
+    "url": "http://imgo.nonghyupi.com/xe/index.php?mid=notice",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0814",
     "region": "경북",
     "name": "자인농협",
-    "url": "http://jain.nonghyup.com"
+    "url": "https://jain.nonghyup.com/jain/83743/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0817",
     "region": "경북",
     "name": "장기농협",
-    "url": "http://jangginh.nonghyup.com"
+    "url": "https://jangginh.nonghyup.com/jangginh/42837/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0838",
@@ -4935,79 +5672,92 @@
     "id": "nh-0871",
     "region": "경북",
     "name": "중화농협",
-    "url": "http://jhnh.nonghyup.com"
+    "url": "https://jhnh.nonghyup.com/jhnh/86495/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0879",
     "region": "경북",
     "name": "지보농협",
-    "url": "http://www.yecheon21.com/gibo/"
+    "url": "https://jibonh.com/bbs/board.php?bo_table=jb_notice",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0880",
     "region": "경북",
     "name": "지천농협",
-    "url": "http://jichun.nonghyup.com"
+    "url": "https://jichun.nonghyup.com/jichun/36555/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0883",
     "region": "경북",
     "name": "직지농협",
-    "url": "http://www.jikji.nonghyupi.com/xe/"
+    "url": "http://jikji.nonghyupi.com/xe/index.php?mid=m6_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0886",
     "region": "경북",
     "name": "진량농협",
-    "url": "http://jinrang.nonghyup.com"
+    "url": "https://jinrang.nonghyup.com/jinrang/59779/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0935",
     "region": "경북",
     "name": "청도농협",
-    "url": "http://cd.nonghyup.com"
+    "url": "https://cd.nonghyup.com/cd/68361/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0940",
     "region": "경북",
     "name": "청송농협",
-    "url": "http://www.csenh.com/"
+    "url": "https://csenh.com/bbs/board.php?bo_table=notice&wr_id=402",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0948",
     "region": "경북",
     "name": "초전농협",
-    "url": "https://chojeon.nonghyup.com"
+    "url": "https://chojeon.nonghyup.com/chojeon/52530/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0951",
     "region": "경북",
     "name": "춘양농협",
-    "url": "http://cynha.nonghyup.com"
+    "url": "https://cynha.nonghyup.com/cynha/99989/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0993",
     "region": "경북",
     "name": "포항농협",
-    "url": "http://pohang.nonghyup.com"
+    "url": "https://pohang.nonghyup.com/pohang/78701/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0996",
     "region": "경북",
     "name": "풍기농협",
-    "url": "http://punggi.nonghyup.com"
+    "url": "https://punggi.nonghyup.com/punggi/67059/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0997",
     "region": "경북",
     "name": "풍기인삼농협",
-    "url": "http://www.kpgnh.co.kr"
+    "url": "http://www.kpgnh.co.kr/ko/customer/notice.asp",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-1007",
     "region": "경북",
     "name": "하양농협",
-    "url": "http://hayang.nonghyup.com"
+    "url": "https://hayang.nonghyup.com/hayang/35841/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-1025",
@@ -5019,7 +5769,8 @@
     "id": "nh-1038",
     "region": "경북",
     "name": "해평농협",
-    "url": "http://haepyeong.nonghyup.com"
+    "url": "https://haepyeong.nonghyup.com/haepyeong/69562/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-1039",
@@ -5037,19 +5788,22 @@
     "id": "nh-1055",
     "region": "경북",
     "name": "화산농협",
-    "url": "http://hsnh.nonghyupi.com"
+    "url": "http://hsnh.nonghyupi.com/xe/index.php?mid=m5_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-1078",
     "region": "경북",
     "name": "흥해농협",
-    "url": "http://hh.nonghyup.com/user/indexMain.do?siteId=hh"
+    "url": "https://hh.nonghyup.com/hh/57945/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0102",
     "region": "광주",
     "name": "광주농협",
-    "url": "http://farmersbank.nonghyup.com"
+    "url": "https://farmersbank.nonghyup.com/farmersbank/36288/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0104",
@@ -5061,223 +5815,260 @@
     "id": "nh-0105",
     "region": "광주",
     "name": "광주원예농협",
-    "url": "https://wonhyup.nonghyup.com"
+    "url": "https://wonhyup.nonghyup.com/wonhyup/58705/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0182",
     "region": "광주",
     "name": "남광주농협",
-    "url": "http://nkj.nonghyup.com"
+    "url": "https://nkj.nonghyup.com/nkj/69980/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0274",
     "region": "광주",
     "name": "대촌농협",
-    "url": "http://daechon.nonghyup.com"
+    "url": "https://daechon.nonghyup.com/daechon/68645/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0291",
     "region": "광주",
     "name": "동곡농협",
-    "url": "http://donggok.nonghyup.com"
+    "url": "https://donggok.nonghyup.com/donggok/35975/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0394",
     "region": "광주",
     "name": "본량농협",
-    "url": "http://bonryang.nonghyup.com"
+    "url": "https://bonryang.nonghyup.com/bonryang/50658/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0421",
     "region": "광주",
     "name": "북광주농협",
-    "url": "http://bkj.nonghyup.com"
+    "url": "https://bkj.nonghyup.com/bkj/4264/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0462",
     "region": "광주",
     "name": "삼도농협",
-    "url": "http://samdonh.nonghyup.com"
+    "url": "https://samdonh.nonghyup.com/samdonh/43152/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0494",
     "region": "광주",
     "name": "서광주농협",
-    "url": "http://seogwangju.nonghyup.com"
+    "url": "https://seogwangju.nonghyup.com/seogwangju/60250/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0530",
     "region": "광주",
     "name": "서창농협",
-    "url": "http://seochang.nonghyup.com"
+    "url": "https://seochang.nonghyup.com/seochang/72382/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0579",
     "region": "광주",
     "name": "송정농협",
-    "url": "http://sjnh.nonghyup.com/"
+    "url": "https://sjnh.nonghyup.com/sjnh/72478/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0806",
     "region": "광주",
     "name": "임곡농협",
-    "url": "http://imgok.nonghyup.com"
+    "url": "https://imgok.nonghyup.com/imgok/36332/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0984",
     "region": "광주",
     "name": "평동농협",
-    "url": "http://pdnh.nonghyup.com"
+    "url": "https://pdnh.nonghyup.com/pdnh/62104/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-1001",
     "region": "광주",
     "name": "하남농협",
-    "url": "http://hanam.nonghyup.com"
+    "url": "https://hanam.nonghyup.com/hanam/54378/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0007",
     "region": "대구",
     "name": "가창농협",
-    "url": "http://gachang.nonghyup.com"
+    "url": "https://gachang.nonghyup.com/gachang/64227/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0066",
     "region": "대구",
     "name": "고산농협",
-    "url": "http://gosan.nonghyup.com"
+    "url": "https://gosan.nonghyup.com/gosan/40969/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0088",
     "region": "대구",
     "name": "공산농협",
-    "url": "http://gongsan.nonghyup.com"
+    "url": "https://gongsan.nonghyup.com/gongsan/34005/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0126",
     "region": "대구",
     "name": "구지농협",
-    "url": "http://guji.nonghyup.com"
+    "url": "https://guji.nonghyup.com/guji/41014/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0133",
     "region": "대구",
     "name": "군위농협",
-    "url": "http://gunwi.nonghyup.com"
+    "url": "https://gunwi.nonghyup.com/gunwi/34450/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0231",
     "region": "대구",
     "name": "논공농협",
-    "url": "http://nongong.nonghyup.com"
+    "url": "https://nongong.nonghyup.com/nongong/87368/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0237",
     "region": "대구",
     "name": "다사농협",
-    "url": "http://dasa.nonghyup.com"
+    "url": "https://dasa.nonghyup.com/dasa/35436/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0253",
     "region": "대구",
     "name": "대구경북능금농협",
-    "url": "http://apple.nonghyup.com"
+    "url": "https://apple.nonghyup.com/apple/50305/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0255",
     "region": "대구",
     "name": "대구경북원예농협",
-    "url": "http://dk.nonghyup.com"
+    "url": "https://dk.nonghyup.com/dk/35706/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0297",
     "region": "대구",
     "name": "동대구농협",
-    "url": "http://green.nonghyup.com"
+    "url": "https://green.nonghyup.com/green/64370/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0320",
     "region": "대구",
     "name": "동촌농협",
-    "url": "http://idongchon.nonghyup.com"
+    "url": "https://idongchon.nonghyup.com/idongchon/42703/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0367",
     "region": "대구",
     "name": "반야월농협",
-    "url": "http://byw.nonghyup.com"
+    "url": "https://byw.nonghyup.com/byw/78262/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0424",
     "region": "대구",
     "name": "북대구농협",
-    "url": "http://btg.nonghyup.com"
+    "url": "https://btg.nonghyup.com/btg/71174/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0498",
     "region": "대구",
     "name": "서대구농협",
-    "url": "http://sdg.nonghyup.com"
+    "url": "https://sdg.nonghyup.com/sdg/64089/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0554",
     "region": "대구",
     "name": "성서농협",
-    "url": "http://seongseo.nonghyup.com"
+    "url": "https://seongseo.nonghyup.com/seongseo/43668/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0712",
     "region": "대구",
     "name": "옥포농협",
-    "url": "http://okpo.nonghyup.com"
+    "url": "https://okpo.nonghyup.com/okpo/53911/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0756",
     "region": "대구",
     "name": "월배농협",
-    "url": "http://wolbae.nonghyup.com"
+    "url": "https://wolbae.nonghyup.com/wolbae/44254/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0760",
     "region": "대구",
     "name": "유가농협",
-    "url": "http://yuga.nonghyup.com"
+    "url": "https://yuga.nonghyup.com/yuga/86886/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0962",
     "region": "대구",
     "name": "칠곡농협",
-    "url": "http://ichilgok.nonghyup.com"
+    "url": "https://ichilgok.nonghyup.com/ichilgok/64963/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0980",
     "region": "대구",
     "name": "팔공농협",
-    "url": "http://80nh.nonghyupi.com"
+    "url": "http://80nh.nonghyupi.com/xe/index.php?mid=m6_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-1005",
     "region": "대구",
     "name": "하빈농협",
-    "url": "http://habin.nonghyup.com"
+    "url": "https://habin.nonghyup.com/habin/50927/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-1043",
     "region": "대구",
     "name": "현풍농협",
-    "url": "http://hpnonghyup.nonghyup.com"
+    "url": "https://hpnonghyup.nonghyup.com/hpnonghyup/57991/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-1060",
     "region": "대구",
     "name": "화원농협",
-    "url": "http://hwawon.nonghyup.com"
+    "url": "https://hwawon.nonghyup.com/hwawon/42523/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0002",
     "region": "부산",
     "name": "가락농협",
-    "url": "http://garak.nonghyupi.com"
+    "url": "http://garak.nonghyupi.com/xe/index.php?mid=m6_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0020",
@@ -5289,13 +6080,15 @@
     "id": "nh-0190",
     "region": "부산",
     "name": "남부산농협",
-    "url": "http://nambusan.nonghyup.com"
+    "url": "https://nambusan.nonghyup.com/nambusan/45358/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0230",
     "region": "부산",
     "name": "녹산농협",
-    "url": "http://noksan.nonghyupi.com/"
+    "url": "http://noksan.nonghyupi.com/xe/index.php?mid=m5_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0266",
@@ -5307,49 +6100,57 @@
     "id": "nh-0300",
     "region": "부산",
     "name": "동래농협",
-    "url": "http://dongnae.nonghyupi.com/"
+    "url": "http://dongnae.nonghyupi.com/xe/index.php?mid=m6_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0306",
     "region": "부산",
     "name": "동부산농협",
-    "url": "http://dongbusan.nonghyup.com"
+    "url": "https://dongbusan.nonghyup.com/dongbusan/88286/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0343",
     "region": "부산",
     "name": "명지농협",
-    "url": "http://myeongji.nonghyup.com"
+    "url": "https://myeongji.nonghyup.com/myeongji/50198/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0402",
     "region": "부산",
     "name": "부경원예농협",
-    "url": "http://bkflower.nonghyup.com"
+    "url": "https://bkflower.nonghyup.com/bkflower/86950/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0429",
     "region": "부산",
     "name": "북부산농협",
-    "url": "http://www.bukbusannonghyup.com/"
+    "url": "https://bukbusannonghyup.com/bukbusannonghyup/52753/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0505",
     "region": "부산",
     "name": "서부산농협",
-    "url": "http://nhseobusan.nonghyup.com"
+    "url": "https://nhseobusan.nonghyup.com/nhseobusan/69933/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-1037",
     "region": "부산",
     "name": "해운대농협",
-    "url": "http://haeundae.nonghyup.com"
+    "url": "https://haeundae.nonghyup.com/haeundae/66374/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0019",
     "region": "서울",
     "name": "강동농협",
-    "url": "http://kdnh.nonghyup.com"
+    "url": "https://kdnh.nonghyup.com/kdnh/42971/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0024",
@@ -5361,55 +6162,64 @@
     "id": "nh-0051",
     "region": "서울",
     "name": "경서농협",
-    "url": "http://kyungseo.nonghyup.com"
+    "url": "https://kyungseo.nonghyup.com/kyungseo/58188/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0093",
     "region": "서울",
     "name": "관악농협",
-    "url": "http://kanh.nonghyup.com"
+    "url": "https://kanh.nonghyup.com/kanh/89723/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0195",
     "region": "서울",
     "name": "남서울농협",
-    "url": "http://nsw.nonghyup.com"
+    "url": "https://nsw.nonghyup.com/nsw/63759/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0308",
     "region": "서울",
     "name": "동서울농협",
-    "url": "http://dongseoul.nonghyup.com/"
+    "url": "https://dongseoul.nonghyup.com/dongseoul/53570/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0431",
     "region": "서울",
     "name": "북서울농협",
-    "url": "http://bukseoul.nonghyup.com"
+    "url": "https://bukseoul.nonghyup.com/bukseoul/34763/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0512",
     "region": "서울",
     "name": "서서울농협",
-    "url": "http://seoseoul.nonghyup.com"
+    "url": "https://seoseoul.nonghyup.com/seoseoul/56579/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0524",
     "region": "서울",
     "name": "서울원예농협",
-    "url": "http://seoulwynh.nonghyup.com"
+    "url": "https://seoulwynh.nonghyup.com/seoulwynh/72431/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0581",
     "region": "서울",
     "name": "송파농협",
-    "url": "http://songpa.nonghyup.com"
+    "url": "https://songpa.nonghyup.com/songpa/43943/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0671",
     "region": "서울",
     "name": "영동농협",
-    "url": "http://gangnam.nonghyup.com"
+    "url": "https://gangnam.nonghyup.com/gangnam/89077/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0672",
@@ -5421,19 +6231,22 @@
     "id": "nh-0867",
     "region": "서울",
     "name": "중앙농협",
-    "url": "http://sjanh.nonghyup.com"
+    "url": "https://sjanh.nonghyup.com/sjanh/54045/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0018",
     "region": "울산",
     "name": "강동농협",
-    "url": "http://gangdongnonghyup.nonghyup.com"
+    "url": "https://gangdongnonghyup.nonghyup.com/gangdongnonghyup/73725/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0235",
     "region": "울산",
     "name": "농소농협",
-    "url": "http://nongso.nonghyup.com"
+    "url": "https://nongso.nonghyup.com/nongso/50142/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0328",
@@ -5445,61 +6258,71 @@
     "id": "nh-0370",
     "region": "울산",
     "name": "방어진농협",
-    "url": "http://bej.nonghyup.com"
+    "url": "https://bej.nonghyup.com/bej/65662/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0383",
     "region": "울산",
     "name": "범서농협",
-    "url": "http://beomseo.nonghyup.com"
+    "url": "https://beomseo.nonghyup.com/beomseo/68032/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0461",
     "region": "울산",
     "name": "삼남농협",
-    "url": "http://samnam.nonghyup.com"
+    "url": "https://samnam.nonghyup.com/samnam/70124/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0478",
     "region": "울산",
     "name": "상북농협",
-    "url": "http://sangbuk.nonghyupi.com/"
+    "url": "http://sangbuk.nonghyupi.com/xe/index.php?mid=m6_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0511",
     "region": "울산",
     "name": "서생농협",
-    "url": "http://seosaeng.nonghyup.com"
+    "url": "https://seosaeng.nonghyup.com/seosaeng/43761/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0654",
     "region": "울산",
     "name": "언양농협",
-    "url": "http://eonyang.nonghyup.com"
+    "url": "https://eonyang.nonghyup.com/eonyang/57849/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0713",
     "region": "울산",
     "name": "온산농협",
-    "url": "http://onsan.nonghyup.com"
+    "url": "https://onsan.nonghyup.com/onsan/70074/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0715",
     "region": "울산",
     "name": "온양농협",
-    "url": "http://onyang.nonghyup.com"
+    "url": "https://onyang.nonghyup.com/onyang/45938/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0868",
     "region": "울산",
     "name": "중앙농협",
-    "url": "http://ulsanja.nonghyup.com"
+    "url": "https://ulsanja.nonghyup.com/ulsanja/29181/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0869",
     "region": "울산",
     "name": "중울산농협",
-    "url": "http://jusnh.nonghyup.com"
+    "url": "https://jusnh.nonghyup.com/jusnh/59828/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0937",
@@ -5511,127 +6334,148 @@
     "id": "nh-0032",
     "region": "인천",
     "name": "강화남부농협",
-    "url": "http://ganghwanambu.nonghyup.com"
+    "url": "https://ganghwanambu.nonghyup.com/ganghwanambu/48963/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0033",
     "region": "인천",
     "name": "강화농협",
-    "url": "http://ganghwa.nonghyup.com"
+    "url": "https://ganghwa.nonghyup.com/ganghwa/55587/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0034",
     "region": "인천",
     "name": "강화인삼농협",
-    "url": "http://ganghwainsam.nonghyup.com"
+    "url": "https://ganghwainsam.nonghyup.com/ganghwainsam/36421/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0043",
     "region": "인천",
     "name": "검단농협",
-    "url": "http://geomdan.nonghyup.com"
+    "url": "https://geomdan.nonghyup.com/geomdan/64319/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0056",
     "region": "인천",
     "name": "계양농협",
-    "url": "http://g.nonghyup.com"
+    "url": "https://g.nonghyup.com/g/40834/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0184",
     "region": "인천",
     "name": "남동농협",
-    "url": "http://nd.nonghyup.com"
+    "url": "https://nd.nonghyup.com/nd/102386/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0209",
     "region": "인천",
     "name": "남인천농협",
-    "url": "http://nicac.nonghyup.com"
+    "url": "https://nicac.nonghyup.com/nicac/61624/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0373",
     "region": "인천",
     "name": "백령농협",
-    "url": "http://blnh.nonghyup.com"
+    "url": "https://blnh.nonghyup.com/blnh/47963/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0419",
     "region": "인천",
     "name": "부평농협",
-    "url": "http://bpnh.nonghyup.com"
+    "url": "https://bpnh.nonghyup.com/bpnh/63172/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0492",
     "region": "인천",
     "name": "서강화농협",
-    "url": "http://seogh.nonghyup.com"
+    "url": "https://seogh.nonghyup.com/seogh/60204/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0528",
     "region": "인천",
     "name": "서인천농협",
-    "url": "http://seoincheon.nonghyup.com"
+    "url": "https://seoincheon.nonghyup.com/seoincheon/60296/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0797",
     "region": "인천",
     "name": "인천원예농협",
-    "url": "http://icwy.nonghyup.com/"
+    "url": "https://icwy.nonghyup.com/icwy/52575/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0863",
     "region": "인천",
     "name": "중구농협",
-    "url": "http://junggu.nonghyup.com"
+    "url": "https://junggu.nonghyup.com/junggu/51017/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0065",
     "region": "제주",
     "name": "고산농협",
-    "url": "http://gosani.nonghyup.com"
+    "url": "https://gosani.nonghyup.com/bbs/gosani/9442/1685395/artclView.do?layout=unknown",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0125",
     "region": "제주",
     "name": "구좌농협",
-    "url": "http://gujwa.nonghyup.com"
+    "url": "https://gujwa.nonghyup.com/gujwa/3762/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0164",
     "region": "제주",
     "name": "김녕농협",
-    "url": "http://gimnyeong.nonghyup.com"
+    "url": "https://gimnyeong.nonghyup.com/gimnyeong/36912/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0205",
     "region": "제주",
     "name": "남원농협",
-    "url": "http://jejunamwon.nonghyup.com"
+    "url": "https://jejunamwon.nonghyup.com/jejunamwon/83806/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0272",
     "region": "제주",
     "name": "대정농협",
-    "url": "http://daejung.nonghyup.com"
+    "url": "https://daejung.nonghyup.com/daejung/66063/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0496",
     "region": "제주",
     "name": "서귀포농협",
-    "url": "http://www.seogwiponh.com"
+    "url": "http://www.seogwiponh.com/include/bbs/board.php?bo_table=notice",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0553",
     "region": "제주",
     "name": "성산일출봉농협",
-    "url": "http://seongsan.nonghyupi.com"
+    "url": "http://seongsan.nonghyupi.com/xe/index.php?mid=m6_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0621",
     "region": "제주",
     "name": "안덕농협",
-    "url": "http://andeok.nonghyup.com"
+    "url": "https://andeok.nonghyup.com/andeok/65616/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0640",
@@ -5643,66 +6487,77 @@
     "id": "nh-0759",
     "region": "제주",
     "name": "위미농협",
-    "url": "http://wimi.nonghyup.com"
+    "url": "https://jejuwimi.nonghyup.com/jejuwimi/82225/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0848",
     "region": "제주",
     "name": "제주감귤농협",
-    "url": "https://citrusjeju.nonghyup.com"
+    "url": "https://citrusjeju.nonghyup.com/citrusjeju/77865/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0849",
     "region": "제주",
     "name": "제주시농협",
-    "url": "http://jejusinh.nonghyup.com"
+    "url": "https://jejusinh.nonghyup.com/bbs/jejusinh/18326/1685853/artclView.do?layout=unknown",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0857",
     "region": "제주",
     "name": "조천농협",
-    "url": "http://jocheon.nonghyup.com"
+    "url": "https://jocheon.nonghyup.com/jocheon/37001/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0864",
     "region": "제주",
     "name": "중문농협",
-    "url": "http://jungmun.nonghyupi.com/"
+    "url": "http://jungmun.nonghyupi.com/xe/index.php?mid=m7_1",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0995",
     "region": "제주",
     "name": "표선농협",
-    "url": "http://pyoseon.nonghyup.com"
+    "url": "https://pyoseon.nonghyup.com/pyoseon/64595/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0999",
     "region": "제주",
     "name": "하귀농협",
-    "url": "http://hagwi.nonghyup.com"
+    "url": "https://hagwi.nonghyup.com/hagwi/39719/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-1011",
     "region": "제주",
     "name": "한경농협",
-    "url": "http://hk.nonghyup.com"
+    "url": "https://hk.nonghyup.com/hk/50793/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-1016",
     "region": "제주",
     "name": "한림농협",
-    "url": "http://hallim.nonghyup.com"
+    "url": "https://hallim.nonghyup.com/hallim/41059/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-1021",
     "region": "제주",
     "name": "함덕농협",
-    "url": "http://hamduk.nonghyup.com"
+    "url": "https://hamduk.nonghyup.com/hamduk/41104/subview.do",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-1074",
     "region": "제주",
     "name": "효돈농협",
-    "url": "http://hyodon.nonghyup.com"
+    "url": "https://hyodon.nonghyup.com/hyodon/68126/subview.do",
+    "isNoticeUrl": true
   }
 ]
