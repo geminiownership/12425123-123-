@@ -524,7 +524,10 @@
           <div class="text-[11px] text-slate-400 mt-0.5">전체 공고 중 진행건</div>
         </div>
         <div class="bg-white rounded-2xl p-3.5 border border-slate-200 shadow-sm">
-          <div class="text-[11px] text-slate-500 font-medium">자동 수집 시각 (KST)</div>
+          <div class="flex items-center justify-between gap-1.5">
+            <div class="text-[11px] text-slate-500 font-medium">자동 수집 시각 (KST)</div>
+            <button type="button" id="btnOpenScrapeHealth" class="px-2 py-0.5 rounded border border-amber-400 bg-amber-50 hover:bg-amber-100 text-[11px] font-bold text-amber-900 transition shrink-0" title="실패·미탐지 농협 사이트 메모 목록 보기">실패·미탐지</button>
+          </div>
           <div class="text-base sm:text-lg font-bold text-slate-900 mt-0.5">08 · 12 · 16시</div>
           <div class="text-[11px] text-slate-400 mt-0.5" id="statRentalUpdated">매일 3회 자동 갱신</div>
         </div>
@@ -892,6 +895,27 @@
     </div>
   </div>
 
+  <!-- Scrape Health Memo Modal (실패·미탐지 사이트 메모 목록) -->
+  <div id="scrapeHealthModal" class="hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-amber-50/95 rounded-2xl max-w-2xl w-full p-5 shadow-xl border-2 border-amber-300 space-y-3 max-h-[85vh] flex flex-col">
+      <div class="flex items-start justify-between gap-2 pb-2 border-b border-amber-200">
+        <div>
+          <h3 class="text-base font-extrabold text-amber-950">농협 파싱 실패 · 미탐지 사이트 메모</h3>
+          <p class="text-xs text-amber-800 mt-0.5" id="scrapeHealthSummary">데이터 불러오는 중...</p>
+        </div>
+        <button type="button" id="btnCloseScrapeHealth" class="px-2 py-1 rounded border border-amber-300 bg-white hover:bg-amber-100 text-xs font-bold text-amber-900">닫기</button>
+      </div>
+      <div class="flex flex-wrap items-center gap-1.5 text-xs" id="scrapeHealthFilters">
+        <button type="button" data-hfilter="all" class="health-filter-btn px-2.5 py-1 rounded border font-bold bg-amber-800 text-white border-amber-800">전체</button>
+        <button type="button" data-hfilter="blocked_or_error" class="health-filter-btn px-2.5 py-1 rounded border font-semibold bg-white text-amber-900 border-amber-300">접속 차단/오류</button>
+        <button type="button" data-hfilter="board_error" class="health-filter-btn px-2.5 py-1 rounded border font-semibold bg-white text-amber-900 border-amber-300">게시판 실패</button>
+        <button type="button" data-hfilter="no_board" class="health-filter-btn px-2.5 py-1 rounded border font-semibold bg-white text-amber-900 border-amber-300">게시판 미탐지</button>
+        <input type="text" id="scrapeHealthSearch" placeholder="조합명·지역 검색..." class="ml-auto px-2.5 py-1 rounded border border-amber-300 bg-white text-xs text-slate-800 w-36 sm:w-44 focus:outline-none focus:ring-1 focus:ring-amber-500" />
+      </div>
+      <div id="scrapeHealthMemoList" class="flex-1 overflow-y-auto bg-white/90 rounded-xl border border-amber-200 p-3 font-mono text-xs text-slate-800 space-y-1.5 leading-relaxed"></div>
+    </div>
+  </div>
+
   <!-- Toast Notification -->
   <div id="toastContainer" class="fixed bottom-20 md:bottom-6 left-1/2 -translate-x-1/2 z-50 pointer-events-none"></div>
 
@@ -1145,6 +1169,9 @@
       sortOrder: 'newest',
       hideExpired: false,
       rebidOnly: false,
+      scrapeHealth: null,
+      healthFilter: 'all',
+      healthSearch: '',
       selectedProvince: null,
       statusFilter: 'all',
       searchQuery: '',
@@ -2599,6 +2626,28 @@
         closeEditModal();
       });
 
+      // Scrape Health Memo Modal
+      const healthModal = document.getElementById('scrapeHealthModal');
+      const closeHealthModal = () => healthModal.classList.add('hidden');
+      document.getElementById('btnOpenScrapeHealth').addEventListener('click', () => {
+        renderScrapeHealthModal();
+        healthModal.classList.remove('hidden');
+      });
+      document.getElementById('btnCloseScrapeHealth').addEventListener('click', closeHealthModal);
+      healthModal.addEventListener('click', (e) => {
+        if (e.target === healthModal) closeHealthModal();
+      });
+      document.getElementById('scrapeHealthFilters').addEventListener('click', (e) => {
+        const btn = e.target.closest('.health-filter-btn');
+        if (!btn) return;
+        state.healthFilter = btn.dataset.hfilter;
+        renderScrapeHealthModal();
+      });
+      document.getElementById('scrapeHealthSearch').addEventListener('input', (e) => {
+        state.healthSearch = e.target.value;
+        renderScrapeHealthModal();
+      });
+
       // Automation: JSON upload / export & targets
       document.getElementById('jsonUploadInput').addEventListener('change', (e) => {
         const file = e.target.files && e.target.files[0];
@@ -2716,6 +2765,65 @@
       });
     }
 
+    function renderScrapeHealthButton() {
+      const btn = document.getElementById('btnOpenScrapeHealth');
+      if (!btn || !state.scrapeHealth || !state.scrapeHealth.summary) return;
+      const s = state.scrapeHealth.summary;
+      const failCnt = (s.blocked_or_error || 0) + (s.board_error || 0) + (s.no_board || 0);
+      btn.textContent = `실패·미탐지 ${failCnt}건`;
+    }
+
+    function renderScrapeHealthModal() {
+      const summaryEl = document.getElementById('scrapeHealthSummary');
+      const listEl = document.getElementById('scrapeHealthMemoList');
+      const h = state.scrapeHealth;
+
+      document.querySelectorAll('.health-filter-btn').forEach(btn => {
+        const active = btn.dataset.hfilter === state.healthFilter;
+        btn.className = active
+          ? 'health-filter-btn px-2.5 py-1 rounded border font-bold bg-amber-800 text-white border-amber-800'
+          : 'health-filter-btn px-2.5 py-1 rounded border font-semibold bg-white text-amber-900 border-amber-300';
+      });
+
+      if (!h || !h.summary) {
+        summaryEl.textContent = '아직 파싱 검증 리포트(data/scrape_health.json)가 없습니다.';
+        listEl.innerHTML = '<div class="text-slate-500 py-4 text-center">GitHub Actions에서 <strong>Nationwide Nonghyup Rental Scraper</strong>를 한 번 실행하면 실패·미탐지 사이트 목록이 여기에 메모 형태로 자동 표시됩니다.</div>';
+        return;
+      }
+
+      const s = h.summary;
+      summaryEl.textContent = `점검: ${h.checkedAt || '-'} · 전체 ${s.total}개 중 성공 ${s.ok}개 (${s.ok_rate_pct}%) · 차단/오류 ${s.blocked_or_error} · 게시판실패 ${s.board_error} · 미탐지 ${s.no_board}`;
+
+      const statusLabel = {
+        blocked_or_error: '차단/오류',
+        board_error: '게시판실패',
+        no_board: '게시판미탐지'
+      };
+      const q = (state.healthSearch || '').trim().toLowerCase();
+      const rows = (h.failed_sites || []).filter(item => {
+        if (state.healthFilter !== 'all' && item.status !== state.healthFilter) return false;
+        if (q && !(String(item.name || '') + ' ' + String(item.region || '') + ' ' + String(item.url || '')).toLowerCase().includes(q)) return false;
+        return true;
+      });
+
+      if (rows.length === 0) {
+        listEl.innerHTML = '<div class="text-emerald-700 font-bold py-4 text-center">해당 조건의 실패·미탐지 사이트가 없습니다.</div>';
+        return;
+      }
+
+      listEl.innerHTML = rows.map((item, idx) => `
+        <div class="flex items-start justify-between gap-2 pb-1.5 border-b border-amber-100 last:border-b-0">
+          <div class="min-w-0">
+            <span class="text-slate-400 mr-1">${idx + 1}.</span>
+            <span class="px-1.5 py-0.5 rounded text-[10px] font-bold ${item.status === 'blocked_or_error' ? 'bg-rose-100 text-rose-800' : (item.status === 'board_error' ? 'bg-orange-100 text-orange-800' : 'bg-amber-100 text-amber-900')}">[${statusLabel[item.status] || item.status}]</span>
+            <span class="font-bold text-slate-800 ml-1">${escapeHtml(item.region || '')} ${escapeHtml(item.name || '')}</span>
+            <div class="text-[11px] text-slate-500 truncate pl-4">${escapeHtml(item.url || '')}</div>
+          </div>
+          ${item.url ? `<a href="${safeExternalUrl(item.url)}" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" class="px-2 py-0.5 rounded bg-amber-100 hover:bg-amber-200 text-[11px] font-bold text-amber-950 shrink-0">열기 ↗</a>` : ''}
+        </div>
+      `).join('');
+    }
+
     // ==================== AUTO-LOAD ON GITHUB PAGES ====================
     async function tryLoadDeployedData() {
       if (typeof window !== 'undefined' && (window.location.hostname.endsWith('.github.io') || (window.location.protocol.startsWith('http') && !window.location.hostname.includes('googleusercontent') && window.location.hostname !== ''))) {
@@ -2774,6 +2882,15 @@
           }
         } catch (e) {
           // Stay on bundled initial snapshot
+        }
+        try {
+          const hRes = await fetch('./data/scrape_health.json?t=' + Date.now());
+          if (hRes.ok) {
+            state.scrapeHealth = await hRes.json();
+            renderScrapeHealthButton();
+          }
+        } catch (e) {
+          // Health report optional
         }
       }
     }
