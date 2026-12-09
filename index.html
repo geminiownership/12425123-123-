@@ -120,8 +120,9 @@
           <h2 class="text-base sm:text-lg font-bold text-slate-900">소 · 돼지 매입단가 · 소매단가 · 단가차이 추이</h2>
           <p class="text-xs text-slate-500 mt-0.5">출처: <strong class="text-emerald-700">축산유통정보(축산물품질평가원) 공공API</strong> 전용 · 1시간 주기 자동 파싱</p>
         </div>
-        <div class="flex items-center gap-2">
-          <span class="px-2.5 py-1 rounded-lg bg-white border border-slate-200 text-xs font-semibold text-slate-700" id="todayDatePill">당일 기준: 2026-12-04</span>
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="px-2.5 py-1 rounded-lg bg-emerald-50 border border-emerald-200 text-xs font-bold text-emerald-800" id="priceUpdatedAtPill">업데이트: 2026-12-08 18:00 KST</span>
+          <span class="px-2.5 py-1 rounded-lg bg-white border border-slate-200 text-xs font-semibold text-slate-700" id="todayDatePill">당일 기준: 2026-12-09</span>
           <button type="button" id="btnGoToCalc" class="px-3 py-1.5 rounded-lg bg-emerald-700 text-white text-xs font-semibold hover:bg-emerald-800 transition flex items-center gap-1">
             <i data-lucide="calculator" class="w-3.5 h-3.5"></i>
             수익 계산기
@@ -138,12 +139,12 @@
           </div>
           <div class="grid grid-cols-2 gap-2 pt-1">
             <div class="bg-slate-50 rounded-xl p-2.5">
-              <div class="text-[11px] text-slate-500 font-medium">한우 (소)</div>
+              <div class="text-[11px] text-slate-500 font-medium">한우 <span class="text-[10px] text-slate-400">(결함·등외 제외)</span></div>
               <div class="text-lg font-bold text-slate-900 mt-0.5" id="sumBeefBuy">-</div>
               <div class="text-[11px] font-medium mt-0.5" id="sumBeefBuyDiff">-</div>
             </div>
             <div class="bg-slate-50 rounded-xl p-2.5">
-              <div class="text-[11px] text-slate-500 font-medium">한돈 (돼지)</div>
+              <div class="text-[11px] text-slate-500 font-medium">돼지 <span class="text-[10px] text-slate-400">(등외·제주 제외)</span></div>
               <div class="text-lg font-bold text-slate-900 mt-0.5" id="sumPorkBuy">-</div>
               <div class="text-[11px] font-medium mt-0.5" id="sumPorkBuyDiff">-</div>
             </div>
@@ -157,13 +158,15 @@
           </div>
           <div class="grid grid-cols-2 gap-2 pt-1">
             <div class="bg-slate-50 rounded-xl p-2.5">
-              <div class="text-[11px] text-slate-500 font-medium">한우 등심 1등급</div>
+              <div class="text-[11px] text-slate-500 font-medium">한우 등심 (1등급)</div>
               <div class="text-lg font-bold text-slate-900 mt-0.5" id="sumBeefRetail">-</div>
+              <div class="text-[10px] text-slate-400" id="sumBeefRetailKg">-</div>
               <div class="text-[11px] font-medium mt-0.5" id="sumBeefRetailDiff">-</div>
             </div>
             <div class="bg-slate-50 rounded-xl p-2.5">
-              <div class="text-[11px] text-slate-500 font-medium">한돈 삼겹살</div>
+              <div class="text-[11px] text-slate-500 font-medium">돼지 삼겹살</div>
               <div class="text-lg font-bold text-slate-900 mt-0.5" id="sumPorkRetail">-</div>
+              <div class="text-[10px] text-slate-400" id="sumPorkRetailKg">-</div>
               <div class="text-[11px] font-medium mt-0.5" id="sumPorkRetailDiff">-</div>
             </div>
           </div>
@@ -219,6 +222,45 @@
           <div class="relative h-60 w-full">
             <canvas id="chartSpread"></canvas>
           </div>
+        </div>
+      </div>
+
+      <!-- 수급상황 신호등 + 식육포장 가격 (축산물품질평가원) -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
+        <!-- 수급상황 신호등 -->
+        <div class="lg:col-span-6 bg-white rounded-2xl p-4 sm:p-5 border border-slate-200 shadow-sm space-y-3">
+          <div class="flex items-center justify-between">
+            <h3 class="text-sm font-bold text-slate-900 flex items-center gap-1.5">
+              <i data-lucide="activity" class="w-4 h-4 text-emerald-600"></i>
+              한우 · 돼지 수급상황 신호등
+            </h3>
+            <span class="text-[11px] text-slate-400">출처: 축산물품질평가원</span>
+          </div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-center border-collapse border border-slate-200 rounded-xl overflow-hidden text-xs">
+              <thead>
+                <tr class="bg-slate-50 text-slate-600 border-b border-slate-200">
+                  <th class="py-2 px-2 font-semibold border-r border-slate-200 w-16">구분</th>
+                  <th class="py-2 px-2 font-semibold border-r border-slate-200">단기</th>
+                  <th class="py-2 px-2 font-semibold border-r border-slate-200">중기</th>
+                  <th class="py-2 px-2 font-semibold">장기</th>
+                </tr>
+              </thead>
+              <tbody id="supplySignalsBody" class="divide-y divide-slate-200"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- 식육포장 가격 -->
+        <div class="lg:col-span-6 bg-white rounded-2xl p-4 sm:p-5 border border-slate-200 shadow-sm space-y-3">
+          <div class="flex items-center justify-between">
+            <h3 class="text-sm font-bold text-slate-900 flex items-center gap-1.5">
+              <i data-lucide="package" class="w-4 h-4 text-indigo-600"></i>
+              식육포장 가격
+            </h3>
+            <span class="text-[11px] text-slate-400">출처: 축산물품질평가원</span>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3" id="packagingPricesGrid"></div>
         </div>
       </div>
 
@@ -579,8 +621,12 @@
             <option value="oldest">정렬: 오래된순</option>
             <option value="region">정렬: 지역명순</option>
           </select>
-          <label class="inline-flex items-center gap-2 px-3 py-2 rounded-xl border border-emerald-200 bg-emerald-50 text-xs sm:text-sm font-bold text-emerald-900 cursor-pointer select-none shrink-0">
-            <input type="checkbox" id="chkHideExpired" class="w-4 h-4 accent-emerald-700 rounded" checked />
+          <label class="inline-flex items-center gap-2 px-3 py-2 rounded-xl border border-amber-300 bg-amber-50 text-xs sm:text-sm font-bold text-amber-900 cursor-pointer select-none shrink-0">
+            <input type="checkbox" id="chkRebidOnly" class="w-4 h-4 accent-amber-500 rounded" />
+            <span>☑ 1~2년 경과(입찰·제안)만</span>
+          </label>
+          <label class="inline-flex items-center gap-2 px-3 py-2 rounded-xl border border-rose-200 bg-rose-50 text-xs sm:text-sm font-bold text-rose-900 cursor-pointer select-none shrink-0">
+            <input type="checkbox" id="chkHideExpired" class="w-4 h-4 accent-rose-600 rounded" />
             <span>기간 지난 공고 숨기기</span>
           </label>
                     <select id="meetingStatusFilter" class="px-3 py-2 text-sm border border-slate-300 rounded-xl bg-white text-slate-700 font-medium">
@@ -758,34 +804,160 @@
     </div>
   </div>
 
+  <!-- Edit Rental Modal -->
+  <div id="editRentalModal" class="hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-lg w-full p-5 shadow-xl space-y-4 max-h-[90vh] overflow-y-auto">
+      <div class="flex items-center justify-between">
+        <h3 class="text-base font-bold text-slate-900">임대 공고 내용 · 날짜 · 시간 수정</h3>
+        <button type="button" id="btnCloseEditRental" class="p-1 text-slate-400 hover:text-slate-700">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <form id="editRentalForm" class="space-y-3">
+        <input type="hidden" id="editRentalId" />
+        <div class="grid grid-cols-2 gap-2.5">
+          <div>
+            <label for="editRentalRegion" class="block text-xs font-semibold text-slate-600 mb-1">지역</label>
+            <select id="editRentalRegion" class="w-full px-3 py-2 text-sm border border-slate-300 rounded-xl bg-white">
+              <option value="전남">전남</option>
+              <option value="광주">광주</option>
+              <option value="전북">전북</option>
+              <option value="충남">충남</option>
+              <option value="충북">충북</option>
+              <option value="세종">세종</option>
+              <option value="대전">대전</option>
+              <option value="경기">경기</option>
+              <option value="서울">서울</option>
+              <option value="인천">인천</option>
+              <option value="강원">강원</option>
+              <option value="경북">경북</option>
+              <option value="대구">대구</option>
+              <option value="울산">울산</option>
+              <option value="경남">경남</option>
+              <option value="부산">부산</option>
+              <option value="제주">제주</option>
+              <option value="전국">전국</option>
+              <option value="기타">기타</option>
+            </select>
+          </div>
+          <div>
+            <label for="editRentalLifecycle" class="block text-xs font-semibold text-slate-600 mb-1">진행 상태</label>
+            <select id="editRentalLifecycle" class="w-full px-3 py-2 text-sm border border-slate-300 rounded-xl bg-white">
+              <option value="게시중">게시중</option>
+              <option value="공고종료/임대중">공고종료/임대중</option>
+            </select>
+          </div>
+        </div>
+        <div class="grid grid-cols-2 gap-2.5">
+          <div>
+            <label for="editRentalDate" class="block text-xs font-semibold text-slate-600 mb-1">공고 게시일</label>
+            <input type="date" id="editRentalDate" class="w-full px-3 py-2 text-sm border border-slate-300 rounded-xl" required />
+          </div>
+          <div>
+            <label for="editRentalDeadline" class="block text-xs font-semibold text-slate-600 mb-1">마감일</label>
+            <input type="date" id="editRentalDeadline" class="w-full px-3 py-2 text-sm border border-slate-300 rounded-xl" />
+          </div>
+        </div>
+        <div class="grid grid-cols-2 gap-2.5">
+          <div>
+            <label for="editRentalMeetingDate" class="block text-xs font-semibold text-slate-600 mb-1">미팅 / 입찰 예정일</label>
+            <input type="date" id="editRentalMeetingDate" class="w-full px-3 py-2 text-sm border border-slate-300 rounded-xl" />
+          </div>
+          <div>
+            <label for="editRentalMeetingTime" class="block text-xs font-semibold text-slate-600 mb-1">미팅 / 입찰 시간</label>
+            <input type="time" id="editRentalMeetingTime" class="w-full px-3 py-2 text-sm border border-slate-300 rounded-xl" />
+          </div>
+        </div>
+        <div>
+          <label for="editRentalOrg" class="block text-xs font-semibold text-slate-600 mb-1">조합 / 하나로마트명</label>
+          <input type="text" id="editRentalOrg" class="w-full px-3 py-2 text-sm border border-slate-300 rounded-xl" required />
+        </div>
+        <div>
+          <label for="editRentalTitle" class="block text-xs font-semibold text-slate-600 mb-1">공고 제목</label>
+          <input type="text" id="editRentalTitle" class="w-full px-3 py-2 text-sm border border-slate-300 rounded-xl" required />
+        </div>
+        <div>
+          <label for="editRentalUrl" class="block text-xs font-semibold text-slate-600 mb-1">원문 URL</label>
+          <input type="url" id="editRentalUrl" placeholder="https://..." class="w-full px-3 py-2 text-sm border border-slate-300 rounded-xl" />
+        </div>
+        <div>
+          <label for="editRentalMemo" class="block text-xs font-semibold text-slate-600 mb-1">상세 내용 / 메모</label>
+          <textarea id="editRentalMemo" rows="3" placeholder="담당자 연락처, 보증금/수수료 조건, 재입찰 제안 메모..." class="w-full px-3 py-2 text-sm border border-slate-300 rounded-xl"></textarea>
+        </div>
+        <div class="flex gap-2 pt-2">
+          <button type="button" id="btnCancelEditRental" class="flex-1 py-2.5 rounded-xl bg-slate-100 text-slate-700 text-sm font-semibold hover:bg-slate-200">취소</button>
+          <button type="submit" class="flex-1 py-2.5 rounded-xl bg-emerald-700 text-white text-sm font-semibold hover:bg-emerald-800">수정 저장</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
   <!-- Toast Notification -->
   <div id="toastContainer" class="fixed bottom-20 md:bottom-6 left-1/2 -translate-x-1/2 z-50 pointer-events-none"></div>
 
   <script>
     // ==================== VERIFIED INITIAL DATA (2026-11 ~ 2026-12) ====================
     const DEFAULT_DATA = {
-      updatedAt: '2026-12-04 (당일 기준)',
+      updatedAt: '2026-12-08 18:00 KST',
       beef: {
         label: '한우 (소)',
         retailCutLabel: '한우 등심 1등급',
-        dates: ['11-23', '11-24', '11-25', '11-26', '11-27', '11-30', '12-01'],
-        wholesale: [16301, 22940, 22920, 22806, 22301, 17665, 23178], // 원/kg (축산물품질평가원/전국한우협회)
-        retail: [116530, 116720, 115800, 120010, 119470, null, null], // 원/kg (축산유통정보 등심 1등급)
-        marketHeads: [32, 3285, 2952, 2182, 571, 28, 3320], // 전국 경락두수
+        dates: ['12-01', '12-02', '12-03', '12-04', '12-07', '12-08'],
+        wholesale: [23303, 23410, 23290, 23454, 23380, 23524], // 원/kg 전국(결함,등외 제외) 축산물품질평가원
+        retail: [115750, 114920, 114180, 113650, 113150, 113290], // 원/kg 등심(1등급) = 11,329원/100g
+        marketHeads: [3320, 3190, 2980, 2410, 3260, 3412],
+        diffText: '전주 동요일대비 ▲0.9% (+221원)',
+        retailDiffText: '전일대비 ▲0.1% (+14원/100g)',
         regional: [
-          { region: '수도권', avgPrice: 22574, heads: 737 },
-          { region: '중부권', avgPrice: 23840, heads: 829 },
-          { region: '영남권', avgPrice: 23469, heads: 1203 },
-          { region: '전국 평균', avgPrice: 23178, heads: 3320 }
+          { region: '수도권', avgPrice: 22910, heads: 762 },
+          { region: '중부권', avgPrice: 24120, heads: 845 },
+          { region: '영남권', avgPrice: 23780, heads: 1240 },
+          { region: '전국 평균', avgPrice: 23524, heads: 3412 }
         ]
       },
       pork: {
         label: '한돈 (돼지)',
-        retailCutLabel: '한돈 삼겹살',
-        dates: ['11-23', '11-24', '11-25', '11-26', '11-27', '11-29', '11-30', '12-01'],
-        wholesale: [5608, null, null, null, null, 5449, 5591, 5734], // 원/kg (제주 제외 지육 경락가)
-        retail: [27950, 28100, 27830, 27700, 27590, null, null, null], // 원/kg (삼겹살 소비자가)
-        marketHeads: [1950, null, null, null, null, 960, 1984, 1577] // 경락두수
+        retailCutLabel: '돼지 삼겹살',
+        dates: ['12-01', '12-02', '12-03', '12-04', '12-07', '12-08'],
+        wholesale: [5734, 5680, 5645, 5671, 5710, 5690], // 원/kg 전국(등외,제주 제외) 축산물품질평가원
+        retail: [27890, 27960, 28050, 28190, 28270, 28240], // 원/kg 삼겹살 = 2,824원/100g
+        marketHeads: [1577, 1690, 1740, 1620, 1810, 1765],
+        diffText: '전주 동요일대비 ▼0.8% (-44원)',
+        retailDiffText: '전일대비 ▼0.1% (-3원/100g)'
+      },
+      supplySignals: {
+        beef: [
+          { term: '단기', period: '2026년', status: '공급안정', color: 'green' },
+          { term: '중기', period: '2027년, 2028년', status: '부족주의', color: 'yellow' },
+          { term: '장기', period: '2029년, 2030년', status: '공급안정', color: 'green' }
+        ],
+        pork: [
+          { term: '단기', period: '2026년', status: '공급안정', color: 'green' },
+          { term: '중기', period: '2027년', status: '공급안정', color: 'green' },
+          { term: '장기', period: '2028년', status: '공급안정', color: 'green' }
+        ]
+      },
+      packagingPrices: {
+        beef: {
+          title: '한우',
+          cut: '1등급 등심 평균',
+          price: 83621,
+          unit: '원/kg',
+          changeLabel: '전월 대비',
+          changePct: '-1.1%',
+          changeAmt: -915,
+          baseDate: '26년 11월 기준'
+        },
+        pork: {
+          title: '돼지',
+          cut: '삼겹살',
+          price: 18784,
+          unit: '원/kg',
+          changeLabel: '전주 대비',
+          changePct: '-0.6%',
+          changeAmt: -118,
+          baseDate: '26년 47주차 기준'
+        }
       },
       rentals: [
         {
@@ -958,7 +1130,7 @@
     };
 
     const PRIORITY_REGIONS = ['전남', '광주', '전북', '충남', '충북', '세종', '대전'];
-    const STORAGE_KEY = 'meat_monitor_state_v13';
+    const STORAGE_KEY = 'meat_monitor_state_v14';
 
     // ==================== STATE MANAGEMENT ====================
     let state = {
@@ -971,7 +1143,8 @@
       regionFilter: 'all',
       mapMode: 'geo',
       sortOrder: 'newest',
-      hideExpired: true,
+      hideExpired: false,
+      rebidOnly: false,
       selectedProvince: null,
       statusFilter: 'all',
       searchQuery: '',
@@ -992,7 +1165,7 @@
     function loadSavedState() {
       try {
         // Preserve user-added custom targets from previous v11 storage
-        const prevRaw = localStorage.getItem('meat_monitor_state_v12');
+        const prevRaw = localStorage.getItem('meat_monitor_state_v13') || localStorage.getItem('meat_monitor_state_v12');
         if (prevRaw && !localStorage.getItem(STORAGE_KEY)) {
           const prev = JSON.parse(prevRaw);
           if (Array.isArray(prev.coopTargets)) {
@@ -1111,10 +1284,13 @@
 
     function renderPriceDashboard() {
       const todayStr = getTodayKST();
+      const updStr = state.data.updatedAt || (todayStr + ' 기준');
       const badgeEl = document.getElementById('lastUpdatedBadge');
       const pillEl = document.getElementById('todayDatePill');
-      if (badgeEl) badgeEl.textContent = '당일 기준: ' + todayStr;
+      const updPillEl = document.getElementById('priceUpdatedAtPill');
+      if (badgeEl) badgeEl.textContent = '업데이트: ' + updStr;
       if (pillEl) pillEl.textContent = '당일 기준: ' + todayStr;
+      if (updPillEl) updPillEl.textContent = '시세 업데이트: ' + updStr;
 
       const sp = state.species;
       const btnBeef = document.getElementById('btnSpeciesBeef');
@@ -1138,21 +1314,29 @@
 
       document.getElementById('sumBeefBuy').textContent = bW.value ? fmtWon(bW.value) + '/kg' : '-';
       document.getElementById('sumPorkBuy').textContent = pW.value ? fmtWon(pW.value) + '/kg' : '-';
-      document.getElementById('sumBeefRetail').textContent = bR.value ? fmtWon(bR.value) + '/kg' : '-';
-      document.getElementById('sumPorkRetail').textContent = pR.value ? fmtWon(pR.value) + '/kg' : '-';
+      document.getElementById('sumBeefRetail').textContent = bR.value ? Math.round(bR.value / 10).toLocaleString('ko-KR') + '원/100g' : '-';
+      document.getElementById('sumPorkRetail').textContent = pR.value ? Math.round(pR.value / 10).toLocaleString('ko-KR') + '원/100g' : '-';
+      const bRKgEl = document.getElementById('sumBeefRetailKg');
+      const pRKgEl = document.getElementById('sumPorkRetailKg');
+      if (bRKgEl) bRKgEl.textContent = bR.value ? `(${fmtWon(bR.value)}/kg)` : '-';
+      if (pRKgEl) pRKgEl.textContent = pR.value ? `(${fmtWon(pR.value)}/kg)` : '-';
 
-      const setDiff = (id, cur, prev, invertColor) => {
+      const setDiff = (id, cur, prev, invertColor, divisor = 1, unitSuffix = '원') => {
         const el = document.getElementById(id);
-        if (!el || cur === null || prev === null) return;
-        const d = cur - prev;
-        el.textContent = `${d >= 0 ? '▲' : '▼'} ${Math.abs(d).toLocaleString('ko-KR')}원`;
+        if (!el) return;
+        if (cur === null || prev === null) {
+          el.textContent = '-';
+          return;
+        }
+        const d = Math.round((cur - prev) / divisor);
+        el.textContent = `${d >= 0 ? '▲' : '▼'} ${Math.abs(d).toLocaleString('ko-KR')}${unitSuffix}`;
         const good = invertColor ? d <= 0 : d >= 0;
         el.className = 'text-[11px] font-medium mt-0.5 ' + (good ? 'text-emerald-600' : 'text-rose-600');
       };
       setDiff('sumBeefBuyDiff', bW.value, bWPrev, true);
       setDiff('sumPorkBuyDiff', pW.value, pWPrev, true);
-      setDiff('sumBeefRetailDiff', bR.value, bRPrev, false);
-      setDiff('sumPorkRetailDiff', pR.value, pRPrev, false);
+      setDiff('sumBeefRetailDiff', bR.value, bRPrev, false, 10, '원/100g');
+      setDiff('sumPorkRetailDiff', pR.value, pRPrev, false, 10, '원/100g');
 
       if (bW.value && bR.value) {
         document.getElementById('sumBeefGap').textContent = fmtWon(bR.value - bW.value);
@@ -1164,8 +1348,71 @@
       }
 
       renderThreeCharts();
+      renderSupplyAndPackaging();
       renderInventoryList();
       renderRegionalTable();
+    }
+
+    function renderSupplyAndPackaging() {
+      const signals = state.data.supplySignals || DEFAULT_DATA.supplySignals;
+      const tbody = document.getElementById('supplySignalsBody');
+      if (tbody && signals) {
+        const badgeStyle = (color) => {
+          if (color === 'yellow') return 'bg-yellow-300 text-slate-900 border border-yellow-400';
+          if (color === 'red') return 'bg-rose-500 text-white border border-rose-600';
+          return 'bg-emerald-600 text-white border border-emerald-700';
+        };
+        const renderRow = (label, icon, items) => `
+          <tr>
+            <td class="py-3 px-2 font-bold text-slate-800 bg-slate-50/70 border-r border-slate-200">
+              <div class="text-base leading-none">${icon}</div>
+              <div class="mt-1">${label}</div>
+            </td>
+            ${(items || []).map((it, idx) => `
+              <td class="py-3 px-2 ${idx < 2 ? 'border-r border-slate-200' : ''}">
+                <div class="text-[11px] font-medium text-slate-600 mb-1.5">${escapeHtml(it.period)}</div>
+                <div class="inline-flex items-center justify-center w-12 h-12 rounded-full text-[11px] font-extrabold leading-tight shadow-xs ${badgeStyle(it.color)}">
+                  ${escapeHtml(it.status).replace('공급안정', '공급<br>안정').replace('부족주의', '부족<br>주의').replace('과잉주의', '과잉<br>주의')}
+                </div>
+              </td>
+            `).join('')}
+          </tr>
+        `;
+        tbody.innerHTML = renderRow('한우', '🐄', signals.beef) + renderRow('돼지', '🐷', signals.pork);
+      }
+
+      const pack = state.data.packagingPrices || DEFAULT_DATA.packagingPrices;
+      const grid = document.getElementById('packagingPricesGrid');
+      if (grid && pack) {
+        const cards = [
+          { key: 'beef', icon: '🐄', data: pack.beef },
+          { key: 'pork', icon: '🐷', data: pack.pork }
+        ].filter(c => c.data);
+        grid.innerHTML = cards.map(({ icon, data }) => {
+          const isDown = Number(data.changeAmt || 0) < 0;
+          const arrow = isDown ? '↓' : '↑';
+          const colorCls = isDown ? 'text-blue-600' : 'text-rose-600';
+          return `
+            <div class="rounded-xl border border-slate-200 bg-slate-50/70 p-3.5 flex flex-col justify-between space-y-2">
+              <div class="flex items-center justify-between">
+                <span class="text-sm font-extrabold text-slate-900">${icon} ${escapeHtml(data.title)}</span>
+                <span class="text-[11px] font-semibold text-slate-500">${escapeHtml(data.cut)}</span>
+              </div>
+              <div>
+                <div class="text-xl font-extrabold text-indigo-700">${Number(data.price || 0).toLocaleString('ko-KR')}<span class="text-xs font-semibold text-slate-500 ml-1">${escapeHtml(data.unit || '원/kg')}</span></div>
+                <div class="flex items-center justify-between text-xs mt-1">
+                  <span class="text-slate-500">${escapeHtml(data.changeLabel || '전월 대비')}</span>
+                  <span class="font-bold ${colorCls}">${arrow} ${escapeHtml(String(data.changePct || '').replace(/^[+-]/, ''))} (${Number(data.changeAmt || 0) >= 0 ? '+' : ''}${Number(data.changeAmt || 0).toLocaleString('ko-KR')})</span>
+                </div>
+              </div>
+              <div class="pt-2 border-t border-slate-200/80 text-[11px] text-slate-400 flex items-center justify-between">
+                <span>${escapeHtml(data.baseDate || '')}</span>
+                <span>축산물품질평가원</span>
+              </div>
+            </div>
+          `;
+        }).join('');
+      }
     }
 
     function buildDualLineChart(canvasId, prevInst, labels, leftLabel, leftData, leftColor, rightLabel, rightData, rightColor) {
@@ -1280,8 +1527,11 @@
 
     function renderRegionalTable() {
       const tbody = document.getElementById('regionalTableBody');
-      const rows = state.data.beef.regional || [];
-      const natAvg = 23178;
+      const rows = (state.data.beef.regional && state.data.beef.regional.length > 0)
+        ? state.data.beef.regional
+        : DEFAULT_DATA.beef.regional;
+      const natRow = rows.find(r => r.region === '전국 평균');
+      const natAvg = natRow ? natRow.avgPrice : (getLastValid(state.data.beef.wholesale).value || 23524);
       tbody.innerHTML = rows.map(r => {
         const diff = r.avgPrice - natAvg;
         const diffHtml = r.region === '전국 평균'
@@ -1477,6 +1727,17 @@
       const deadline = item.disappearedAt || addDaysStr(item.date, 10);
       if (!deadline) return false;
       return deadline < getTodayKST();
+    }
+
+    function getNoticeElapsedYears(item) {
+      if (!item || !item.date) return 0;
+      const d = new Date(item.date + 'T00:00:00');
+      const today = new Date(getTodayKST() + 'T00:00:00');
+      if (Number.isNaN(d.getTime()) || Number.isNaN(today.getTime())) return 0;
+      const diffDays = Math.floor((today - d) / 86400000);
+      if (diffDays >= 730) return 2;
+      if (diffDays >= 365) return 1;
+      return 0;
     }
 
     function sortRentalsList(list) {
@@ -1836,6 +2097,7 @@
 
       const q = state.searchQuery.trim().toLowerCase();
       const filtered = sortRentalsList((state.data.rentals || []).filter(item => {
+        if (state.rebidOnly && getNoticeElapsedYears(item) < 1) return false;
         if (state.hideExpired && isExpiredNotice(item)) return false;
         if (state.regionFilter === 'priority' && !PRIORITY_REGIONS.includes(item.region)) return false;
         const itemShort = SHORT_PROVINCE[normalizeProvinceName(item)] || item.region;
@@ -1858,6 +2120,8 @@
 
       container.innerHTML = filtered.map(item => {
         const isPriority = PRIORITY_REGIONS.includes(item.region);
+        const expired = isExpiredNotice(item);
+        const elapsedYears = getNoticeElapsedYears(item);
         const regionBadge = isPriority
           ? 'bg-emerald-100 text-emerald-800 border border-emerald-200'
           : 'bg-slate-100 text-slate-700 border border-slate-200';
@@ -1867,19 +2131,36 @@
           '미팅 예정': 'bg-indigo-50 text-indigo-800 border-indigo-200',
           '완료/제외': 'bg-slate-100 text-slate-500 border-slate-200'
         };
+        const cardBgBorder = expired
+          ? 'bg-rose-50/80 border-rose-300'
+          : (isPriority ? 'bg-white border-emerald-200' : 'bg-white border-slate-200');
+        const rebidBadgeHtml = elapsedYears >= 1 ? `
+          <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-md text-[11px] font-extrabold bg-yellow-200 text-amber-950 border-2 border-yellow-500 shadow-xs" title="계약 갱신 시기 도래: 입찰 시도 또는 입점 제안 추천">
+            <span class="inline-flex items-center justify-center w-4 h-4 rounded-xs bg-yellow-400 border border-amber-700 text-amber-950 text-[11px] leading-none font-black">✓</span>
+            <span>${elapsedYears >= 2 ? '2년 이상 경과 · 재입찰/제안 추천' : '1년 경과 · 입찰/제안 추천'}</span>
+          </span>
+        ` : '';
+        const expiredBadgeHtml = expired
+          ? `<span class="px-2 py-0.5 rounded-md text-[11px] font-extrabold bg-rose-600 text-white">기간 만료</span>`
+          : '';
         return `
-          <article class="bg-white rounded-2xl p-4 border ${isPriority ? 'border-emerald-200' : 'border-slate-200'} shadow-sm space-y-3">
+          <article class="${cardBgBorder} rounded-2xl p-4 border shadow-sm space-y-3 transition">
             <div class="flex items-start justify-between gap-2">
-              <div class="space-y-1 min-w-0">
+              <div class="space-y-1.5 min-w-0">
                 <div class="flex flex-wrap items-center gap-1.5">
                   <span class="px-2 py-0.5 rounded-md text-[11px] font-bold ${regionBadge}">${escapeHtml(item.region)}${isPriority ? ' ★' : ''}</span>
-                  <button type="button" data-toggle-lifecycle="${item.id}" class="px-2 py-0.5 rounded-md text-[11px] font-bold border ${(item.lifecycle || '게시중') === '게시중' ? 'bg-sky-50 text-sky-800 border-sky-200' : 'bg-purple-50 text-purple-800 border-purple-200'}" title="클릭하여 게시중/임대중 상태 전환">${escapeHtml(item.lifecycle || '게시중')}</button>
-                  <span class="text-xs font-semibold text-slate-600">${escapeHtml(item.org)}</span>
-                  <span class="text-xs text-slate-400">· 공고 ${escapeHtml(item.date)}${' / 마감 ' + escapeHtml(item.disappearedAt || addDaysStr(item.date, 10))}${item.renewalDue ? ' · 재공고예상 ' + escapeHtml(item.renewalDue) : ''}</span>
+                  ${expiredBadgeHtml}
+                  ${rebidBadgeHtml}
+                  <button type="button" data-toggle-lifecycle="${item.id}" class="px-2 py-0.5 rounded-md text-[11px] font-bold border ${(item.lifecycle || '게시중') === '게시중' ? 'bg-sky-50 text-sky-800 border-sky-200' : 'bg-rose-100 text-rose-800 border-rose-300'}" title="클릭하여 게시중/임대중 상태 전환">${escapeHtml(item.lifecycle || '게시중')}</button>
+                  <span class="text-xs font-semibold ${expired ? 'text-rose-900' : 'text-slate-600'}">${escapeHtml(item.org)}</span>
+                  <span class="text-xs ${expired ? 'text-rose-700 font-semibold' : 'text-slate-400'}">· 공고 ${escapeHtml(item.date)}${' / 마감 ' + escapeHtml(item.disappearedAt || addDaysStr(item.date, 10))}${item.renewalDue ? ' · 재공고예상 ' + escapeHtml(item.renewalDue) : ''}</span>
                 </div>
-                <h3 class="text-sm sm:text-base font-bold text-slate-900 leading-snug">${escapeHtml(item.title)}</h3>
+                <h3 class="text-sm sm:text-base font-bold ${expired ? 'text-rose-950' : 'text-slate-900'} leading-snug">${escapeHtml(item.title)}</h3>
               </div>
-              <div class="flex items-center gap-1.5 shrink-0">
+              <div class="flex flex-wrap items-center justify-end gap-1.5 shrink-0">
+                <button type="button" data-edit-rental="${item.id}" class="px-2.5 py-1.5 rounded-lg bg-amber-100 hover:bg-amber-200 border border-amber-300 text-xs font-bold text-amber-900" title="날짜·시간·제목·내용 직접 수정">
+                  수정
+                </button>
                 ${item.url ? `
                   <a href="${safeExternalUrl(item.url)}" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" class="px-2.5 py-1.5 rounded-lg bg-emerald-700 hover:bg-emerald-800 text-xs font-semibold text-white">
                     게시물 ↗
@@ -1888,21 +2169,24 @@
                     홈피 ↗
                   </a>
                 ` : ''}
-                <button type="button" data-del-rental="${item.id}" class="px-2 py-1.5 rounded-lg bg-slate-50 hover:bg-rose-50 text-xs font-semibold text-slate-400 hover:text-rose-600" title="이 공고 숨기기/삭제">✕</button>
+                <button type="button" data-del-rental="${item.id}" class="px-2 py-1.5 rounded-lg bg-white/80 hover:bg-rose-100 border border-slate-200 text-xs font-semibold text-slate-500 hover:text-rose-700" title="이 공고 숨기기/삭제">✕</button>
               </div>
             </div>
 
-            <div class="grid grid-cols-1 sm:grid-cols-12 gap-2 pt-2 border-t border-slate-100">
-              <div class="sm:col-span-3">
+            <div class="grid grid-cols-1 sm:grid-cols-12 gap-2 pt-2 border-t ${expired ? 'border-rose-200/80' : 'border-slate-100'}">
+              <div class="sm:col-span-2">
                 <select data-rental-status="${item.id}" class="w-full px-2.5 py-1.5 rounded-lg text-xs font-bold border ${statusColors[item.status] || statusColors['미확인']}">
                   ${['미확인', '관심', '미팅 예정', '완료/제외'].map(st => `<option value="${st}" ${item.status === st ? 'selected' : ''}>${st}</option>`).join('')}
                 </select>
               </div>
               <div class="sm:col-span-3">
-                <input type="date" data-rental-mdate="${item.id}" value="${escapeHtml(item.meetingDate || '')}" class="w-full px-2.5 py-1.5 rounded-lg text-xs border border-slate-300 text-slate-700" title="미팅 예정일" />
+                <input type="date" data-rental-mdate="${item.id}" value="${escapeHtml(item.meetingDate || '')}" class="w-full px-2.5 py-1.5 rounded-lg text-xs border border-slate-300 bg-white text-slate-700" title="미팅 예정일" />
               </div>
-              <div class="sm:col-span-6">
-                <input type="text" data-rental-memo="${item.id}" value="${escapeHtml(item.memo || '')}" placeholder="담당자 연락처, 보증금/수수료 조건, 미팅 메모..." class="w-full px-2.5 py-1.5 rounded-lg text-xs border border-slate-300 text-slate-700" />
+              <div class="sm:col-span-2">
+                <input type="time" data-rental-mtime="${item.id}" value="${escapeHtml(item.meetingTime || '')}" class="w-full px-2.5 py-1.5 rounded-lg text-xs border border-slate-300 bg-white text-slate-700" title="미팅 예정 시간" />
+              </div>
+              <div class="sm:col-span-5">
+                <input type="text" data-rental-memo="${item.id}" value="${escapeHtml(item.memo || '')}" placeholder="담당자 연락처, 보증금/수수료 조건, 미팅 메모..." class="w-full px-2.5 py-1.5 rounded-lg text-xs border border-slate-300 bg-white text-slate-700" />
               </div>
             </div>
           </article>
@@ -2153,6 +2437,11 @@
         renderRentals();
       });
 
+      document.getElementById('chkRebidOnly').addEventListener('change', (e) => {
+        state.rebidOnly = e.target.checked;
+        renderRentals();
+      });
+
       document.getElementById('chkHideExpired').addEventListener('change', (e) => {
         state.hideExpired = e.target.checked;
         renderRentals();
@@ -2164,6 +2453,25 @@
       });
 
       document.getElementById('rentalListContainer').addEventListener('click', (e) => {
+        const editBtn = e.target.closest('[data-edit-rental]');
+        if (editBtn) {
+          const item = (state.data.rentals || []).find(r => r.id === editBtn.dataset.editRental);
+          if (item) {
+            document.getElementById('editRentalId').value = item.id;
+            document.getElementById('editRentalRegion').value = item.region || '전남';
+            document.getElementById('editRentalLifecycle').value = item.lifecycle || '게시중';
+            document.getElementById('editRentalDate').value = item.date || '';
+            document.getElementById('editRentalDeadline').value = item.disappearedAt || addDaysStr(item.date, 10) || '';
+            document.getElementById('editRentalMeetingDate').value = item.meetingDate || '';
+            document.getElementById('editRentalMeetingTime').value = item.meetingTime || '';
+            document.getElementById('editRentalOrg').value = item.org || '';
+            document.getElementById('editRentalTitle').value = item.title || '';
+            document.getElementById('editRentalUrl').value = item.url || '';
+            document.getElementById('editRentalMemo').value = item.memo || '';
+            document.getElementById('editRentalModal').classList.remove('hidden');
+          }
+          return;
+        }
         const delBtn = e.target.closest('[data-del-rental]');
         if (delBtn) {
           const rid = delBtn.dataset.delRental;
@@ -2204,6 +2512,17 @@
           const item = state.data.rentals.find(r => r.id === mdate.dataset.rentalMdate);
           if (item) {
             item.meetingDate = mdate.value;
+            item._userEdited = true;
+            persistState();
+          }
+          return;
+        }
+        const mtime = e.target.closest('[data-rental-mtime]');
+        if (mtime) {
+          const item = state.data.rentals.find(r => r.id === mtime.dataset.rentalMtime);
+          if (item) {
+            item.meetingTime = mtime.value;
+            item._userEdited = true;
             persistState();
           }
         }
@@ -2252,6 +2571,34 @@
         showToast('새 임대 공고를 등록했습니다.');
       });
 
+      // Edit Rental Modal
+      const editModal = document.getElementById('editRentalModal');
+      const closeEditModal = () => editModal.classList.add('hidden');
+      document.getElementById('btnCloseEditRental').addEventListener('click', closeEditModal);
+      document.getElementById('btnCancelEditRental').addEventListener('click', closeEditModal);
+      document.getElementById('editRentalForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const rid = document.getElementById('editRentalId').value;
+        const item = (state.data.rentals || []).find(r => r.id === rid);
+        if (item) {
+          item.region = document.getElementById('editRentalRegion').value;
+          item.lifecycle = document.getElementById('editRentalLifecycle').value;
+          item.date = document.getElementById('editRentalDate').value;
+          item.disappearedAt = document.getElementById('editRentalDeadline').value || addDaysStr(item.date, 10);
+          item.meetingDate = document.getElementById('editRentalMeetingDate').value;
+          item.meetingTime = document.getElementById('editRentalMeetingTime').value;
+          item.org = document.getElementById('editRentalOrg').value.trim();
+          item.title = document.getElementById('editRentalTitle').value.trim();
+          item.url = document.getElementById('editRentalUrl').value.trim();
+          item.memo = document.getElementById('editRentalMemo').value.trim();
+          item._userEdited = true;
+          persistState();
+          renderRentals();
+          showToast('공고 수정 내용이 저장되었습니다.');
+        }
+        closeEditModal();
+      });
+
       // Automation: JSON upload / export & targets
       document.getElementById('jsonUploadInput').addEventListener('change', (e) => {
         const file = e.target.files && e.target.files[0];
@@ -2260,8 +2607,28 @@
         reader.onload = () => {
           try {
             const incoming = JSON.parse(reader.result);
-            if (incoming.beef) state.data.beef = incoming.beef;
-            if (incoming.pork) state.data.pork = incoming.pork;
+            if (incoming.beef) {
+              const prevRegional = state.data.beef.regional || DEFAULT_DATA.beef.regional;
+              const prevRetail = state.data.beef.retail || DEFAULT_DATA.beef.retail;
+              const hasIncomingRetail = Array.isArray(incoming.beef.retail) && incoming.beef.retail.some(v => v !== null && v > 0);
+              state.data.beef = {
+                ...state.data.beef,
+                ...incoming.beef,
+                regional: (Array.isArray(incoming.beef.regional) && incoming.beef.regional.length > 0) ? incoming.beef.regional : prevRegional,
+                retail: hasIncomingRetail ? incoming.beef.retail : prevRetail
+              };
+            }
+            if (incoming.pork) {
+              const prevRetail = state.data.pork.retail || DEFAULT_DATA.pork.retail;
+              const hasIncomingRetail = Array.isArray(incoming.pork.retail) && incoming.pork.retail.some(v => v !== null && v > 0);
+              state.data.pork = {
+                ...state.data.pork,
+                ...incoming.pork,
+                retail: hasIncomingRetail ? incoming.pork.retail : prevRetail
+              };
+            }
+            if (incoming.supplySignals) state.data.supplySignals = incoming.supplySignals;
+            if (incoming.packagingPrices) state.data.packagingPrices = incoming.packagingPrices;
             if (incoming.updatedAt) state.data.updatedAt = incoming.updatedAt;
             if (incoming.rentalsUpdatedAt) state.data.rentalsUpdatedAt = incoming.rentalsUpdatedAt;
             if (incoming.totalCoopsScanned) state.data.totalCoopsScanned = incoming.totalCoopsScanned;
@@ -2342,8 +2709,28 @@
           const res = await fetch('./data/latest.json?t=' + Date.now());
           if (res.ok) {
             const incoming = await res.json();
-            if (incoming.beef) state.data.beef = incoming.beef;
-            if (incoming.pork) state.data.pork = incoming.pork;
+            if (incoming.beef) {
+              const prevRegional = state.data.beef.regional || DEFAULT_DATA.beef.regional;
+              const prevRetail = state.data.beef.retail || DEFAULT_DATA.beef.retail;
+              const hasIncomingRetail = Array.isArray(incoming.beef.retail) && incoming.beef.retail.some(v => v !== null && v > 0);
+              state.data.beef = {
+                ...state.data.beef,
+                ...incoming.beef,
+                regional: (Array.isArray(incoming.beef.regional) && incoming.beef.regional.length > 0) ? incoming.beef.regional : prevRegional,
+                retail: hasIncomingRetail ? incoming.beef.retail : prevRetail
+              };
+            }
+            if (incoming.pork) {
+              const prevRetail = state.data.pork.retail || DEFAULT_DATA.pork.retail;
+              const hasIncomingRetail = Array.isArray(incoming.pork.retail) && incoming.pork.retail.some(v => v !== null && v > 0);
+              state.data.pork = {
+                ...state.data.pork,
+                ...incoming.pork,
+                retail: hasIncomingRetail ? incoming.pork.retail : prevRetail
+              };
+            }
+            if (incoming.supplySignals) state.data.supplySignals = incoming.supplySignals;
+            if (incoming.packagingPrices) state.data.packagingPrices = incoming.packagingPrices;
             if (incoming.updatedAt) state.data.updatedAt = incoming.updatedAt;
             if (incoming.rentalsUpdatedAt) state.data.rentalsUpdatedAt = incoming.rentalsUpdatedAt;
             if (incoming.totalCoopsScanned) state.data.totalCoopsScanned = incoming.totalCoopsScanned;
