@@ -164,7 +164,7 @@
     "id": "nh-1068",
     "region": "대전",
     "name": "회덕농협",
-    "url": "https://hoedeok.nonghyup.com/user/indexSub.do?codyMenuSeq=699461809&siteId=hoedeok",
+    "url": "https://hoedeok.nonghyup.com/user/boardList.do?command=view&page=1&boardId=5569597&boardSeq=5874278&id=",
     "isNoticeUrl": true
   },
   {
@@ -226,7 +226,7 @@
     "id": "nh-0037",
     "region": "전남",
     "name": "거금도농협",
-    "url": "https://geogeumdo.nonghyup.com/user/indexSub.do?codyMenuSeq=4271541&siteId=geogeumdo",
+    "url": "https://geogeumdo.nonghyup.com/user/boardList.do?command=view&page=1&boardId=65240&boardSeq=5904106&id=",
     "isNoticeUrl": true
   },
   {
@@ -788,7 +788,7 @@
     "id": "nh-0710",
     "region": "전남",
     "name": "옥천농협",
-    "url": "http://ocknh2.nonghyupi.com/xe/index.php?mid=m5_1",
+    "url": "http://ocknh2.nonghyupi.com/xe/index.php?mid=m5_1&document_srl=1470",
     "isNoticeUrl": true
   },
   {
@@ -1058,7 +1058,7 @@
     "id": "nh-0124",
     "region": "전북",
     "name": "구이농협",
-    "url": "https://gui.nonghyup.com/user/indexSub.do?codyMenuSeq=1721994&siteId=gui",
+    "url": "https://gui.nonghyup.com/user/boardList.do?command=view&page=1&boardId=31755&boardSeq=5794241&id=",
     "isNoticeUrl": true
   },
   {
@@ -1086,7 +1086,7 @@
     "id": "nh-0146",
     "region": "전북",
     "name": "금마농협",
-    "url": "http://www.ikgeumma.com/ver3/community/community1.html",
+    "url": "http://www.ikgeumma.com/ver3/community/community1_read.html?iSeq=208&start=0&sSearchStr=&sSearchType=",
     "isNoticeUrl": true
   },
   {
@@ -1197,7 +1197,7 @@
     "id": "nh-0374",
     "region": "전북",
     "name": "백산농협",
-    "url": "http://baeksan.nonghyupi.com/xe/index.php?mid=m5_1",
+    "url": "http://baeksan.nonghyupi.com/xe/index.php?mid=m5_1&document_srl=696",
     "isNoticeUrl": true
   },
   {
@@ -1419,7 +1419,7 @@
     "id": "nh-0809",
     "region": "전북",
     "name": "임실치즈농협",
-    "url": "http://www.ischeese.co.kr/default/customer/customer_1.php?tit=01&sub=09",
+    "url": "http://www.ischeese.co.kr/default/customer/customer_1.php?com_board_basic=read_form&com_board_idx=61&tit=01&sub=09&&com_board_search_code=&com_board_search_value1=&com_board_search_value2=&com_board_page=&&com_board_id=1&&com_board_id=1",
     "isNoticeUrl": true
   },
   {
@@ -1440,7 +1440,7 @@
     "id": "nh-0833",
     "region": "전북",
     "name": "전북인삼농협",
-    "url": "http://nhjbinsam.com/pages/customer1.html",
+    "url": "http://nhjbinsam.com/pages/customer1-board.html?No=269&page=1&Sub_No=1#here",
     "isNoticeUrl": true
   },
   {
@@ -1903,7 +1903,7 @@
     "id": "nh-0555",
     "region": "충남",
     "name": "성연농협",
-    "url": "https://seongyeonnh.nonghyup.com/user/indexSub.do?codyMenuSeq=6528223&siteId=seongyeonnh",
+    "url": "https://seongyeonnh.nonghyup.com/user/boardList.do?command=view&page=1&boardId=86440&boardSeq=5904865&id=",
     "isNoticeUrl": true
   },
   {
@@ -2353,7 +2353,7 @@
     "id": "nh-0135",
     "region": "충북",
     "name": "군자농협",
-    "url": "http://gunja.nonghyupi.com/xe/index.php?mid=m8_1",
+    "url": "http://gunja.nonghyupi.com/xe/index.php?mid=board_cgqx52",
     "isNoticeUrl": true
   },
   {
@@ -2741,7 +2741,7 @@
     "id": "nh-0026",
     "region": "강원",
     "name": "강원인삼농협",
-    "url": "https://www.gangwoninsam.co.kr/board/free/list.html?board_no=1",
+    "url": "https://www.gangwoninsam.co.kr/skin-skin11/board/free/list.html?board_no=1",
     "isNoticeUrl": true
   },
   {
@@ -2811,7 +2811,7 @@
     "id": "nh-0222",
     "region": "강원",
     "name": "내면농협",
-    "url": "https://nm.nonghyup.com/user/indexSub.do?codyMenuSeq=4602235&siteId=nm",
+    "url": "https://nm.nonghyup.com/user/boardList.do?command=view&page=1&boardId=68219&boardSeq=5823368&id=",
     "isNoticeUrl": true
   },
   {
@@ -3017,7 +3017,7 @@
     "id": "nh-0681",
     "region": "강원",
     "name": "영월농협",
-    "url": "https://www.donggangmaru.com/board/free/list.html?board_no=1",
+    "url": "https://www.donggangmaru.com/article/공지사항/1/237/",
     "isNoticeUrl": true
   },
   {
@@ -3099,7 +3099,7 @@
     "id": "nh-0953",
     "region": "강원",
     "name": "춘천농협",
-    "url": "https://chuncheon.nonghyup.com/user/indexSub.do?codyMenuSeq=991587764&siteId=chuncheon",
+    "url": "https://chuncheon.nonghyup.com/user/boardList.do?command=view&page=1&boardId=5100529&boardSeq=5903117&id=",
     "isNoticeUrl": true
   },
   {
@@ -3155,7 +3155,7 @@
     "id": "nh-1050",
     "region": "강원",
     "name": "홍천농협",
-    "url": "https://hongcheon.nonghyup.com/user/indexSub.do?codyMenuSeq=12844709&siteId=hongcheon",
+    "url": "https://hongcheon.nonghyup.com/user/boardList.do?command=view&page=1&boardId=118176&boardSeq=5906180&id=",
     "isNoticeUrl": true
   },
   {
@@ -3169,7 +3169,7 @@
     "id": "nh-1062",
     "region": "강원",
     "name": "화촌농협",
-    "url": "http://hwachon.nonghyupi.com/xe/index.php?mid=m5_1",
+    "url": "http://hwachon.nonghyupi.com/xe/index.php?mid=board_boAp25",
     "isNoticeUrl": true
   },
   {
@@ -3690,7 +3690,7 @@
     "id": "nh-0603",
     "region": "경기",
     "name": "신둔농협",
-    "url": "https://sindoon.nonghyup.com/user/indexSub.do?codyMenuSeq=7680329&siteId=sindoon",
+    "url": "https://sindoon.nonghyup.com/user/boardList.do?command=view&page=1&boardId=97534&boardSeq=5903428&id=",
     "isNoticeUrl": true
   },
   {
@@ -3836,7 +3836,7 @@
     "id": "nh-0725",
     "region": "경기",
     "name": "용문농협",
-    "url": "http://www.yongmunnacf.com/xe/index.php?mid=m2_1",
+    "url": "http://www.yongmunnacf.com/xe/index.php?mid=board_bTqX02",
     "isNoticeUrl": true
   },
   {
@@ -4170,7 +4170,7 @@
     "id": "nh-0039",
     "region": "경남",
     "name": "거제해금강농협",
-    "url": "http://dongbunh.nonghyupi.com/xe/index.php?mid=m5_1",
+    "url": "http://dongbunh.nonghyupi.com/xe/index.php?mid=board_aUYR26",
     "isNoticeUrl": true
   },
   {
@@ -4191,7 +4191,7 @@
     "id": "nh-0047",
     "region": "경남",
     "name": "경남단감원예농협",
-    "url": "http://dangam.nonghyupi.com/xe/index.php?mid=m2_1",
+    "url": "http://dangam.nonghyupi.com/xe/index.php?mid=m2_1&document_srl=17539",
     "isNoticeUrl": true
   },
   {
@@ -4351,7 +4351,7 @@
     "id": "nh-0330",
     "region": "경남",
     "name": "둔덕농협",
-    "url": "http://dundeok.nonghyupi.com/xe/index.php?mid=m5_1",
+    "url": "http://dundeok.nonghyupi.com/xe/index.php?mid=board_HnLm79",
     "isNoticeUrl": true
   },
   {
@@ -4440,7 +4440,7 @@
     "id": "nh-0458",
     "region": "경남",
     "name": "산청군농협",
-    "url": "http://nscf.co.kr/xe/index.php?mid=board_QnbN57",
+    "url": "http://nscf.co.kr/xe/index.php?mid=m7_1",
     "isNoticeUrl": true
   },
   {
@@ -4516,7 +4516,7 @@
     "id": "nh-0537",
     "region": "경남",
     "name": "서포농협",
-    "url": "http://seopo.nonghyupi.com/xe/index.php?mid=m5_1",
+    "url": "http://seopo.nonghyupi.com/xe/index.php?mid=m5_1&document_srl=1227",
     "isNoticeUrl": true
   },
   {
@@ -4551,7 +4551,7 @@
     "id": "nh-0664",
     "region": "경남",
     "name": "연초농협",
-    "url": "http://yeoncho.nonghyupi.com/xe/index.php?mid=m5_1",
+    "url": "http://yeoncho.nonghyupi.com/xe/index.php?mid=m5_1&document_srl=51595",
     "isNoticeUrl": true
   },
   {
@@ -4564,7 +4564,7 @@
     "id": "nh-0709",
     "region": "경남",
     "name": "옥종농협",
-    "url": "https://okjong.nonghyup.com/user/indexSub.do?codyMenuSeq=27319427&siteId=okjong",
+    "url": "https://okjong.nonghyup.com/user/boardList.do?command=view&page=1&boardId=524256&boardSeq=5903423&id=",
     "isNoticeUrl": true
   },
   {
@@ -4681,7 +4681,7 @@
     "id": "nh-0877",
     "region": "경남",
     "name": "지리산마천농협",
-    "url": "https://jmc.nonghyup.com/user/indexSub.do?codyMenuSeq=23955156&siteId=jmc",
+    "url": "https://jmc.nonghyup.com/user/boardList.do?command=view&page=1&boardId=390094&boardSeq=5905483&id=",
     "isNoticeUrl": true
   },
   {
@@ -4736,7 +4736,7 @@
     "id": "nh-0901",
     "region": "경남",
     "name": "진주남부농협",
-    "url": "https://jinjunambu.nonghyup.com/user/indexSub.do?codyMenuSeq=2023748&siteId=jinjunambu",
+    "url": "https://jinjunambu.nonghyup.com/user/boardList.do?command=view&page=1&boardId=39801&boardSeq=5906172&id=",
     "isNoticeUrl": true
   },
   {
@@ -4832,7 +4832,7 @@
     "id": "nh-0934",
     "region": "경남",
     "name": "청도농협",
-    "url": "https://chongdo.nonghyup.com/user/indexSub.do?codyMenuSeq=2679060&siteId=chongdo",
+    "url": "https://chongdo.nonghyup.com/user/boardList.do?command=view&page=1&boardId=48914&boardSeq=5905300&id=",
     "isNoticeUrl": true
   },
   {
@@ -4866,7 +4866,7 @@
     "id": "nh-1017",
     "region": "경남",
     "name": "한림농협",
-    "url": "https://hanlm.nonghyup.com/user/indexSub.do?codyMenuSeq=2749695&siteId=hanlm",
+    "url": "https://hanlm.nonghyup.com/user/boardList.do?command=view&page=1&boardId=51792&boardSeq=5861476&id=",
     "isNoticeUrl": true
   },
   {
@@ -4915,7 +4915,7 @@
     "id": "nh-1052",
     "region": "경남",
     "name": "화개악양농협",
-    "url": "https://hwagaeakyang.nonghyup.com/user/indexSub.do?codyMenuSeq=673967144&siteId=hwagaeakyang",
+    "url": "https://hwagaeakyang.nonghyup.com/user/boardList.do?command=view&page=1&boardId=4877397&boardSeq=5904073&id=",
     "isNoticeUrl": true
   },
   {
@@ -5338,7 +5338,7 @@
     "id": "nh-0517",
     "region": "경북",
     "name": "서안동농협",
-    "url": "https://s-andong.com/board/index.php?doc=program/board.php&bo_table=newm36",
+    "url": "https://s-andong.com/board/index.php?doc=program/board.php&bo_table=bbnew",
     "isNoticeUrl": true
   },
   {
@@ -5394,7 +5394,8 @@
     "id": "nh-0557",
     "region": "경북",
     "name": "성주참외원예농협",
-    "url": "http://melon.or.kr"
+    "url": "http://www.melon.or.kr/board/board.php?b_id=notice",
+    "isNoticeUrl": true
   },
   {
     "id": "nh-0585",
@@ -5420,7 +5421,7 @@
     "id": "nh-0612",
     "region": "경북",
     "name": "신포항농협",
-    "url": "https://sinpohang.nonghyup.com/user/indexSub.do?codyMenuSeq=1882145&siteId=sinpohang",
+    "url": "https://sinpohang.nonghyup.com/user/boardList.do?command=view&page=1&boardId=35789&boardSeq=5897650&id=",
     "isNoticeUrl": true
   },
   {
@@ -5788,7 +5789,7 @@
     "id": "nh-1055",
     "region": "경북",
     "name": "화산농협",
-    "url": "http://hsnh.nonghyupi.com/xe/index.php?mid=m5_1",
+    "url": "http://hsnh.nonghyupi.com/xe/index.php?mid=board_PeNE36",
     "isNoticeUrl": true
   },
   {
@@ -6087,7 +6088,7 @@
     "id": "nh-0230",
     "region": "부산",
     "name": "녹산농협",
-    "url": "http://noksan.nonghyupi.com/xe/index.php?mid=m5_1",
+    "url": "http://noksan.nonghyupi.com/xe/index.php?mid=board_bTeF82",
     "isNoticeUrl": true
   },
   {
