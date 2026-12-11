@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-11 17:31 KST",
+  "checkedAt": "2026-12-11 20:59 KST",
   "summary": {
     "total": 946,
     "ok": 862,
@@ -433,18 +433,18 @@
       "matched": 0
     },
     {
-      "name": "성주참외원예농협",
+      "name": "조마농협",
       "region": "경북",
-      "url": "http://www.melon.or.kr/board/board.php?b_id=notice",
+      "url": "http://joma.nonghyupi.com",
       "status": "blocked_or_error",
       "boards_found": 0,
       "boards_ok": 0,
       "matched": 0
     },
     {
-      "name": "조마농협",
+      "name": "성주참외원예농협",
       "region": "경북",
-      "url": "http://joma.nonghyupi.com",
+      "url": "http://www.melon.or.kr/board/board.php?b_id=notice",
       "status": "blocked_or_error",
       "boards_found": 0,
       "boards_ok": 0,
@@ -523,18 +523,18 @@
       "matched": 0
     },
     {
-      "name": "북전주농협",
+      "name": "부안중앙농협",
       "region": "전북",
-      "url": "http://www.bukjeonju.com/HOME/index.php?_zidx=1567656447_1_1567656452&bmode=view&bnum=250",
+      "url": "http://www.bjbank.net",
       "status": "no_board",
       "boards_found": 0,
       "boards_ok": 0,
       "matched": 0
     },
     {
-      "name": "부안중앙농협",
+      "name": "북전주농협",
       "region": "전북",
-      "url": "http://www.bjbank.net",
+      "url": "http://www.bukjeonju.com/HOME/index.php?_zidx=1567656447_1_1567656452&bmode=view&bnum=250",
       "status": "no_board",
       "boards_found": 0,
       "boards_ok": 0,
@@ -640,18 +640,18 @@
       "matched": 0
     },
     {
-      "name": "강동농협",
-      "region": "경북",
-      "url": "http://www.kdnh.co.kr",
+      "name": "하북농협",
+      "region": "경남",
+      "url": "http://habuk.nonghyupi.com",
       "status": "no_board",
       "boards_found": 0,
       "boards_ok": 0,
       "matched": 0
     },
     {
-      "name": "하북농협",
-      "region": "경남",
-      "url": "http://habuk.nonghyupi.com",
+      "name": "강동농협",
+      "region": "경북",
+      "url": "http://www.kdnh.co.kr",
       "status": "no_board",
       "boards_found": 0,
       "boards_ok": 0,
@@ -703,18 +703,18 @@
       "matched": 0
     },
     {
-      "name": "점촌농협",
+      "name": "현곡농협",
       "region": "경북",
-      "url": "http://www.jeomchon.nonghyupi.com",
+      "url": "http://www.hyungoknonghyup.com",
       "status": "no_board",
       "boards_found": 0,
       "boards_ok": 0,
       "matched": 0
     },
     {
-      "name": "현곡농협",
+      "name": "점촌농협",
       "region": "경북",
-      "url": "http://www.hyungoknonghyup.com",
+      "url": "http://www.jeomchon.nonghyupi.com",
       "status": "no_board",
       "boards_found": 0,
       "boards_ok": 0,
