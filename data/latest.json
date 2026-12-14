@@ -44,9 +44,9 @@
       "foundAt": "2026-12-10",
       "url": "https://sjc.nonghyup.com/bbs/sjc/15611/1686056/artclView.do",
       "sourceSiteUrl": "https://sjc.nonghyup.com/sjc/78923/subview.do",
-      "lifecycle": "게시중",
-      "disappearedAt": "2026-12-13",
-      "renewalDue": "",
+      "lifecycle": "공고종료/임대중",
+      "disappearedAt": "2026-12-14",
+      "renewalDue": "2027-12-14",
       "status": "미확인",
       "meetingDate": "",
       "memo": ""
@@ -1972,7 +1972,7 @@
     }
   ],
   "totalCoopsScanned": 946,
-  "rentalsUpdatedAt": "2026-12-13 19:00 KST",
+  "rentalsUpdatedAt": "2026-12-14 19:13 KST",
   "updatedAt": "2026-12-14 16:44 KST",
   "beef": {
     "label": "한우 (소)",
