@@ -1973,7 +1973,7 @@
   ],
   "totalCoopsScanned": 946,
   "rentalsUpdatedAt": "2026-12-16 19:07 KST",
-  "updatedAt": "2026-12-16 10:03 KST",
+  "updatedAt": "2026-12-16 21:19 KST",
   "beef": {
     "label": "한우 (소)",
     "retailCutLabel": "한우 등심 1등급",
@@ -1987,7 +1987,8 @@
       "12-10",
       "12-11",
       "12-14",
-      "12-15"
+      "12-15",
+      "12-16"
     ],
     "wholesale": [
       23612,
@@ -1999,9 +2000,11 @@
       23010,
       22456,
       21066,
-      23298
+      23298,
+      22802
     ],
     "retail": [
+      null,
       null,
       null,
       null,
@@ -2023,33 +2026,34 @@
       2584,
       788,
       33,
-      3747
+      3747,
+      3743
     ],
     "regional": [
       {
         "region": "수도권",
-        "avgPrice": 23329,
-        "heads": 964
+        "avgPrice": 22861,
+        "heads": 988
       },
       {
         "region": "중부권",
-        "avgPrice": 23610,
-        "heads": 1331
+        "avgPrice": 23225,
+        "heads": 1428
       },
       {
         "region": "영남권",
-        "avgPrice": 23083,
-        "heads": 1373
+        "avgPrice": 22316,
+        "heads": 1269
       },
       {
         "region": "호남권",
-        "avgPrice": 21078,
-        "heads": 76
+        "avgPrice": 21421,
+        "heads": 56
       },
       {
         "region": "전국 평균",
-        "avgPrice": 23298,
-        "heads": 3747
+        "avgPrice": 22802,
+        "heads": 3743
       }
     ]
   },
@@ -2067,7 +2071,8 @@
       "12-10",
       "12-11",
       "12-14",
-      "12-15"
+      "12-15",
+      "12-16"
     ],
     "wholesale": [
       5515,
@@ -2080,9 +2085,11 @@
       5770,
       5757,
       5856,
-      5852
+      5852,
+      5651
     ],
     "retail": [
+      null,
       null,
       null,
       null,
@@ -2106,7 +2113,8 @@
       2921,
       1777,
       2640,
-      2820
+      2820,
+      2990
     ]
   },
   "coopTargets": [
