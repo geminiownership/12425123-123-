@@ -1505,17 +1505,17 @@
     "isNoticeUrl": true
   },
   {
-    "id": "nh-0260",
-    "region": "경남",
-    "name": "대산농협",
-    "url": "https://hamandaesan.nonghyup.com/hamandaesan/45551/subview.do",
-    "isNoticeUrl": true
-  },
-  {
     "id": "nh-0261",
     "region": "경남",
     "name": "대산농협",
     "url": "https://ds.nonghyup.com/ds/74696/subview.do",
+    "isNoticeUrl": true
+  },
+  {
+    "id": "nh-0260",
+    "region": "경남",
+    "name": "대산농협",
+    "url": "https://hamandaesan.nonghyup.com/hamandaesan/45551/subview.do",
     "isNoticeUrl": true
   },
   {
