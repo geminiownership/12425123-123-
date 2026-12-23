@@ -514,7 +514,7 @@
         <div class="bg-emerald-900 text-white rounded-2xl p-3.5 shadow-sm">
           <div class="text-[11px] text-emerald-200 font-medium">전수 수집 엔진</div>
           <div class="text-base sm:text-lg font-bold mt-0.5" id="statCoopsScanned">950개 농협 사이트 탑재</div>
-          <div class="text-[11px] text-emerald-300 mt-0.5">축산·임대·수수료·정육 전체 수집</div>
+          <div class="text-[11px] text-emerald-300 mt-0.5">축산·임대·수수료·정육·입점 전체 수집</div>
         </div>
         <div class="bg-white rounded-2xl p-3.5 border border-slate-200 shadow-sm">
           <div class="text-[11px] text-slate-500 font-medium">우선권역 공고</div>
@@ -714,6 +714,7 @@
         <div class="flex flex-col sm:flex-row gap-2">
           <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar" id="targetRegionFilterBar">
             <button type="button" data-tregion="all" class="target-region-chip px-2.5 py-1 rounded-full text-xs font-bold border bg-emerald-700 text-white border-emerald-700 shrink-0">전체</button>
+            <button type="button" data-tregion="__down__" class="target-region-chip px-2.5 py-1 rounded-full text-xs font-semibold border bg-rose-50 text-rose-700 border-rose-300 shrink-0">사이트 미작동만</button>
             <button type="button" data-tregion="전남" class="target-region-chip px-2.5 py-1 rounded-full text-xs font-semibold border bg-white text-slate-600 border-slate-300 shrink-0">전남</button>
             <button type="button" data-tregion="전북" class="target-region-chip px-2.5 py-1 rounded-full text-xs font-semibold border bg-white text-slate-600 border-slate-300 shrink-0">전북</button>
             <button type="button" data-tregion="충남" class="target-region-chip px-2.5 py-1 rounded-full text-xs font-semibold border bg-white text-slate-600 border-slate-300 shrink-0">충남</button>
@@ -1905,6 +1906,28 @@
       });
     }
 
+    function getCoopHealthMap() {
+      const map = new Map();
+      const failed = (state.scrapeHealth && Array.isArray(state.scrapeHealth.failed_sites)) ? state.scrapeHealth.failed_sites : [];
+      failed.forEach(f => {
+        const st = (f.status === 'blocked_or_error' || f.status === 'board_error') ? 'down' : (f.status === 'no_board' ? 'no_board' : 'ok');
+        if (f.url) map.set('u:' + f.url, st);
+        if (f.region && f.name) map.set('n:' + f.region + ':' + f.name, st);
+      });
+      return map;
+    }
+
+    function getCoopSiteStatus(coop, healthMap) {
+      if (!coop) return 'ok';
+      if (coop.siteStatus === 'down' || coop.siteStatus === 'no_board' || coop.siteStatus === 'ok') {
+        return coop.siteStatus;
+      }
+      const hm = healthMap || getCoopHealthMap();
+      if (coop.url && hm.has('u:' + coop.url)) return hm.get('u:' + coop.url);
+      if (coop.region && coop.name && hm.has('n:' + coop.region + ':' + coop.name)) return hm.get('n:' + coop.region + ':' + coop.name);
+      return 'ok';
+    }
+
     function renderMapDetailPanel(countsMap) {
       const sel = state.selectedProvince;
       const titleEl = document.getElementById('mapDetailTitle');
@@ -1949,11 +1972,13 @@
       const items = sortRentalsList(countsMap[sel] || []);
       const provCoops = (state.data.coopTargets || []).filter(c => c.region === shortKey);
 
+      const healthMap = getCoopHealthMap();
+      const downCount = provCoops.filter(c => getCoopSiteStatus(c, healthMap) === 'down').length;
       titleEl.textContent = `${provLabel} 농협 현황 (${provCoops.length}곳)`;
       subEl.textContent = items.length > 0
-        ? `공고 ${items.length}건이 떴습니다. 공고 뜬 농협이 맨 위에 표시됩니다.`
-        : `현재 진행 중인 공고는 없지만, ${provLabel} 소재 농협 ${provCoops.length}곳의 공지사항/홈페이지로 바로 이동할 수 있습니다.`;
-      countEl.textContent = `공고 ${items.length}건 · 농협 ${provCoops.length}곳`;
+        ? `공고 ${items.length}건이 떴습니다. 공고 뜬 농협이 맨 위에, 사이트 미작동 농협은 맨 아래에 표기됩니다.`
+        : `현재 진행 중인 공고는 없지만, ${provLabel} 소재 농협 ${provCoops.length}곳의 공지사항/작동 여부를 바로 확인할 수 있습니다.`;
+      countEl.textContent = `공고 ${items.length}건 · 농협 ${provCoops.length}곳${downCount > 0 ? ` · 미작동 ${downCount}곳` : ''}`;
 
       // Map coop name -> matched notices
       const coopNoticeMap = {};
@@ -1967,11 +1992,14 @@
         });
       });
 
-      // Sort coops: coops WITH notices first, then direct notice URLs, then alphabetical
+      // Sort coops: coops WITH notices first, then working coops, then down coops last
       const sortedCoops = [...provCoops].sort((a, b) => {
         const hasA = (coopNoticeMap[a.id] || []).length > 0 ? 1 : 0;
         const hasB = (coopNoticeMap[b.id] || []).length > 0 ? 1 : 0;
         if (hasA !== hasB) return hasB - hasA;
+        const downA = getCoopSiteStatus(a, healthMap) === 'down' ? 1 : 0;
+        const downB = getCoopSiteStatus(b, healthMap) === 'down' ? 1 : 0;
+        if (downA !== downB) return downA - downB;
         return (a.name || '').localeCompare(b.name || '', 'ko');
       });
 
@@ -2003,23 +2031,35 @@
       } else {
         htmlOut += sortedCoops.map(c => {
           const matched = coopNoticeMap[c.id] || [];
-          const isDirect = c.isNoticeUrl || /artclList|boardList|bidList|subview\.do|\/bbs\/|mid=m[67]_1|notice/i.test(c.url);
+          const siteSt = getCoopSiteStatus(c, healthMap);
+          const isDown = siteSt === 'down';
+          const isNoBoard = siteSt === 'no_board';
+          const isDirect = !isDown && (c.isNoticeUrl || /artclList|boardList|bidList|subview\.do|\/bbs\/|mid=m|notice|announce/i.test(c.url));
+          const cardTone = matched.length > 0
+            ? 'bg-emerald-50/50 border-emerald-300'
+            : isDown
+              ? 'bg-rose-50/60 border-rose-200'
+              : 'bg-slate-50 border-slate-200';
           return `
-            <div class="p-3 rounded-xl border ${matched.length > 0 ? 'bg-emerald-50/50 border-emerald-300' : 'bg-slate-50 border-slate-200'} flex items-center justify-between gap-2">
+            <div class="p-3 rounded-xl border ${cardTone} flex items-center justify-between gap-2">
               <div class="min-w-0">
                 <div class="flex items-center gap-1.5 flex-wrap">
-                  <span class="text-xs sm:text-sm font-bold text-slate-900 truncate">${escapeHtml(c.name)}</span>
+                  <span class="text-xs sm:text-sm font-bold ${isDown ? 'text-rose-950' : 'text-slate-900'} truncate">${escapeHtml(c.name)}</span>
                   ${matched.length > 0 ? `<span class="px-1.5 py-0.5 rounded text-[10px] font-bold bg-emerald-600 text-white">공고 ${matched.length}건</span>` : ''}
+                  ${isDown ? `<span class="px-1.5 py-0.5 rounded text-[10px] font-extrabold bg-rose-600 text-white" title="한국 IP(서프샤크 VPN) 점검 기준 접속 불가/오류">사이트 미작동</span>` : ''}
+                  ${isNoBoard ? `<span class="px-1.5 py-0.5 rounded text-[10px] font-bold bg-amber-100 text-amber-900 border border-amber-300">공지탭 미확인</span>` : ''}
                 </div>
                 ${matched.length > 0
                   ? `<p class="text-[11px] text-emerald-800 truncate mt-0.5">${escapeHtml(matched[0].title)}</p>`
-                  : `<p class="text-[11px] text-slate-400 truncate mt-0.5">${isDirect ? '공지사항 직통 연결됨' : '농협 홈페이지'}</p>`}
+                  : isDown
+                    ? `<p class="text-[11px] text-rose-700 truncate mt-0.5">사이트 접속 불가 · 미작동 (한국 IP 점검)</p>`
+                    : `<p class="text-[11px] text-slate-400 truncate mt-0.5">${isDirect ? '공지사항 직통 연결됨' : '농협 홈페이지'}</p>`}
               </div>
               <div class="flex items-center gap-1.5 shrink-0">
                 ${matched.length > 0 && matched[0].url
                   ? `<a href="${safeExternalUrl(matched[0].url)}" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" class="px-2.5 py-1.5 rounded-lg bg-emerald-700 hover:bg-emerald-800 text-white text-[11px] font-bold">공고 ↗</a>`
                   : ''}
-                <a href="${safeExternalUrl(c.url)}" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" class="px-2.5 py-1.5 rounded-lg bg-white hover:bg-slate-100 border border-slate-300 text-slate-700 text-[11px] font-semibold">${isDirect ? '공지 ↗' : '사이트 ↗'}</a>
+                <a href="${safeExternalUrl(c.url)}" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" class="px-2.5 py-1.5 rounded-lg ${isDown ? 'bg-rose-100 hover:bg-rose-200 border border-rose-300 text-rose-800' : 'bg-white hover:bg-slate-100 border border-slate-300 text-slate-700'} text-[11px] font-semibold">${isDown ? '확인 ↗' : (isDirect ? '공지 ↗' : '사이트 ↗')}</a>
               </div>
             </div>
           `;
@@ -2259,19 +2299,24 @@
     function renderCoopTargets() {
       const el = document.getElementById('coopTargetsList');
       const allTargets = state.data.coopTargets || [];
+      const healthMap = getCoopHealthMap();
+      const downCnt = allTargets.filter(t => getCoopSiteStatus(t, healthMap) === 'down').length;
       const badge = document.getElementById('coopTargetsCountBadge');
-      if (badge) badge.textContent = `총 ${allTargets.length}개 사이트`;
+      if (badge) badge.textContent = `총 ${allTargets.length}개 사이트${downCnt > 0 ? ` · 미작동 ${downCnt}개` : ''}`;
 
       document.querySelectorAll('.target-region-chip').forEach(btn => {
         const active = btn.dataset.tregion === state.targetRegionFilter;
+        const isDownChip = btn.dataset.tregion === '__down__';
         btn.className = active
-          ? 'target-region-chip px-2.5 py-1 rounded-full text-xs font-bold border bg-emerald-700 text-white border-emerald-700 shrink-0'
-          : 'target-region-chip px-2.5 py-1 rounded-full text-xs font-semibold border bg-white text-slate-600 border-slate-300 shrink-0';
+          ? `target-region-chip px-2.5 py-1 rounded-full text-xs font-bold border shrink-0 ${isDownChip ? 'bg-rose-600 text-white border-rose-600' : 'bg-emerald-700 text-white border-emerald-700'}`
+          : `target-region-chip px-2.5 py-1 rounded-full text-xs font-semibold border shrink-0 ${isDownChip ? 'bg-rose-50 text-rose-700 border-rose-300' : 'bg-white text-slate-600 border-slate-300'}`;
       });
 
       const q = (state.targetSearchQuery || '').trim().toLowerCase();
       const targets = allTargets.filter(t => {
-        if (state.targetRegionFilter !== 'all' && t.region !== state.targetRegionFilter) return false;
+        const st = getCoopSiteStatus(t, healthMap);
+        if (state.targetRegionFilter === '__down__' && st !== 'down') return false;
+        if (state.targetRegionFilter !== 'all' && state.targetRegionFilter !== '__down__' && t.region !== state.targetRegionFilter) return false;
         if (q && !(t.name + ' ' + t.url + ' ' + t.region).toLowerCase().includes(q)) return false;
         return true;
       });
@@ -2280,19 +2325,30 @@
         el.innerHTML = '<p class="text-xs text-slate-400 py-3">조건에 맞는 모니터링 대상이 없습니다.</p>';
         return;
       }
-      el.innerHTML = targets.map(t => `
-        <div class="py-2.5 flex items-center justify-between gap-3">
+      el.innerHTML = targets.map(t => {
+        const st = getCoopSiteStatus(t, healthMap);
+        const isDown = st === 'down';
+        const isNoBoard = st === 'no_board';
+        const isDirect = !isDown && (t.isNoticeUrl || /artclList|boardList|bidList|subview\.do|\/bbs\/|mid=m|notice|announce/i.test(t.url));
+        const statusBadge = isDown
+          ? '<span class="px-1.5 py-0.5 rounded text-[10px] font-extrabold bg-rose-600 text-white">사이트 미작동</span>'
+          : isNoBoard
+            ? '<span class="px-1.5 py-0.5 rounded text-[10px] font-bold bg-amber-100 text-amber-900">공지탭 미확인</span>'
+            : `<span class="px-1.5 py-0.5 rounded text-[10px] font-bold ${isDirect ? 'bg-sky-100 text-sky-800' : 'bg-slate-100 text-slate-500'}">${isDirect ? '공지사항 직통' : '대표홈피'}</span>`;
+        return `
+        <div class="py-2.5 flex items-center justify-between gap-3 ${isDown ? 'bg-rose-50/40 px-2 rounded-lg' : ''}">
           <div class="min-w-0">
-            <div class="flex items-center gap-2">
+            <div class="flex items-center gap-2 flex-wrap">
               <span class="px-2 py-0.5 rounded text-[11px] font-bold ${PRIORITY_REGIONS.includes(t.region) ? 'bg-emerald-100 text-emerald-800' : 'bg-slate-100 text-slate-700'}">${escapeHtml(t.region)}</span>
-              <span class="px-1.5 py-0.5 rounded text-[10px] font-bold ${t.isNoticeUrl || /artclList|boardList|bidList|subview\.do|\/bbs\/|mid=m[67]_1|notice/i.test(t.url) ? 'bg-sky-100 text-sky-800' : 'bg-slate-100 text-slate-500'}">${t.isNoticeUrl || /artclList|boardList|bidList|subview\.do|\/bbs\/|mid=m[67]_1|notice/i.test(t.url) ? '공지사항 직통' : '대표홈피(자동변환)'}</span>
-              <span class="font-semibold text-slate-800 truncate">${escapeHtml(t.name)}</span>
+              ${statusBadge}
+              <span class="font-semibold ${isDown ? 'text-rose-950' : 'text-slate-800'} truncate">${escapeHtml(t.name)}</span>
             </div>
-            <a href="${safeExternalUrl(t.url)}" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" class="text-xs text-indigo-600 hover:underline truncate block mt-0.5">${escapeHtml(t.url)}</a>
+            <a href="${safeExternalUrl(t.url)}" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" class="text-xs ${isDown ? 'text-rose-600' : 'text-indigo-600'} hover:underline truncate block mt-0.5">${escapeHtml(t.url)}</a>
           </div>
           <button type="button" data-del-target="${t.id}" class="text-xs text-slate-400 hover:text-rose-600 px-2 py-1 shrink-0">삭제</button>
         </div>
-      `).join('');
+      `;
+      }).join('');
     }
 
     function downloadJsonFile(filename, obj) {
@@ -2819,7 +2875,7 @@
       if (!btn || !state.scrapeHealth || !state.scrapeHealth.summary) return;
       const s = state.scrapeHealth.summary;
       const failCnt = (s.blocked_or_error || 0) + (s.board_error || 0) + (s.no_board || 0);
-      btn.textContent = `실패·미탐지 ${failCnt}건`;
+      btn.textContent = `미작동·미탐지 ${failCnt}건`;
     }
 
     function renderScrapeHealthModal() {
@@ -2841,12 +2897,13 @@
       }
 
       const s = h.summary;
-      summaryEl.textContent = `점검: ${h.checkedAt || '-'} · 전체 ${s.total}개 중 성공 ${s.ok}개 (${s.ok_rate_pct}%) · 차단/오류 ${s.blocked_or_error} · 게시판실패 ${s.board_error} · 미탐지 ${s.no_board}`;
+      const vpnTag = h.vpnVerified ? ' · 한국 IP(서프샤크 VPN) 검증' : '';
+      summaryEl.textContent = `점검: ${h.checkedAt || '-'}${vpnTag} · 전체 ${s.total}개 중 정상 ${s.ok}개 (${s.ok_rate_pct}%) · 사이트 미작동 ${s.blocked_or_error} · 게시판오류 ${s.board_error} · 공지탭미확인 ${s.no_board}`;
 
       const statusLabel = {
-        blocked_or_error: '차단/오류',
-        board_error: '게시판실패',
-        no_board: '게시판미탐지'
+        blocked_or_error: '사이트 미작동',
+        board_error: '게시판 오류',
+        no_board: '공지탭 미확인'
       };
       const q = (state.healthSearch || '').trim().toLowerCase();
       const rows = (h.failed_sites || []).filter(item => {
@@ -2952,6 +3009,8 @@
           if (hRes.ok) {
             state.scrapeHealth = await hRes.json();
             renderScrapeHealthButton();
+            renderKoreaMap();
+            if (state.activeTab === 'automation') renderCoopTargets();
           }
         } catch (e) {
           // Health report optional

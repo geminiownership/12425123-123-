@@ -73,6 +73,10 @@ jobs:
             fi
           fi
 
+          if [ "$CONNECTED" = "1" ]; then
+            export KR_VPN_VERIFIED=1
+          fi
+
           if [ "${{ github.event.inputs.force || 'true' }}" = "true" ]; then
             python -u scripts/resolve_notice_urls.py --force --workers 40
           else

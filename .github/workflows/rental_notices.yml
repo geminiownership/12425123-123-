@@ -78,6 +78,10 @@ jobs:
             fi
           fi
 
+          if [ "$CONNECTED" = "1" ]; then
+            export KR_VPN_VERIFIED=1
+          fi
+
           python -u scripts/scrape_rentals.py --workers 45 --history-pages "${{ github.event.inputs.history_pages || '5' }}"
 
       - name: Commit and push updated notices

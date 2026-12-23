@@ -348,6 +348,7 @@ def resolve_single_coop(coop: dict, force: bool = False) -> tuple:
             cleaned = clean_board_url(r_check.url if is_board_list_url(r_check.url) else orig_url)
             coop["url"] = cleaned
             coop["isNoticeUrl"] = True
+            coop["siteStatus"] = "ok"
             return coop, "verified_ok"
 
     # 2) subview.do 인 경우 바로 artclList.do 직통 추출 시도 (1 hop으로 고속 업그레이드)
@@ -358,11 +359,13 @@ def resolve_single_coop(coop: dict, force: bool = False) -> tuple:
             if artcl:
                 coop["url"] = artcl
                 coop["isNoticeUrl"] = True
+                coop["siteStatus"] = "ok"
                 return coop, "upgraded_subview"
             # artclList 못 찾았어도 subview 자체가 살아있으면 일단 보존하되 force면 홈에서도 재시도
             if not force:
                 coop["url"] = clean_board_url(r_sub.url)
                 coop["isNoticeUrl"] = True
+                coop["siteStatus"] = "ok"
                 return coop, "kept_subview"
 
     # 3) 루트 홈페이지에서 공지사항 탭 전체 재탐색
@@ -370,6 +373,7 @@ def resolve_single_coop(coop: dict, force: bool = False) -> tuple:
     if ok_notice and resolved_url:
         coop["url"] = resolved_url
         coop["isNoticeUrl"] = True
+        coop["siteStatus"] = "ok"
         return coop, f"resolved_{status}"
 
     # 4) 루트에서 못 찾았지만 기존 subview.do가 살아있다면 보존
@@ -378,17 +382,20 @@ def resolve_single_coop(coop: dict, force: bool = False) -> tuple:
         if r_sub and not is_error_page(r_sub):
             coop["url"] = clean_board_url(r_sub.url)
             coop["isNoticeUrl"] = True
+            coop["siteStatus"] = "ok"
             return coop, "kept_subview"
 
     # 5) 단일 게시물로 오염된 URL은 최소한 루트 홈페이지로 복구
     if is_corrupted:
         coop["url"] = resolved_url or home_url
         coop["isNoticeUrl"] = False
+        coop["siteStatus"] = "no_board" if status == "home_only" else "down"
         return coop, "reset_corrupted"
 
     if resolved_url:
         coop["url"] = resolved_url
     coop["isNoticeUrl"] = False
+    coop["siteStatus"] = "no_board" if status == "home_only" else "down"
     return coop, status
 
 
@@ -429,6 +436,7 @@ def main():
             "name": c.get("name", ""),
             "url": c.get("url", ""),
             "isNoticeUrl": bool(c.get("isNoticeUrl")),
+            "siteStatus": c.get("siteStatus", "ok" if c.get("isNoticeUrl") else "down"),
         }
         for c in resolved
     ]

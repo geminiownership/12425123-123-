@@ -42,10 +42,16 @@ HEADERS = {
     "Accept-Language": "ko-KR,ko;q=0.9",
 }
 
-# 사용자 요청 핵심 4대 검색 키워드 (하나라도 포함되면 즉시 수집)
-USER_TARGET_KEYWORDS = ("축산", "임대", "수수료", "정육")
+# 사용자 요청 핵심 검색 키워드 (첨부파일에만 정육점이 있는 '임대매장 입점업체 모집공고' 등도 전부 포착)
+USER_TARGET_KEYWORDS = (
+    "축산", "임대", "수수료", "정육",
+    "입점업체", "입점 모집", "입점모집", "입점자", "입점 공고", "입점공고",
+    "임차", "특약매입", "코너 모집", "코너모집", "매장 모집", "매장모집",
+    "위탁운영", "위탁 운영", "운영자 모집", "운영자모집", "운영업체",
+    "샵인샵", "숍인숍",
+)
 MEAT_EXTRA_KEYWORDS = ("식육", "한우", "한돈", "정육코너", "정육매장", "축산코너", "축산물")
-RENTAL_KEYWORDS = ("수수료매장", "수수료 매장", "임대매장", "임대 매장", "임대", "임차", "입점업체", "입점", "입찰", "모집", "특약매입", "위탁", "운영자")
+RENTAL_KEYWORDS = ("수수료매장", "수수료 매장", "임대매장", "임대 매장", "임대", "임차", "입점업체", "입점", "입찰", "모집", "특약매입", "위탁", "운영자", "선정")
 EXCLUDE_KEYWORDS = (
     "채용", "기간제근로자", "직원 모집", "직원모집", "사원모집", "인턴", "아르바이트", "파트타이머",
     "선거", "대의원", "기한의 이익", "기한이익", "휴게소",
@@ -149,15 +155,15 @@ def classify_title(title: str) -> str:
     if any(bf in t for bf in BANKING_FEE_NOISE):
         if not any(k in t for k in ("매장", "마트", "임대", "정육", "축산", "코너", "입점", "모집", "입찰")):
             return "skip"
-    # 1) 사용자 지정 핵심 4대 키워드(축산, 임대, 수수료, 정육) 포함 시 즉시 수집!
+    # 1) 사용자 지정 핵심 키워드(축산, 임대, 수수료, 정육, 입점업체, 위탁운영, 특약매입 등) 포함 시 즉시 수집!
     if any(k in t for k in USER_TARGET_KEYWORDS):
         return "confirmed"
-    # 2) 식육 + 임대/입찰/모집 키워드
+    # 2) 하나로마트/마트/로컬푸드 + 입점/코너/매장 관련 모집·입찰·선정 공고 (첨부파일에 정육 포함 가능)
+    if any(m in t for m in ("하나로마트", "로컬푸드", "마트")) and any(r in t for r in ("입점", "코너", "매장", "운영")) and any(a in t for a in ("모집", "입찰", "선정", "공고")):
+        return "confirmed"
+    # 3) 식육/한우/한돈 + 임대/입찰/모집 키워드
     if any(k in t for k in MEAT_EXTRA_KEYWORDS) and any(k in t for k in RENTAL_KEYWORDS):
         return "confirmed"
-    # 3) 일반 입점업체/특약매입 모집공고는 본문 2차 확인
-    if any(k in t for k in ("입점업체", "특약매입", "코너 모집", "매장 모집")):
-        return "needs_body_check"
     return "skip"
 
 
@@ -716,6 +722,7 @@ def main():
 
     health_report = {
         "checkedAt": data["rentalsUpdatedAt"],
+        "vpnVerified": os.getenv("KR_VPN_VERIFIED", "") == "1",
         "summary": {
             "total": len(health_stats),
             "ok": len(ok_list),
@@ -729,7 +736,8 @@ def main():
     health_path = ROOT / "data" / "scrape_health.json"
     health_path.write_text(json.dumps(health_report, ensure_ascii=False, indent=2), encoding="utf-8")
 
-    # K2Web subview.do -> 검증된 artclList.do 직통 주소만 안전하게 업그레이드 (단일 게시물 오염 원천 차단)
+    # 각 농협 사이트 작동 상태(ok / no_board / down) 및 검증된 artclList.do 직통 주소 동기화
+    stat_by_url = {s["url"]: s for s in health_stats}
     artcl_map = {
         s["url"]: s["discovered_artcl_url"]
         for s in health_stats
@@ -738,21 +746,44 @@ def main():
         and "artcllist.do" in s["discovered_artcl_url"].lower()
         and not is_single_post_url(s["discovered_artcl_url"])
     }
-    if artcl_map and ALL_COOPS_PATH.exists():
+    if ALL_COOPS_PATH.exists():
         try:
             coops_list = json.loads(ALL_COOPS_PATH.read_text(encoding="utf-8"))
             upgraded = 0
             for c in coops_list:
                 old_u = c.get("url", "")
+                st_info = stat_by_url.get(old_u)
+                if st_info:
+                    raw_st = st_info.get("status", "")
+                    if raw_st == "ok":
+                        c["siteStatus"] = "ok"
+                    elif raw_st == "no_board":
+                        c["siteStatus"] = "no_board"
+                    else:
+                        c["siteStatus"] = "down"
                 if old_u in artcl_map and "artcllist.do" not in old_u.lower():
                     c["url"] = artcl_map[old_u]
                     c["isNoticeUrl"] = True
+                    c["siteStatus"] = "ok"
                     upgraded += 1
+            ALL_COOPS_PATH.write_text(json.dumps(coops_list, ensure_ascii=False, indent=2), encoding="utf-8")
+            # latest.json 의 coopTargets 에도 siteStatus 동기화 (웹 UI에서 '사이트 미작동' 즉시 표기)
+            data["coopTargets"] = [
+                {
+                    "id": c.get("id", ""),
+                    "region": c.get("region", ""),
+                    "name": c.get("name", ""),
+                    "url": c.get("url", ""),
+                    "isNoticeUrl": bool(c.get("isNoticeUrl")),
+                    "siteStatus": c.get("siteStatus", "ok" if c.get("isNoticeUrl") else "down"),
+                }
+                for c in coops_list
+            ]
+            DATA_PATH.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
             if upgraded > 0:
-                ALL_COOPS_PATH.write_text(json.dumps(coops_list, ensure_ascii=False, indent=2), encoding="utf-8")
                 print(f"[AUTO-UPGRADE] config/all_coops.json artclList.do 직통 주소 {upgraded}개 업그레이드 완료")
         except Exception as exc:
-            print(f"[WARN] all_coops.json 자동 저장 실패: {exc}")
+            print(f"[WARN] all_coops.json 상태 동기화 실패: {exc}")
 
     print("\n=== [농협 사이트 파싱 검증 결과] ===")
     print(f"- 전체 대상: {len(health_stats)}개")
