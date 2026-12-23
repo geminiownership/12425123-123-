@@ -608,10 +608,16 @@
             <h2 class="text-base sm:text-lg font-extrabold text-slate-900 tracking-tight">전국 농협 하나로마트 공고 목록</h2>
             <p class="text-xs text-slate-500 mt-0.5">매일 <strong class="text-emerald-700">08:00 · 12:00 · 16:00 (KST)</strong> 서프샤크 한국 VPN 자동 수집 · 3개 분야 비중복 분류</p>
           </div>
-          <button type="button" id="btnOpenAddRental" class="px-4 py-2 rounded-xl bg-emerald-700 text-white text-xs sm:text-sm font-bold hover:bg-emerald-800 shadow-xs transition flex items-center justify-center gap-1.5 shrink-0">
-            <i data-lucide="plus" class="w-4 h-4"></i>
-            공고 직접 등록
-          </button>
+          <div class="flex items-center gap-2 shrink-0">
+            <button type="button" id="btnOpenDeletedRentals" class="hidden px-3 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 border border-slate-200 text-xs font-bold text-slate-700 transition flex items-center gap-1.5 shrink-0" title="영구 숨김 처리한 공고 목록 보기 및 복원">
+              <i data-lucide="eye-off" class="w-3.5 h-3.5 text-slate-500"></i>
+              <span id="deletedRentalsBtnText">숨긴 공고 0건</span>
+            </button>
+            <button type="button" id="btnOpenAddRental" class="px-4 py-2 rounded-xl bg-emerald-700 text-white text-xs sm:text-sm font-bold hover:bg-emerald-800 shadow-xs transition flex items-center justify-center gap-1.5 shrink-0">
+              <i data-lucide="plus" class="w-4 h-4"></i>
+              공고 직접 등록
+            </button>
+          </div>
         </div>
 
         <!-- 3-Way Category Split Filter (비중복 구분: 정육·축산 / 수수료·코너 / 일반 임대) -->
@@ -951,6 +957,24 @@
     </div>
   </div>
 
+  <!-- Deleted / Hidden Rentals Modal (영구 숨김 공고 관리·복원) -->
+  <div id="deletedRentalsModal" class="hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-xl w-full p-5 shadow-xl border border-slate-200 space-y-3 max-h-[85vh] flex flex-col">
+      <div class="flex items-start justify-between gap-2 pb-2.5 border-b border-slate-100">
+        <div>
+          <h3 class="text-base font-extrabold text-slate-900">영구 숨김(삭제)한 공고 목록</h3>
+          <p class="text-xs text-slate-500 mt-0.5">여기에 등록된 공고는 매일 자동 업데이트가 돌아도 다시 나타나지 않습니다. 실수로 삭제한 공고는 복원할 수 있습니다.</p>
+        </div>
+        <button type="button" id="btnCloseDeletedRentals" class="px-2.5 py-1 rounded-lg border border-slate-200 bg-slate-50 hover:bg-slate-100 text-xs font-bold text-slate-700 shrink-0">닫기</button>
+      </div>
+      <div id="deletedRentalsList" class="flex-1 overflow-y-auto space-y-2 pr-1"></div>
+      <div class="flex items-center justify-between pt-2.5 border-t border-slate-100">
+        <span class="text-xs text-slate-500 tabular-nums" id="deletedRentalsModalCount">총 0건</span>
+        <button type="button" id="btnRestoreAllDeleted" class="px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-rose-50 hover:text-rose-700 border border-slate-200 text-xs font-bold text-slate-700 transition">전체 복원</button>
+      </div>
+    </div>
+  </div>
+
   <!-- Toast Notification -->
   <div id="toastContainer" class="fixed bottom-20 md:bottom-6 left-1/2 -translate-x-1/2 z-50 pointer-events-none"></div>
 
@@ -1218,8 +1242,67 @@
         beef: [],
         pork: []
       },
-      savedPricings: []
+      savedPricings: [],
+      deletedRentals: []
     };
+
+    function canonicalPostUrlKey(url) {
+      if (!url) return '';
+      const u = String(url).trim().replace(/[?&]layout=unknown/gi, '').toLowerCase();
+      if (/(document_srl=|artclview|\/article\/|read_form|bmode=view|_read\.html|mode=detail|boardseq=|[?&]no=\d+|[?&]idx=\d+)/i.test(u)) {
+        return u;
+      }
+      return '';
+    }
+
+    function rentalFingerprint(item) {
+      return `${String(item?.org || '').trim()}::${String(item?.title || '').trim()}`;
+    }
+
+    function isDeletedRental(item) {
+      if (!item || !Array.isArray(state.deletedRentals) || state.deletedRentals.length === 0) return false;
+      const uKey = canonicalPostUrlKey(item.url);
+      const fp = rentalFingerprint(item);
+      return state.deletedRentals.some(d =>
+        (d.id && item.id && d.id === item.id) ||
+        (uKey && d.url && d.url === uKey) ||
+        (fp !== '::' && d.key && d.key === fp)
+      );
+    }
+
+    function renderDeletedRentalsBadge() {
+      const btn = document.getElementById('btnOpenDeletedRentals');
+      const txt = document.getElementById('deletedRentalsBtnText');
+      const cnt = (state.deletedRentals || []).length;
+      if (!btn || !txt) return;
+      if (cnt > 0) {
+        btn.classList.remove('hidden');
+        txt.textContent = `숨긴 공고 ${cnt}건`;
+      } else {
+        btn.classList.add('hidden');
+      }
+    }
+
+    function renderDeletedRentalsModal() {
+      const listEl = document.getElementById('deletedRentalsList');
+      const cntEl = document.getElementById('deletedRentalsModalCount');
+      const list = state.deletedRentals || [];
+      if (cntEl) cntEl.textContent = `총 ${list.length}건`;
+      if (!listEl) return;
+      if (list.length === 0) {
+        listEl.innerHTML = '<div class="py-8 text-center text-xs text-slate-400">영구 숨김 처리된 공고가 없습니다.</div>';
+        return;
+      }
+      listEl.innerHTML = list.map((d, idx) => `
+        <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 flex items-center justify-between gap-2.5">
+          <div class="min-w-0">
+            <div class="text-xs font-bold text-slate-800 truncate">${escapeHtml(d.title || d.id)}</div>
+            <div class="text-[11px] text-slate-500 mt-0.5 tabular-nums">${escapeHtml(d.org || '-')} · 공고 ${escapeHtml(d.date || '-')} · 숨김 ${escapeHtml(d.deletedAt || '-')}</div>
+          </div>
+          <button type="button" data-restore-deleted="${idx}" class="px-2.5 py-1.5 rounded-lg bg-white hover:bg-emerald-50 border border-slate-300 hover:border-emerald-300 text-xs font-bold text-emerald-800 shrink-0 transition">복원</button>
+        </div>
+      `).join('');
+    }
 
     let chartWholesaleInst = null;
     let chartRetailInst = null;
@@ -1245,8 +1328,11 @@
         const parsed = JSON.parse(raw);
         if (parsed.inventoryLogs) state.inventoryLogs = parsed.inventoryLogs;
         if (Array.isArray(parsed.savedPricings)) state.savedPricings = parsed.savedPricings;
+        if (Array.isArray(parsed.deletedRentals)) state.deletedRentals = parsed.deletedRentals;
         if (Array.isArray(parsed.rentals) && parsed.rentals.length > 0) {
-          state.data.rentals = parsed.rentals;
+          state.data.rentals = parsed.rentals.filter(r => !isDeletedRental(r));
+        } else {
+          state.data.rentals = (state.data.rentals || []).filter(r => !isDeletedRental(r));
         }
         if (Array.isArray(parsed.coopTargets) && parsed.coopTargets.length > 0) {
           state.data.coopTargets = parsed.coopTargets;
@@ -1262,7 +1348,8 @@
           inventoryLogs: state.inventoryLogs,
           savedPricings: state.savedPricings,
           rentals: state.data.rentals,
-          coopTargets: state.data.coopTargets
+          coopTargets: state.data.coopTargets,
+          deletedRentals: state.deletedRentals
         }));
       } catch (e) {
         // Ignore storage quota / sandbox restrictions
@@ -2226,7 +2313,8 @@
 
     // ==================== TAB 3: RENTALS & MEETINGS ====================
     function renderRentals() {
-      const allRentals = state.data.rentals || [];
+      const allRentals = (state.data.rentals || []).filter(r => !isDeletedRental(r));
+      renderDeletedRentalsBadge();
       const prioCount = allRentals.filter(r => PRIORITY_REGIONS.includes(r.region)).length;
       const meetCount = allRentals.filter(r => r.status === '미팅 예정' || r.status === '관심').length;
       const elPrio = document.getElementById('statPriorityCount');
@@ -2709,10 +2797,26 @@
         const delBtn = e.target.closest('[data-del-rental]');
         if (delBtn) {
           const rid = delBtn.dataset.delRental;
+          const targetItem = (state.data.rentals || []).find(r => r.id === rid);
+          if (targetItem) {
+            const entry = {
+              id: targetItem.id,
+              url: canonicalPostUrlKey(targetItem.url),
+              key: rentalFingerprint(targetItem),
+              org: targetItem.org || '',
+              title: targetItem.title || '',
+              date: targetItem.date || '',
+              deletedAt: getTodayKST(),
+              item: { ...targetItem }
+            };
+            if (!isDeletedRental(targetItem)) {
+              state.deletedRentals.unshift(entry);
+            }
+          }
           state.data.rentals = (state.data.rentals || []).filter(r => r.id !== rid);
           persistState();
           renderRentals();
-          showToast('해당 공고를 목록에서 삭제했습니다.');
+          showToast('공고를 영구 숨김 처리했습니다. (업데이트되어도 다시 안 뜹니다)');
           return;
         }
         const lcBtn = e.target.closest('[data-toggle-lifecycle]');
@@ -2833,6 +2937,48 @@
         closeEditModal();
       });
 
+      // Deleted Rentals Modal (영구 숨김 관리/복원)
+      const delModal = document.getElementById('deletedRentalsModal');
+      const closeDelModal = () => delModal.classList.add('hidden');
+      document.getElementById('btnOpenDeletedRentals')?.addEventListener('click', () => {
+        renderDeletedRentalsModal();
+        delModal.classList.remove('hidden');
+      });
+      document.getElementById('btnCloseDeletedRentals')?.addEventListener('click', closeDelModal);
+      delModal?.addEventListener('click', (e) => {
+        if (e.target === delModal) closeDelModal();
+      });
+      document.getElementById('deletedRentalsList')?.addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-restore-deleted]');
+        if (!btn) return;
+        const idx = Number(btn.dataset.restoreDeleted);
+        const removed = state.deletedRentals.splice(idx, 1)[0];
+        if (removed && removed.item) {
+          const exists = (state.data.rentals || []).some(r => r.id === removed.item.id);
+          if (!exists) state.data.rentals.unshift(removed.item);
+        }
+        persistState();
+        renderDeletedRentalsModal();
+        renderRentals();
+        showToast('숨김 공고를 목록으로 복원했습니다.');
+      });
+      document.getElementById('btnRestoreAllDeleted')?.addEventListener('click', () => {
+        if (!state.deletedRentals || state.deletedRentals.length === 0) return;
+        const existingIds = new Set((state.data.rentals || []).map(r => r.id));
+        state.deletedRentals.forEach(d => {
+          if (d.item && !existingIds.has(d.item.id)) {
+            state.data.rentals.unshift(d.item);
+            existingIds.add(d.item.id);
+          }
+        });
+        state.deletedRentals = [];
+        persistState();
+        renderDeletedRentalsModal();
+        renderRentals();
+        closeDelModal();
+        showToast('숨김 공고를 모두 복원했습니다.');
+      });
+
       // Scrape Health Memo Modal
       const healthModal = document.getElementById('scrapeHealthModal');
       const closeHealthModal = () => healthModal.classList.add('hidden');
@@ -2906,10 +3052,20 @@
             if (incoming.rentalsUpdatedAt) state.data.rentalsUpdatedAt = incoming.rentalsUpdatedAt;
             if (incoming.totalCoopsScanned) state.data.totalCoopsScanned = incoming.totalCoopsScanned;
             if (Array.isArray(incoming.coopTargets) && incoming.coopTargets.length > 0) state.data.coopTargets = incoming.coopTargets;
+            if (Array.isArray(incoming.deletedRentals)) {
+              const seenD = new Set(state.deletedRentals.map(d => d.id));
+              incoming.deletedRentals.forEach(d => {
+                if (d && d.id && !seenD.has(d.id)) {
+                  state.deletedRentals.push(d);
+                  seenD.add(d.id);
+                }
+              });
+            }
             if (Array.isArray(incoming.rentals)) {
               const existingMap = new Map((state.data.rentals || []).map(r => [r.id, r]));
               const cleanedIncoming = incoming.rentals
                 .filter(nr => !/마트잡|martjob|휴게소/i.test((nr.org || '') + (nr.title || '') + (nr.url || '')))
+                .filter(nr => !isDeletedRental(nr))
                 .map(nr => {
                   const prev = existingMap.get(nr.id);
                   const merged = { ...nr };
@@ -2956,7 +3112,8 @@
           inventoryLogs: state.inventoryLogs,
           savedPricings: state.savedPricings,
           rentals: state.data.rentals,
-          coopTargets: state.data.coopTargets
+          coopTargets: state.data.coopTargets,
+          deletedRentals: state.deletedRentals
         });
         showToast('내 기록 백업 파일을 내려받았습니다.');
       });
@@ -3111,10 +3268,20 @@
             if (incoming.rentalsUpdatedAt) state.data.rentalsUpdatedAt = incoming.rentalsUpdatedAt;
             if (incoming.totalCoopsScanned) state.data.totalCoopsScanned = incoming.totalCoopsScanned;
             if (Array.isArray(incoming.coopTargets) && incoming.coopTargets.length > 0) state.data.coopTargets = incoming.coopTargets;
+            if (Array.isArray(incoming.deletedRentals)) {
+              const seenD = new Set(state.deletedRentals.map(d => d.id));
+              incoming.deletedRentals.forEach(d => {
+                if (d && d.id && !seenD.has(d.id)) {
+                  state.deletedRentals.push(d);
+                  seenD.add(d.id);
+                }
+              });
+            }
             if (Array.isArray(incoming.rentals)) {
               const existingMap = new Map((state.data.rentals || []).map(r => [r.id, r]));
               const cleanedIncoming = incoming.rentals
                 .filter(nr => !/마트잡|martjob|휴게소/i.test((nr.org || '') + (nr.title || '') + (nr.url || '')))
+                .filter(nr => !isDeletedRental(nr))
                 .map(nr => {
                   const prev = existingMap.get(nr.id);
                   const merged = { ...nr };
