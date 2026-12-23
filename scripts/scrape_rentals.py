@@ -42,21 +42,19 @@ HEADERS = {
     "Accept-Language": "ko-KR,ko;q=0.9",
 }
 
-# 사용자 요청 핵심 검색 키워드 (첨부파일에만 정육점이 있는 '임대매장 입점업체 모집공고' 등도 전부 포착)
-USER_TARGET_KEYWORDS = (
-    "축산", "임대", "수수료", "정육",
-    "입점업체", "입점 모집", "입점모집", "입점자", "입점 공고", "입점공고",
-    "임차", "특약매입", "코너 모집", "코너모집", "매장 모집", "매장모집",
-    "위탁운영", "위탁 운영", "운영자 모집", "운영자모집", "운영업체",
-    "샵인샵", "숍인숍",
+# 사용자 지정 정확 4대 수집 키워드 (이 외 공고는 수집하지 않음)
+STRICT_TARGET_KEYWORDS = (
+    "수수료매장", "수수료 매장",
+    "축산코너", "축산 코너",
+    "정육코너", "정육 코너",
+    "임대",
 )
-MEAT_EXTRA_KEYWORDS = ("식육", "한우", "한돈", "정육코너", "정육매장", "축산코너", "축산물")
-RENTAL_KEYWORDS = ("수수료매장", "수수료 매장", "임대매장", "임대 매장", "임대", "임차", "입점업체", "입점", "입찰", "모집", "특약매입", "위탁", "운영자", "선정")
+CORNER_CATEGORY_KEYWORDS = ("수수료", "정육", "코너")
 EXCLUDE_KEYWORDS = (
     "채용", "기간제근로자", "직원 모집", "직원모집", "사원모집", "인턴", "아르바이트", "파트타이머",
     "선거", "대의원", "기한의 이익", "기한이익", "휴게소",
 )
-# 금융(은행) 이체·송금 수수료 안내만 제외 (매장/마트/임대/정육/축산/코너/입점/모집/입찰이 함께 있으면 제외하지 않음)
+# 금융(은행) 이체·송금 수수료 안내 제외
 BANKING_FEE_NOISE = (
     "송금수수료", "이체수수료", "금융수수료", "타행송금", "자동화기기 수수료",
     "ATM 수수료", "ATM수수료", "CD/ATM", "제증명 수수료", "제증명발급수수료",
@@ -76,10 +74,10 @@ CENTRAL_PORTALS = [
 ]
 
 NAVER_QUERIES = [
-    "농협 하나로마트 수수료매장 정육 모집공고",
-    "농협 하나로마트 임대매장 축산 정육",
-    "농협 하나로마트 정육코너 입점 임대",
-    "농협 축산 임대 수수료 공고",
+    "농협 하나로마트 수수료매장 모집공고",
+    "농협 하나로마트 정육코너 축산코너",
+    "농협 하나로마트 임대매장 모집공고",
+    "농협 임대 공고",
 ]
 
 
@@ -141,28 +139,34 @@ def normalize_title(title: str) -> str:
     t = re.sub(r"^(?:공지사항|새글|NEW|N)\s+", "", t, flags=re.I)
     t = re.sub(r"\s+(?:새글|NEW)$", "", t, flags=re.I)
     # 끝에 붙은 날짜(2026.11.17 또는 10.30) 제거
-    t = re.sub(r"\s+(?:20[12]\d[.\-/]\d{1,2}[.\-/]\d{1,2}|\d{2}[.\-/]\d{2})$", "", t)
+    t = re.sub(r"\s+(?:20[12]\d[.\-/]\d{1,2}[.\-/]\d{1,2}|\d{2}[.\-/]\d{2})$", "", t).strip()
+    # 동일 문구가 두 번 반복된 제목 정제 (예: "공고A 공고A")
+    parts = t.split(" ")
+    if len(parts) >= 4 and len(parts) % 2 == 0:
+        half = len(parts) // 2
+        if parts[:half] == parts[half:]:
+            t = " ".join(parts[:half])
     return t.strip()
+
+
+def classify_category(title: str) -> str:
+    """수수료·정육·코너('corner')와 일반 임대('lease')로 비중복 분류."""
+    t = normalize_title(title)
+    if any(k in t for k in CORNER_CATEGORY_KEYWORDS):
+        return "corner"
+    return "lease"
 
 
 def classify_title(title: str) -> str:
     t = normalize_title(title)
-    if len(t) < 4 or len(t) > 180:
+    if len(t) < 6 or len(t) > 180:
         return "skip"
     if any(ex in t for ex in EXCLUDE_KEYWORDS):
         return "skip"
-    # 은행 이체/송금 수수료 등 명백한 금융 수수료 공지는 임대/매장/정육/축산 관련어가 없을 때만 제외
     if any(bf in t for bf in BANKING_FEE_NOISE):
-        if not any(k in t for k in ("매장", "마트", "임대", "정육", "축산", "코너", "입점", "모집", "입찰")):
-            return "skip"
-    # 1) 사용자 지정 핵심 키워드(축산, 임대, 수수료, 정육, 입점업체, 위탁운영, 특약매입 등) 포함 시 즉시 수집!
-    if any(k in t for k in USER_TARGET_KEYWORDS):
-        return "confirmed"
-    # 2) 하나로마트/마트/로컬푸드 + 입점/코너/매장 관련 모집·입찰·선정 공고 (첨부파일에 정육 포함 가능)
-    if any(m in t for m in ("하나로마트", "로컬푸드", "마트")) and any(r in t for r in ("입점", "코너", "매장", "운영")) and any(a in t for a in ("모집", "입찰", "선정", "공고")):
-        return "confirmed"
-    # 3) 식육/한우/한돈 + 임대/입찰/모집 키워드
-    if any(k in t for k in MEAT_EXTRA_KEYWORDS) and any(k in t for k in RENTAL_KEYWORDS):
+        return "skip"
+    # 정확 4대 키워드(수수료매장/수수료 매장, 축산코너/축산 코너, 정육코너/정육 코너, 임대)만 수집
+    if any(k in t for k in STRICT_TARGET_KEYWORDS):
         return "confirmed"
     return "skip"
 
@@ -306,6 +310,7 @@ def make_notice(org: str, title: str, url: str, fallback_region: str, date_str: 
         "province": prov,
         "org": org,
         "title": clean_title,
+        "category": classify_category(clean_title),
         "date": date_str,
         "foundAt": datetime.now(KST).strftime("%Y-%m-%d"),
         "url": clean_u,
@@ -625,21 +630,25 @@ def main():
                 pass
 
     unique_sites = list({s["url"]: s for s in sites if s.get("url")}.values())
-    print(f"Scanning {len(unique_sites)} Nonghyup sites (키워드: 축산/임대/수수료/정육, history_pages={args.history_pages})...", flush=True)
+    print(f"Scanning {len(unique_sites)} Nonghyup sites (키워드: 수수료매장/축산코너/정육코너/임대, history_pages={args.history_pages})...", flush=True)
 
     data = json.loads(DATA_PATH.read_text(encoding="utf-8")) if DATA_PATH.exists() else {"rentals": []}
 
-    # 기존 데이터 로드 + 동일 게시물 URL 중복 정리
+    # 기존 데이터 로드 + 기준 미충족 자동수집 공고 정리 + 동일 게시물 URL 중복 정리
     existing_map = {}
     url_to_id = {}
     for r in data.get("rentals", []):
-        if any(ex in (r.get("title", "") + r.get("org", "")) for ex in EXCLUDE_KEYWORDS):
-            continue
+        is_manual = str(r.get("id", "")).startswith("usr-") or bool(r.get("_userEdited"))
         r["title"] = normalize_title(r.get("title", ""))
         r["url"] = clean_url_for_display(r.get("url", ""))
+        if not is_manual:
+            if any(ex in (r.get("title", "") + r.get("org", "")) for ex in EXCLUDE_KEYWORDS):
+                continue
+            if classify_title(r["title"]) != "confirmed":
+                continue
+        r["category"] = classify_category(r["title"])
         ckey = canonical_post_key(r)
         if ckey.startswith("url:") and ckey in url_to_id:
-            # 더 짧고 깔끔한 제목을 유지
             prev_id = url_to_id[ckey]
             if len(r["title"]) < len(existing_map[prev_id]["title"]):
                 existing_map[prev_id]["title"] = r["title"]

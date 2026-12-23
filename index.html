@@ -514,7 +514,7 @@
         <div class="bg-emerald-900 text-white rounded-2xl p-3.5 shadow-sm">
           <div class="text-[11px] text-emerald-200 font-medium">전수 수집 엔진</div>
           <div class="text-base sm:text-lg font-bold mt-0.5" id="statCoopsScanned">950개 농협 사이트 탑재</div>
-          <div class="text-[11px] text-emerald-300 mt-0.5">축산·임대·수수료·정육·입점 전체 수집</div>
+          <div class="text-[11px] text-emerald-300 mt-0.5">수수료매장·축산코너·정육코너·임대 전용</div>
         </div>
         <div class="bg-white rounded-2xl p-3.5 border border-slate-200 shadow-sm">
           <div class="text-[11px] text-slate-500 font-medium">우선권역 공고</div>
@@ -590,6 +590,14 @@
             <i data-lucide="plus" class="w-4 h-4"></i>
             공고 직접 등록
           </button>
+        </div>
+
+        <!-- Category Split Filter (비중복 구분: 수수료·정육·코너 vs 일반 임대) -->
+        <div class="flex flex-wrap items-center gap-2 pt-0.5" id="rentalCategoryBar">
+          <button type="button" data-rcat="all" class="rcat-chip px-3.5 py-1.5 rounded-xl text-xs font-bold border transition bg-slate-900 text-white border-slate-900">전체 <span class="ml-1 opacity-80" id="catCountAll">0</span></button>
+          <button type="button" data-rcat="corner" class="rcat-chip px-3.5 py-1.5 rounded-xl text-xs font-bold border transition bg-indigo-50 text-indigo-800 border-indigo-200 hover:bg-indigo-100">수수료 · 정육 · 코너 <span class="ml-1 opacity-80" id="catCountCorner">0</span></button>
+          <button type="button" data-rcat="lease" class="rcat-chip px-3.5 py-1.5 rounded-xl text-xs font-bold border transition bg-amber-50 text-amber-900 border-amber-200 hover:bg-amber-100">일반 임대 <span class="ml-1 opacity-80" id="catCountLease">0</span></button>
+          <span class="text-[11px] text-slate-400 ml-auto hidden sm:inline">※ 수수료·정육·코너와 일반 임대는 중복되지 않게 분리 표시됩니다</span>
         </div>
 
         <!-- Region Filter Chips (17개 시·도 개별 분리) -->
@@ -1169,6 +1177,7 @@
       showVolume: true,
       rightAxisMode: 'market',
       regionFilter: 'all',
+      categoryFilter: 'all',
       mapMode: 'geo',
       sortOrder: 'newest',
       hideExpired: false,
@@ -1820,11 +1829,18 @@
       return arr;
     }
 
+    function getRentalCategory(item) {
+      if (!item) return 'lease';
+      if (item.category === 'corner' || item.category === 'lease') return item.category;
+      return /수수료|정육|코너/.test(item.title || '') ? 'corner' : 'lease';
+    }
+
     function getProvinceCounts() {
       const counts = {};
       const sorted = sortRentalsList(state.data.rentals || []);
       sorted.forEach(item => {
         if (state.hideExpired && isExpiredNotice(item)) return;
+        if (state.categoryFilter !== 'all' && getRentalCategory(item) !== state.categoryFilter) return;
         const p = normalizeProvinceName(item);
         if (!counts[p]) counts[p] = [];
         counts[p].push(item);
@@ -2188,6 +2204,35 @@
         elUpd.textContent = '최근: ' + state.data.rentalsUpdatedAt;
       }
 
+      // Update category split bar counts & styles
+      const allBase = state.data.rentals || [];
+      const visibleBase = state.hideExpired ? allBase.filter(r => !isExpiredNotice(r)) : allBase;
+      const cornerCnt = visibleBase.filter(r => getRentalCategory(r) === 'corner').length;
+      const leaseCnt = visibleBase.filter(r => getRentalCategory(r) === 'lease').length;
+      const elCatAll = document.getElementById('catCountAll');
+      const elCatCorner = document.getElementById('catCountCorner');
+      const elCatLease = document.getElementById('catCountLease');
+      if (elCatAll) elCatAll.textContent = visibleBase.length + '건';
+      if (elCatCorner) elCatCorner.textContent = cornerCnt + '건';
+      if (elCatLease) elCatLease.textContent = leaseCnt + '건';
+      document.querySelectorAll('.rcat-chip').forEach(btn => {
+        const cat = btn.dataset.rcat;
+        const active = cat === state.categoryFilter;
+        if (cat === 'all') {
+          btn.className = active
+            ? 'rcat-chip px-3.5 py-1.5 rounded-xl text-xs font-bold border transition bg-slate-900 text-white border-slate-900 shadow-xs'
+            : 'rcat-chip px-3.5 py-1.5 rounded-xl text-xs font-semibold border transition bg-white text-slate-700 border-slate-300 hover:bg-slate-50';
+        } else if (cat === 'corner') {
+          btn.className = active
+            ? 'rcat-chip px-3.5 py-1.5 rounded-xl text-xs font-bold border transition bg-indigo-700 text-white border-indigo-700 shadow-xs'
+            : 'rcat-chip px-3.5 py-1.5 rounded-xl text-xs font-bold border transition bg-indigo-50 text-indigo-800 border-indigo-200 hover:bg-indigo-100';
+        } else {
+          btn.className = active
+            ? 'rcat-chip px-3.5 py-1.5 rounded-xl text-xs font-bold border transition bg-amber-600 text-white border-amber-600 shadow-xs'
+            : 'rcat-chip px-3.5 py-1.5 rounded-xl text-xs font-bold border transition bg-amber-50 text-amber-900 border-amber-200 hover:bg-amber-100';
+        }
+      });
+
       // Update chip styles
       document.querySelectorAll('.region-chip').forEach(btn => {
         const active = btn.dataset.region === state.regionFilter;
@@ -2198,6 +2243,7 @@
 
       const q = state.searchQuery.trim().toLowerCase();
       const filtered = sortRentalsList((state.data.rentals || []).filter(item => {
+        if (state.categoryFilter !== 'all' && getRentalCategory(item) !== state.categoryFilter) return false;
         if (state.rebidOnly && getNoticeElapsedYears(item) < 1) return false;
         if (state.hideExpired && isExpiredNotice(item)) return false;
         if (state.regionFilter === 'priority' && !PRIORITY_REGIONS.includes(item.region)) return false;
@@ -2223,6 +2269,10 @@
         const isPriority = PRIORITY_REGIONS.includes(item.region);
         const expired = isExpiredNotice(item);
         const elapsedYears = getNoticeElapsedYears(item);
+        const itemCat = getRentalCategory(item);
+        const catBadgeHtml = itemCat === 'corner'
+          ? '<span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-indigo-100 text-indigo-800 border border-indigo-200">수수료·정육·코너</span>'
+          : '<span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-amber-100 text-amber-900 border border-amber-200">일반 임대</span>';
         const regionBadge = isPriority
           ? 'bg-emerald-100 text-emerald-800 border border-emerald-200'
           : 'bg-slate-100 text-slate-700 border border-slate-200';
@@ -2250,6 +2300,7 @@
               <div class="space-y-1.5 min-w-0">
                 <div class="flex flex-wrap items-center gap-1.5">
                   <span class="px-2 py-0.5 rounded-md text-[11px] font-bold ${regionBadge}">${escapeHtml(item.region)}${isPriority ? ' ★' : ''}</span>
+                  ${catBadgeHtml}
                   ${expiredBadgeHtml}
                   ${rebidBadgeHtml}
                   <button type="button" data-toggle-lifecycle="${item.id}" class="px-2 py-0.5 rounded-md text-[11px] font-bold border ${(item.lifecycle || '게시중') === '게시중' ? 'bg-sky-50 text-sky-800 border-sky-200' : 'bg-rose-100 text-rose-800 border-rose-300'}" title="클릭하여 게시중/임대중 상태 전환">${escapeHtml(item.lifecycle || '게시중')}</button>
@@ -2524,6 +2575,13 @@
       });
 
       // Rentals filters & inline editing
+      document.getElementById('rentalCategoryBar')?.addEventListener('click', (e) => {
+        const btn = e.target.closest('.rcat-chip');
+        if (!btn) return;
+        state.categoryFilter = btn.dataset.rcat;
+        renderRentals();
+      });
+
       document.getElementById('regionFilterBar').addEventListener('click', (e) => {
         const btn = e.target.closest('.region-chip');
         if (!btn) return;
@@ -2790,22 +2848,36 @@
             if (incoming.totalCoopsScanned) state.data.totalCoopsScanned = incoming.totalCoopsScanned;
             if (Array.isArray(incoming.coopTargets) && incoming.coopTargets.length > 0) state.data.coopTargets = incoming.coopTargets;
             if (Array.isArray(incoming.rentals)) {
-              const existingMap = new Map(state.data.rentals.map(r => [r.id, r]));
-              incoming.rentals.filter(nr => !/마트잡|martjob|휴게소/i.test((nr.org || '') + (nr.title || '') + (nr.url || ''))).forEach(nr => {
-                if (!nr.disappearedAt && nr.date) nr.disappearedAt = addDaysStr(nr.date, 10);
-                if (!existingMap.has(nr.id)) {
-                  state.data.rentals.unshift(nr);
-                } else {
-                  const cur = existingMap.get(nr.id);
-                  if (cur && !cur._userEdited) {
-                    if (nr.url) cur.url = nr.url;
-                    if (nr.date) cur.date = nr.date;
-                    if (nr.lifecycle) cur.lifecycle = nr.lifecycle;
-                    if (nr.disappearedAt) cur.disappearedAt = nr.disappearedAt;
-                    if (nr.renewalDue) cur.renewalDue = nr.renewalDue;
+              const existingMap = new Map((state.data.rentals || []).map(r => [r.id, r]));
+              const cleanedIncoming = incoming.rentals
+                .filter(nr => !/마트잡|martjob|휴게소/i.test((nr.org || '') + (nr.title || '') + (nr.url || '')))
+                .map(nr => {
+                  const prev = existingMap.get(nr.id);
+                  const merged = { ...nr };
+                  if (!merged.disappearedAt && merged.date) merged.disappearedAt = addDaysStr(merged.date, 10);
+                  if (prev) {
+                    if (prev.status && prev.status !== '미확인') merged.status = prev.status;
+                    if (prev.meetingDate) merged.meetingDate = prev.meetingDate;
+                    if (prev.meetingTime) merged.meetingTime = prev.meetingTime;
+                    if (prev.memo) merged.memo = prev.memo;
+                    if (prev._userEdited) {
+                      merged._userEdited = true;
+                      merged.title = prev.title || merged.title;
+                      merged.org = prev.org || merged.org;
+                      merged.date = prev.date || merged.date;
+                      merged.disappearedAt = prev.disappearedAt || merged.disappearedAt;
+                      merged.lifecycle = prev.lifecycle || merged.lifecycle;
+                      merged.url = prev.url || merged.url;
+                    }
                   }
-                }
-              });
+                  return merged;
+                });
+              const incomingIds = new Set(cleanedIncoming.map(r => r.id));
+              // 사용자가 직접 등록했거나(usr-) 메모/상태를 남긴 기존 항목만 보존, 나머지는 최신 서버 목록으로 깔끔히 동기화
+              const userKept = (state.data.rentals || []).filter(r =>
+                !incomingIds.has(r.id) && (String(r.id || '').startsWith('usr-') || r._userEdited || (r.status && r.status !== '미확인') || r.meetingDate || r.memo)
+              );
+              state.data.rentals = [...userKept, ...cleanedIncoming];
             }
             persistState();
             renderPriceDashboard();
@@ -2981,22 +3053,36 @@
             if (incoming.totalCoopsScanned) state.data.totalCoopsScanned = incoming.totalCoopsScanned;
             if (Array.isArray(incoming.coopTargets) && incoming.coopTargets.length > 0) state.data.coopTargets = incoming.coopTargets;
             if (Array.isArray(incoming.rentals)) {
-              const existingMap = new Map(state.data.rentals.map(r => [r.id, r]));
-              incoming.rentals.filter(nr => !/마트잡|martjob|휴게소/i.test((nr.org || '') + (nr.title || '') + (nr.url || ''))).forEach(nr => {
-                if (!nr.disappearedAt && nr.date) nr.disappearedAt = addDaysStr(nr.date, 10);
-                if (!existingMap.has(nr.id)) {
-                  state.data.rentals.unshift(nr);
-                } else {
-                  const cur = existingMap.get(nr.id);
-                  if (cur && !cur._userEdited) {
-                    if (nr.url) cur.url = nr.url;
-                    if (nr.date) cur.date = nr.date;
-                    if (nr.lifecycle) cur.lifecycle = nr.lifecycle;
-                    if (nr.disappearedAt) cur.disappearedAt = nr.disappearedAt;
-                    if (nr.renewalDue) cur.renewalDue = nr.renewalDue;
+              const existingMap = new Map((state.data.rentals || []).map(r => [r.id, r]));
+              const cleanedIncoming = incoming.rentals
+                .filter(nr => !/마트잡|martjob|휴게소/i.test((nr.org || '') + (nr.title || '') + (nr.url || '')))
+                .map(nr => {
+                  const prev = existingMap.get(nr.id);
+                  const merged = { ...nr };
+                  if (!merged.disappearedAt && merged.date) merged.disappearedAt = addDaysStr(merged.date, 10);
+                  if (prev) {
+                    if (prev.status && prev.status !== '미확인') merged.status = prev.status;
+                    if (prev.meetingDate) merged.meetingDate = prev.meetingDate;
+                    if (prev.meetingTime) merged.meetingTime = prev.meetingTime;
+                    if (prev.memo) merged.memo = prev.memo;
+                    if (prev._userEdited) {
+                      merged._userEdited = true;
+                      merged.title = prev.title || merged.title;
+                      merged.org = prev.org || merged.org;
+                      merged.date = prev.date || merged.date;
+                      merged.disappearedAt = prev.disappearedAt || merged.disappearedAt;
+                      merged.lifecycle = prev.lifecycle || merged.lifecycle;
+                      merged.url = prev.url || merged.url;
+                    }
                   }
-                }
-              });
+                  return merged;
+                });
+              const incomingIds = new Set(cleanedIncoming.map(r => r.id));
+              // 사용자가 직접 등록했거나(usr-) 메모/상태를 남긴 기존 항목만 보존, 나머지는 최신 서버 목록으로 깔끔히 동기화
+              const userKept = (state.data.rentals || []).filter(r =>
+                !incomingIds.has(r.id) && (String(r.id || '').startsWith('usr-') || r._userEdited || (r.status && r.status !== '미확인') || r.meetingDate || r.memo)
+              );
+              state.data.rentals = [...userKept, ...cleanedIncoming];
             }
             renderPriceDashboard();
             renderRentals();
