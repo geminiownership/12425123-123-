@@ -152,9 +152,9 @@
         </div>
 
         <div class="bg-white rounded-2xl p-4 border border-slate-200 shadow-sm space-y-2.5">
-          <div class="flex items-center justify-between">
-            <span class="text-xs font-bold text-amber-800 bg-amber-50 px-2.5 py-0.5 rounded-full">2. 소매단가 (축산유통정보 API)</span>
-            <i data-lucide="store" class="w-4 h-4 text-amber-600"></i>
+          <div class="flex items-center justify-between gap-1">
+            <span class="text-xs font-bold text-amber-800 bg-amber-50 px-2.5 py-0.5 rounded-full">2. 소매단가 (축산유통정보)</span>
+            <span id="retailBaseDateBadge" class="text-[11px] font-semibold text-amber-700">-</span>
           </div>
           <div class="grid grid-cols-2 gap-2 pt-1">
             <div class="bg-slate-50 rounded-xl p-2.5">
@@ -173,9 +173,9 @@
         </div>
 
         <div class="bg-white rounded-2xl p-4 border border-slate-200 shadow-sm space-y-2.5">
-          <div class="flex items-center justify-between">
+          <div class="flex items-center justify-between gap-1">
             <span class="text-xs font-bold text-indigo-800 bg-indigo-50 px-2.5 py-0.5 rounded-full">3. 소매-매입 단가 차이</span>
-            <i data-lucide="percent" class="w-4 h-4 text-indigo-600"></i>
+            <span id="spreadBaseDateBadge" class="text-[11px] font-semibold text-indigo-700">-</span>
           </div>
           <div class="grid grid-cols-2 gap-2 pt-1">
             <div class="bg-slate-50 rounded-xl p-2.5">
@@ -253,12 +253,15 @@
 
         <!-- 식육포장 가격 -->
         <div class="lg:col-span-6 bg-white rounded-2xl p-4 sm:p-5 border border-slate-200 shadow-sm space-y-3">
-          <div class="flex items-center justify-between">
+          <div class="flex items-center justify-between flex-wrap gap-2">
             <h3 class="text-sm font-bold text-slate-900 flex items-center gap-1.5">
               <i data-lucide="package" class="w-4 h-4 text-indigo-600"></i>
               식육포장 가격
             </h3>
-            <span class="text-[11px] text-slate-400">출처: 축산물품질평가원</span>
+            <div class="flex items-center gap-1.5">
+              <span id="packagingUpdatedBadge" class="px-2 py-0.5 rounded-md bg-indigo-50 border border-indigo-200 text-[11px] font-bold text-indigo-800">업데이트: -</span>
+              <span class="text-[11px] text-slate-400">축산물품질평가원</span>
+            </div>
           </div>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-3" id="packagingPricesGrid"></div>
         </div>
@@ -511,7 +514,7 @@
         <div class="bg-emerald-900 text-white rounded-2xl p-3.5 shadow-sm">
           <div class="text-[11px] text-emerald-200 font-medium">전수 수집 엔진</div>
           <div class="text-base sm:text-lg font-bold mt-0.5" id="statCoopsScanned">950개 농협 사이트 탑재</div>
-          <div class="text-[11px] text-emerald-300 mt-0.5">제목·본문 정육/축산 2차검증</div>
+          <div class="text-[11px] text-emerald-300 mt-0.5">축산·임대·수수료·정육 전체 수집</div>
         </div>
         <div class="bg-white rounded-2xl p-3.5 border border-slate-200 shadow-sm">
           <div class="text-[11px] text-slate-500 font-medium">우선권역 공고</div>
@@ -1339,6 +1342,19 @@
       const bR = getLastValid(beef.retail), bRPrev = getPrevValid(beef.retail, bR.index);
       const pR = getLastValid(pork.retail), pRPrev = getPrevValid(pork.retail, pR.index);
 
+      const bWDate = (bW.index >= 0 && beef.dates) ? beef.dates[bW.index] : '';
+      const bRDate = (bR.index >= 0 && beef.dates) ? beef.dates[bR.index] : '';
+      const pRDate = (pR.index >= 0 && pork.dates) ? pork.dates[pR.index] : '';
+      const retBadge = document.getElementById('retailBaseDateBadge');
+      if (retBadge) {
+        const rd = beef.retailUpdatedDate || bRDate || pRDate;
+        retBadge.textContent = rd ? `기준: ${rd}` : '-';
+      }
+      const spreadBadge = document.getElementById('spreadBaseDateBadge');
+      if (spreadBadge) {
+        spreadBadge.textContent = (bWDate || bRDate) ? `매입 ${bWDate || '-'} · 소매 ${bRDate || '-'}` : '-';
+      }
+
       document.getElementById('sumBeefBuy').textContent = bW.value ? fmtWon(bW.value) + '/kg' : '-';
       document.getElementById('sumPorkBuy').textContent = pW.value ? fmtWon(pW.value) + '/kg' : '-';
       document.getElementById('sumBeefRetail').textContent = bR.value ? Math.round(bR.value / 10).toLocaleString('ko-KR') + '원/100g' : '-';
@@ -1368,10 +1384,16 @@
       if (bW.value && bR.value) {
         document.getElementById('sumBeefGap').textContent = fmtWon(bR.value - bW.value);
         document.getElementById('sumBeefRatio').textContent = `소매 = 매입의 ${(bR.value / bW.value).toFixed(2)}배`;
+      } else {
+        document.getElementById('sumBeefGap').textContent = '-';
+        document.getElementById('sumBeefRatio').textContent = '-';
       }
       if (pW.value && pR.value) {
         document.getElementById('sumPorkGap').textContent = fmtWon(pR.value - pW.value);
         document.getElementById('sumPorkRatio').textContent = `소매 = 매입의 ${(pR.value / pW.value).toFixed(2)}배`;
+      } else {
+        document.getElementById('sumPorkGap').textContent = '-';
+        document.getElementById('sumPorkRatio').textContent = '-';
       }
 
       renderThreeCharts();
@@ -1409,6 +1431,11 @@
       }
 
       const pack = state.data.packagingPrices || DEFAULT_DATA.packagingPrices;
+      const packUpdEl = document.getElementById('packagingUpdatedBadge');
+      const packUpdatedStr = state.data.packagingUpdatedAt || (pack && ((pack.beef && pack.beef.updatedAt) || (pack.pork && pack.pork.updatedAt))) || state.data.updatedAt || '';
+      if (packUpdEl) {
+        packUpdEl.textContent = packUpdatedStr ? `업데이트: ${packUpdatedStr}` : '업데이트: -';
+      }
       const grid = document.getElementById('packagingPricesGrid');
       if (grid && pack) {
         const cards = [
@@ -1419,9 +1446,10 @@
           const isDown = Number(data.changeAmt || 0) < 0;
           const arrow = isDown ? '↓' : '↑';
           const colorCls = isDown ? 'text-blue-600' : 'text-rose-600';
+          const itemUpd = data.updatedAt || packUpdatedStr || '';
           return `
             <div class="rounded-xl border border-slate-200 bg-slate-50/70 p-3.5 flex flex-col justify-between space-y-2">
-              <div class="flex items-center justify-between">
+              <div class="flex items-center justify-between gap-1">
                 <span class="text-sm font-extrabold text-slate-900">${icon} ${escapeHtml(data.title)}</span>
                 <span class="text-[11px] font-semibold text-slate-500">${escapeHtml(data.cut)}</span>
               </div>
@@ -1432,9 +1460,11 @@
                   <span class="font-bold ${colorCls}">${arrow} ${escapeHtml(String(data.changePct || '').replace(/^[+-]/, ''))} (${Number(data.changeAmt || 0) >= 0 ? '+' : ''}${Number(data.changeAmt || 0).toLocaleString('ko-KR')})</span>
                 </div>
               </div>
-              <div class="pt-2 border-t border-slate-200/80 text-[11px] text-slate-400 flex items-center justify-between">
-                <span>${escapeHtml(data.baseDate || '')}</span>
-                <span>축산물품질평가원</span>
+              <div class="pt-2 border-t border-slate-200/80 space-y-1">
+                <div class="flex items-center justify-between gap-1">
+                  <span class="inline-flex items-center px-2 py-0.5 rounded bg-indigo-100/80 text-indigo-900 text-[11px] font-bold">기준: ${escapeHtml(data.baseDate || '미표기')}</span>
+                </div>
+                ${itemUpd ? `<div class="text-[10px] text-slate-500">최종 확인: ${escapeHtml(itemUpd)}</div>` : ''}
               </div>
             </div>
           `;
@@ -1519,12 +1549,16 @@
       const bR = align(beef, 'retail');
       const pR = align(pork, 'retail');
 
-      const bSpread = labels.map((_, i) => (bR[i] !== null && bW[i] !== null) ? (bR[i] - bW[i]) : null);
-      // For pork spread, use latest valid wholesale when daily wholesale is missing on retail date
-      let lastPW = 5608;
+      // 주말·공휴일 등 도매 경락 휴장일에도 직전 유효 매입단가를 이어받아 소매-매입 차이 추이가 끊기지 않게 계산
+      let lastBW = bW.find(v => v !== null) ?? null;
+      const bSpread = labels.map((_, i) => {
+        if (bW[i] !== null) lastBW = bW[i];
+        return (bR[i] !== null && lastBW !== null) ? (bR[i] - lastBW) : null;
+      });
+      let lastPW = pW.find(v => v !== null) ?? null;
       const pSpread = labels.map((_, i) => {
         if (pW[i] !== null) lastPW = pW[i];
-        return (pR[i] !== null && lastPW) ? (pR[i] - lastPW) : null;
+        return (pR[i] !== null && lastPW !== null) ? (pR[i] - lastPW) : null;
       });
 
       chartWholesaleInst = buildDualLineChart('chartWholesale', chartWholesaleInst, labels, '한우 매입가', bW, '#047857', '한돈 매입가', pW, '#e11d48');
@@ -2658,48 +2692,63 @@
             const incoming = JSON.parse(reader.result);
             if (incoming.beef) {
               const prevRegional = state.data.beef.regional || DEFAULT_DATA.beef.regional;
-              const prevRetail = state.data.beef.retail || DEFAULT_DATA.beef.retail;
               const cleanedW = Array.isArray(incoming.beef.wholesale)
-                ? incoming.beef.wholesale.map(v => (v !== null && v >= 18000 && v <= 42000) ? v : null)
+                ? incoming.beef.wholesale.map(v => (v !== null && v >= 12000 && v <= 45000) ? v : null)
                 : [];
-              const hasValidBeefW = cleanedW.some(v => v !== null);
-              const hasIncomingRetail = Array.isArray(incoming.beef.retail) && incoming.beef.retail.some(v => v !== null && v >= 60000);
-              if (hasValidBeefW) {
+              const cleanedR = Array.isArray(incoming.beef.retail)
+                ? incoming.beef.retail.map(v => (v !== null && v >= 60000 && v <= 220000) ? v : null)
+                : [];
+              const hasValidBeef = cleanedW.some(v => v !== null) || cleanedR.some(v => v !== null);
+              if (hasValidBeef) {
                 state.data.beef = {
                   ...state.data.beef,
                   ...incoming.beef,
                   wholesale: cleanedW,
-                  regional: (Array.isArray(incoming.beef.regional) && incoming.beef.regional.length > 0) ? incoming.beef.regional : prevRegional,
-                  retail: hasIncomingRetail ? incoming.beef.retail : prevRetail
+                  retail: cleanedR,
+                  regional: (Array.isArray(incoming.beef.regional) && incoming.beef.regional.length > 0) ? incoming.beef.regional : prevRegional
                 };
               }
             }
             if (incoming.pork) {
-              const prevRetail = state.data.pork.retail || DEFAULT_DATA.pork.retail;
               const cleanedW = Array.isArray(incoming.pork.wholesale)
-                ? incoming.pork.wholesale.map(v => (v !== null && v >= 4200 && v <= 10000) ? v : null)
+                ? incoming.pork.wholesale.map(v => (v !== null && v >= 3800 && v <= 12000) ? v : null)
                 : [];
-              const hasValidPorkW = cleanedW.some(v => v !== null);
-              const hasIncomingRetail = Array.isArray(incoming.pork.retail) && incoming.pork.retail.some(v => v !== null && v >= 15000);
-              if (hasValidPorkW) {
+              const cleanedR = Array.isArray(incoming.pork.retail)
+                ? incoming.pork.retail.map(v => (v !== null && v >= 15000 && v <= 60000) ? v : null)
+                : [];
+              const hasValidPork = cleanedW.some(v => v !== null) || cleanedR.some(v => v !== null);
+              if (hasValidPork) {
                 state.data.pork = {
                   ...state.data.pork,
                   ...incoming.pork,
                   wholesale: cleanedW,
-                  retail: hasIncomingRetail ? incoming.pork.retail : prevRetail
+                  retail: cleanedR
                 };
               }
             }
             if (incoming.supplySignals) state.data.supplySignals = incoming.supplySignals;
             if (incoming.packagingPrices) state.data.packagingPrices = incoming.packagingPrices;
+            if (incoming.packagingUpdatedAt) state.data.packagingUpdatedAt = incoming.packagingUpdatedAt;
             if (incoming.updatedAt) state.data.updatedAt = incoming.updatedAt;
             if (incoming.rentalsUpdatedAt) state.data.rentalsUpdatedAt = incoming.rentalsUpdatedAt;
             if (incoming.totalCoopsScanned) state.data.totalCoopsScanned = incoming.totalCoopsScanned;
             if (Array.isArray(incoming.coopTargets) && incoming.coopTargets.length > 0) state.data.coopTargets = incoming.coopTargets;
             if (Array.isArray(incoming.rentals)) {
-              const existingIds = new Set(state.data.rentals.map(r => r.id));
+              const existingMap = new Map(state.data.rentals.map(r => [r.id, r]));
               incoming.rentals.filter(nr => !/마트잡|martjob|휴게소/i.test((nr.org || '') + (nr.title || '') + (nr.url || ''))).forEach(nr => {
-                if (!existingIds.has(nr.id)) { if (!nr.disappearedAt && nr.date) nr.disappearedAt = addDaysStr(nr.date, 10); state.data.rentals.unshift(nr); }
+                if (!nr.disappearedAt && nr.date) nr.disappearedAt = addDaysStr(nr.date, 10);
+                if (!existingMap.has(nr.id)) {
+                  state.data.rentals.unshift(nr);
+                } else {
+                  const cur = existingMap.get(nr.id);
+                  if (cur && !cur._userEdited) {
+                    if (nr.url) cur.url = nr.url;
+                    if (nr.date) cur.date = nr.date;
+                    if (nr.lifecycle) cur.lifecycle = nr.lifecycle;
+                    if (nr.disappearedAt) cur.disappearedAt = nr.disappearedAt;
+                    if (nr.renewalDue) cur.renewalDue = nr.renewalDue;
+                  }
+                }
               });
             }
             persistState();
@@ -2833,40 +2882,43 @@
             const incoming = await res.json();
             if (incoming.beef) {
               const prevRegional = state.data.beef.regional || DEFAULT_DATA.beef.regional;
-              const prevRetail = state.data.beef.retail || DEFAULT_DATA.beef.retail;
               const cleanedW = Array.isArray(incoming.beef.wholesale)
-                ? incoming.beef.wholesale.map(v => (v !== null && v >= 18000 && v <= 42000) ? v : null)
+                ? incoming.beef.wholesale.map(v => (v !== null && v >= 12000 && v <= 45000) ? v : null)
                 : [];
-              const hasValidBeefW = cleanedW.some(v => v !== null);
-              const hasIncomingRetail = Array.isArray(incoming.beef.retail) && incoming.beef.retail.some(v => v !== null && v >= 60000);
-              if (hasValidBeefW) {
+              const cleanedR = Array.isArray(incoming.beef.retail)
+                ? incoming.beef.retail.map(v => (v !== null && v >= 60000 && v <= 220000) ? v : null)
+                : [];
+              const hasValidBeef = cleanedW.some(v => v !== null) || cleanedR.some(v => v !== null);
+              if (hasValidBeef) {
                 state.data.beef = {
                   ...state.data.beef,
                   ...incoming.beef,
                   wholesale: cleanedW,
-                  regional: (Array.isArray(incoming.beef.regional) && incoming.beef.regional.length > 0) ? incoming.beef.regional : prevRegional,
-                  retail: hasIncomingRetail ? incoming.beef.retail : prevRetail
+                  retail: cleanedR,
+                  regional: (Array.isArray(incoming.beef.regional) && incoming.beef.regional.length > 0) ? incoming.beef.regional : prevRegional
                 };
               }
             }
             if (incoming.pork) {
-              const prevRetail = state.data.pork.retail || DEFAULT_DATA.pork.retail;
               const cleanedW = Array.isArray(incoming.pork.wholesale)
-                ? incoming.pork.wholesale.map(v => (v !== null && v >= 4200 && v <= 10000) ? v : null)
+                ? incoming.pork.wholesale.map(v => (v !== null && v >= 3800 && v <= 12000) ? v : null)
                 : [];
-              const hasValidPorkW = cleanedW.some(v => v !== null);
-              const hasIncomingRetail = Array.isArray(incoming.pork.retail) && incoming.pork.retail.some(v => v !== null && v >= 15000);
-              if (hasValidPorkW) {
+              const cleanedR = Array.isArray(incoming.pork.retail)
+                ? incoming.pork.retail.map(v => (v !== null && v >= 15000 && v <= 60000) ? v : null)
+                : [];
+              const hasValidPork = cleanedW.some(v => v !== null) || cleanedR.some(v => v !== null);
+              if (hasValidPork) {
                 state.data.pork = {
                   ...state.data.pork,
                   ...incoming.pork,
                   wholesale: cleanedW,
-                  retail: hasIncomingRetail ? incoming.pork.retail : prevRetail
+                  retail: cleanedR
                 };
               }
             }
             if (incoming.supplySignals) state.data.supplySignals = incoming.supplySignals;
             if (incoming.packagingPrices) state.data.packagingPrices = incoming.packagingPrices;
+            if (incoming.packagingUpdatedAt) state.data.packagingUpdatedAt = incoming.packagingUpdatedAt;
             if (incoming.updatedAt) state.data.updatedAt = incoming.updatedAt;
             if (incoming.rentalsUpdatedAt) state.data.rentalsUpdatedAt = incoming.rentalsUpdatedAt;
             if (incoming.totalCoopsScanned) state.data.totalCoopsScanned = incoming.totalCoopsScanned;
@@ -2874,7 +2926,19 @@
             if (Array.isArray(incoming.rentals)) {
               const existingMap = new Map(state.data.rentals.map(r => [r.id, r]));
               incoming.rentals.filter(nr => !/마트잡|martjob|휴게소/i.test((nr.org || '') + (nr.title || '') + (nr.url || ''))).forEach(nr => {
-                if (!existingMap.has(nr.id)) state.data.rentals.unshift(nr);
+                if (!nr.disappearedAt && nr.date) nr.disappearedAt = addDaysStr(nr.date, 10);
+                if (!existingMap.has(nr.id)) {
+                  state.data.rentals.unshift(nr);
+                } else {
+                  const cur = existingMap.get(nr.id);
+                  if (cur && !cur._userEdited) {
+                    if (nr.url) cur.url = nr.url;
+                    if (nr.date) cur.date = nr.date;
+                    if (nr.lifecycle) cur.lifecycle = nr.lifecycle;
+                    if (nr.disappearedAt) cur.disappearedAt = nr.disappearedAt;
+                    if (nr.renewalDue) cur.renewalDue = nr.renewalDue;
+                  }
+                }
               });
             }
             renderPriceDashboard();

@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: '0 21 * * 0' # 매주 월요일 06:00 KST
   workflow_dispatch:
+    inputs:
+      force:
+        description: '전체 농협 공지사항 주소 강제 재파싱 여부 (true/false)'
+        required: false
+        default: 'true'
 
 permissions:
   contents: write
@@ -25,43 +30,59 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y -qq openvpn
 
-      - name: Connect Surfshark South Korea VPN
+      - name: Connect Surfshark South Korea VPN & Re-parse All Nonghyup Notice Tabs
         env:
           SURFSHARK_OVPN: ${{ secrets.SURFSHARK_OVPN }}
           SURFSHARK_USER: ${{ secrets.SURFSHARK_USER }}
           SURFSHARK_PASS: ${{ secrets.SURFSHARK_PASS }}
         run: |
-          if [ -z "$SURFSHARK_OVPN" ] || [ -z "$SURFSHARK_USER" ] || [ -z "$SURFSHARK_PASS" ]; then
-            echo "Surfshark secrets not set, skipping VPN."
-            exit 0
-          fi
-          printf '%s\n' "$SURFSHARK_OVPN" > /tmp/kr.ovpn
-          printf '%s\n%s\n' "$SURFSHARK_USER" "$SURFSHARK_PASS" > /tmp/auth.txt
-          chmod 600 /tmp/auth.txt
-          sudo openvpn --config /tmp/kr.ovpn --auth-user-pass /tmp/auth.txt --daemon --log /tmp/ovpn.log
-          for i in $(seq 1 25); do
-            COUNTRY=$(curl -s --max-time 4 https://ipinfo.io/country || true)
-            if [ "$COUNTRY" = "KR" ]; then
-              echo "Connected! Current IP Country: $COUNTRY"
-              break
-            fi
+          cleanup() {
+            sudo pkill openvpn || true
+            rm -f /tmp/auth.txt /tmp/kr.ovpn
             sleep 2
-          done
+          }
+          trap cleanup EXIT
 
-      - name: Convert all 950 Nonghyup homepages to direct 공지사항 URLs
-        run: python scripts/resolve_notice_urls.py
+          if [ -n "$SURFSHARK_OVPN" ] && [ -n "$SURFSHARK_USER" ] && [ -n "$SURFSHARK_PASS" ]; then
+            printf '%s\n' "$SURFSHARK_OVPN" > /tmp/kr.ovpn
+            printf '%s\n%s\n' "$SURFSHARK_USER" "$SURFSHARK_PASS" > /tmp/auth.txt
+            chmod 600 /tmp/auth.txt
+            CONNECTED=0
+            for attempt in 1 2; do
+              sudo pkill openvpn || true
+              sleep 1
+              sudo openvpn --config /tmp/kr.ovpn --auth-user-pass /tmp/auth.txt --daemon --log /tmp/ovpn.log </dev/null >/dev/null 2>&1
+              echo "Waiting for Korea VPN tunnel (attempt $attempt)..."
+              for i in $(seq 1 25); do
+                COUNTRY=$(curl -s --max-time 4 https://ipinfo.io/country || true)
+                if [ "$COUNTRY" = "KR" ]; then
+                  echo "Connected! Current IP Country: $COUNTRY"
+                  CONNECTED=1
+                  break
+                fi
+                sleep 2
+              done
+              if [ "$CONNECTED" = "1" ]; then
+                break
+              fi
+            done
+            if [ "$CONNECTED" != "1" ]; then
+              echo "ERROR: Surfshark KR VPN failed to connect!"
+              tail -n 30 /tmp/ovpn.log || true
+              exit 1
+            fi
+          fi
 
-      - name: Disconnect Surfshark VPN
-        if: always()
-        run: |
-          sudo pkill openvpn || true
-          rm -f /tmp/auth.txt /tmp/kr.ovpn
-          sleep 2
+          if [ "${{ github.event.inputs.force || 'true' }}" = "true" ]; then
+            python -u scripts/resolve_notice_urls.py --force --workers 40
+          else
+            python -u scripts/resolve_notice_urls.py --workers 40
+          fi
 
       - name: Commit resolved notice URLs
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add config/all_coops.json data/latest.json
-          git diff --staged --quiet || git commit -m "chore: resolve all Nonghyup notice board URLs"
+          git diff --staged --quiet || git commit -m "chore: re-parse all Nonghyup notice board URLs via KR VPN"
           git push

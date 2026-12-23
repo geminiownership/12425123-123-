@@ -1,20 +1,17 @@
 """
 매일 08:00, 12:00, 16:00 (KST) 실행:
-전국 농협 하나로마트 정육·축산 수수료매장/임대매장 공고 수집기 (축협 제외)
+전국 농협 하나로마트 축산·임대·수수료·정육 공고 수집기 (축협 제외)
 
-검증 및 수정 사항:
-1. 공지사항 탐색 버그 수정:
-   - 기존 board_links 3개 상한 때문에 '선거 공지사항' 등에 밀려 진짜 '공지사항'을 놓치던 버그 해결
-   - 전체 <a>를 스캔해 '선거'를 제외하고 '공지사항'/'입찰공고'를 최우선 정렬
-   - K2Web 페이지 내 fnctId=bbs,fnctNo=<번호>를 감지해 /bbs/<siteId>/<fnctNo>/artclList.do 직통 탐색 추가
-2. 직통 게시물 링크 변환:
-   - javascript:jf_viewArtcl('site','bbs','id') -> https://<host>/bbs/<site>/<bbs>/<id>/artclView.do
-   - http:// 실패 시 https:// 자동 재시도
-3. 2단계 정육·축산 본문/첨부파일 검증:
-   - 제목에 (수수료매장/임대매장/임대/입점/모집) + (정육/축산/식육) 모두 있으면 즉시 수집
-   - 제목이 일반 '수수료매장/입점업체 모집공고'인 경우 본문 + 첨부파일명(.hwp/.pdf) + 이미지 alt까지 검사해
-     정육/축산이 실제로 포함된 건만 수집 (직원 채용 공고 자동 제외)
-4. 종료일 미기재 공고: 공고일 + 10일을 기본 마감일로 자동 지정, 사라진 공고는 '공고종료/임대중'으로 영구 보존
+핵심 개선 사항:
+1. 광범위 키워드 수집:
+   - 제목에 '축산', '임대', '수수료', '정육' 중 하나라도 포함되면 전부 수집 (채용·선거·금융이체수수료 등 명백한 비임대 공지만 제외)
+   - 추가로 '식육' + 임대/입찰/모집 조합 및 '입점업체'/'특약매입' 본문 2차검증 지원
+2. 단일 게시물 URL 오염 방지:
+   - document_srl / artclView / /article/ / read_form / bmode=view 등 단일 게시물 링크를 게시판 주소로 오인하지 않음
+   - K2Web subview.do 접속 시 내부 fnctId=bbs,fnctNo=<번호>를 추출해 /bbs/<siteId>/<fnctNo>/artclList.do 페이지 1~N 직접 순회
+3. 제목 정제 & 중복 제거:
+   - '공지사항', '새글', 끝부분 날짜 등을 제거하고 동일 게시물 URL 기준 중복 자동 통합
+4. 종료일 미기재 공고: 공고일 + 10일을 기본 마감일로 자동 지정, 사라진 공고는 '공고종료/임대중'으로 보존
 """
 import argparse
 import hashlib
@@ -24,9 +21,12 @@ import re
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from urllib.parse import urljoin, urlparse
+from urllib.parse import urljoin, urlparse, parse_qsl, urlencode, urlunparse
 import requests
+import urllib3
 from bs4 import BeautifulSoup
+
+urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 
 KST = timezone(timedelta(hours=9))
 ROOT = Path(__file__).resolve().parent.parent
@@ -34,13 +34,35 @@ DATA_PATH = ROOT / "data" / "latest.json"
 ALL_COOPS_PATH = ROOT / "config" / "all_coops.json"
 CUSTOM_TARGETS_PATH = ROOT / "config" / "coop_targets.json"
 
-HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"}
+HEADERS = {
+    "User-Agent": (
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+        "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+    ),
+    "Accept-Language": "ko-KR,ko;q=0.9",
+}
 
-MEAT_KEYWORDS = ("정육", "축산", "식육", "한우", "한돈", "정육코너", "정육매장", "축산코너", "축산물")
-RENTAL_KEYWORDS = ("수수료매장", "수수료 매장", "임대매장", "임대 매장", "임대", "임차", "입점업체", "입점", "입찰", "모집", "특약매입")
-EXCLUDE_KEYWORDS = ("채용", "기간제근로자", "직원 모집", "사원모집", "인턴", "아르바이트", "파트타이머", "선거", "대의원", "기한의 이익", "기한이익", "휴게소")
+# 사용자 요청 핵심 4대 검색 키워드 (하나라도 포함되면 즉시 수집)
+USER_TARGET_KEYWORDS = ("축산", "임대", "수수료", "정육")
+MEAT_EXTRA_KEYWORDS = ("식육", "한우", "한돈", "정육코너", "정육매장", "축산코너", "축산물")
+RENTAL_KEYWORDS = ("수수료매장", "수수료 매장", "임대매장", "임대 매장", "임대", "임차", "입점업체", "입점", "입찰", "모집", "특약매입", "위탁", "운영자")
+EXCLUDE_KEYWORDS = (
+    "채용", "기간제근로자", "직원 모집", "직원모집", "사원모집", "인턴", "아르바이트", "파트타이머",
+    "선거", "대의원", "기한의 이익", "기한이익", "휴게소",
+)
+# 금융(은행) 이체·송금 수수료 안내만 제외 (매장/마트/임대/정육/축산/코너/입점/모집/입찰이 함께 있으면 제외하지 않음)
+BANKING_FEE_NOISE = (
+    "송금수수료", "이체수수료", "금융수수료", "타행송금", "자동화기기 수수료",
+    "ATM 수수료", "ATM수수료", "CD/ATM", "제증명 수수료", "제증명발급수수료",
+    "수신수수료", "여신수수료", "외환수수료", "카드수수료", "계좌이체 수수료",
+)
 CLOSED_HINTS = ("마감", "종료", "선정결과", "낙찰", "개찰결과", "계약완료")
 EXCLUDE_CHUKHYUP = ("축협", "축산농협", "낙농", "양돈", "양계", "우유")
+
+SINGLE_POST_RE = re.compile(
+    r"(document_srl=|artclview|/article/|read_form|bmode=view|_read\.html|mode=detail|boardseq=|view\.do|view\.php|[?&]no=\d+|[?&]idx=\d+)",
+    re.IGNORECASE,
+)
 
 CENTRAL_PORTALS = [
     {"region": "전국", "name": "농협중앙회 통합 입찰공고", "url": "https://www.nonghyup.com/ecenter/bid/bidList.do"},
@@ -48,52 +70,99 @@ CENTRAL_PORTALS = [
 ]
 
 NAVER_QUERIES = [
-    "하나로마트 수수료매장 정육 모집공고",
-    "하나로마트 임대매장 정육 축산",
-    "농협 하나로마트 정육코너 입점업체 모집",
-    "하나로마트 축산코너 수수료매장 임대",
+    "농협 하나로마트 수수료매장 정육 모집공고",
+    "농협 하나로마트 임대매장 축산 정육",
+    "농협 하나로마트 정육코너 입점 임대",
+    "농협 축산 임대 수수료 공고",
 ]
 
 
-def safe_get(url: str, timeout: int = 6):
-    """http:// 접속 실패 시 https:// 로 자동 재시도 (빠른 4초 연결/6초 응답 제한)"""
+def is_single_post_url(u: str) -> bool:
+    return bool(u and SINGLE_POST_RE.search(u))
+
+
+def _is_direct_board_url(u: str) -> bool:
+    if not u or is_single_post_url(u):
+        return False
+    low = u.lower()
+    return any(
+        h in low
+        for h in (
+            "artcllist.do", "boardlist.do", "bidlist.do",
+            "mid=m", "mid=board", "mid=notice",
+            "subview.do", "/bbs/", "notice", "announce",
+            "bo_table=", "list.html", "list.php", "sub1.php", "customer_", "community",
+        )
+    )
+
+
+def clean_url_for_display(u: str) -> str:
+    if not u:
+        return ""
+    return re.sub(r"[?&]layout=unknown", "", u.strip(), flags=re.I)
+
+
+def safe_get(url: str, timeout: int = 7):
+    """http:// 실패 시 https://, SSL 오류 시 verify=False 재시도."""
     px = os.getenv("KR_PROXY_URL", "").strip()
     proxies = {"http": px, "https": px} if px else None
     to = (min(4, timeout), timeout)
-    try:
-        r = requests.get(url, headers=HEADERS, timeout=to, allow_redirects=True, proxies=proxies)
-        if r.ok:
-            return r
-    except Exception:
-        pass
+
+    candidates = [url]
     if url.startswith("http://"):
-        try:
-            r = requests.get("https://" + url[7:], headers=HEADERS, timeout=to, allow_redirects=True, proxies=proxies)
-            if r.ok:
-                return r
-        except Exception:
-            pass
+        candidates.append("https://" + url[7:])
+    elif url.startswith("https://") and ".nonghyup.com" not in url.lower():
+        candidates.append("http://" + url[8:])
+
+    for cand in candidates:
+        for verify in (True, False):
+            try:
+                r = requests.get(cand, headers=HEADERS, timeout=to, allow_redirects=True, proxies=proxies, verify=verify)
+                if r.ok:
+                    return r
+                break
+            except requests.exceptions.SSLError:
+                if verify:
+                    continue
+                break
+            except Exception:
+                break
     return None
 
 
+def normalize_title(title: str) -> str:
+    t = re.sub(r"\s+", " ", (title or "")).strip()
+    t = re.sub(r"^(?:공지사항|새글|NEW|N)\s+", "", t, flags=re.I)
+    t = re.sub(r"\s+(?:새글|NEW)$", "", t, flags=re.I)
+    # 끝에 붙은 날짜(2026.11.17 또는 10.30) 제거
+    t = re.sub(r"\s+(?:20[12]\d[.\-/]\d{1,2}[.\-/]\d{1,2}|\d{2}[.\-/]\d{2})$", "", t)
+    return t.strip()
+
+
 def classify_title(title: str) -> str:
-    t = title.strip()
-    if len(t) < 6 or len(t) > 160:
+    t = normalize_title(title)
+    if len(t) < 4 or len(t) > 180:
         return "skip"
     if any(ex in t for ex in EXCLUDE_KEYWORDS):
         return "skip"
-    if not any(k in t for k in RENTAL_KEYWORDS):
-        return "skip"
-    if any(k in t for k in MEAT_KEYWORDS):
+    # 은행 이체/송금 수수료 등 명백한 금융 수수료 공지는 임대/매장/정육/축산 관련어가 없을 때만 제외
+    if any(bf in t for bf in BANKING_FEE_NOISE):
+        if not any(k in t for k in ("매장", "마트", "임대", "정육", "축산", "코너", "입점", "모집", "입찰")):
+            return "skip"
+    # 1) 사용자 지정 핵심 4대 키워드(축산, 임대, 수수료, 정육) 포함 시 즉시 수집!
+    if any(k in t for k in USER_TARGET_KEYWORDS):
         return "confirmed"
-    if any(k in t for k in ("수수료매장", "수수료 매장", "임대매장", "임대 매장", "입점업체", "특약매입")):
+    # 2) 식육 + 임대/입찰/모집 키워드
+    if any(k in t for k in MEAT_EXTRA_KEYWORDS) and any(k in t for k in RENTAL_KEYWORDS):
+        return "confirmed"
+    # 3) 일반 입점업체/특약매입 모집공고는 본문 2차 확인
+    if any(k in t for k in ("입점업체", "특약매입", "코너 모집", "매장 모집")):
         return "needs_body_check"
     return "skip"
 
 
 def verify_post_body_has_meat(post_url: str) -> bool:
-    """본문 텍스트 + 첨부파일명(.hwp/.pdf) + 이미지 alt/title에서 정육·축산 여부 2차 검증"""
-    resp = safe_get(post_url, timeout=10)
+    resp = safe_get(post_url, timeout=8)
     if not resp:
         return False
     resp.encoding = resp.apparent_encoding or "utf-8"
@@ -108,7 +177,7 @@ def verify_post_body_has_meat(post_url: str) -> bool:
         chunks.append(img.get("alt") or "")
         chunks.append(img.get("title") or "")
     combined = " ".join(chunks)
-    return any(k in combined for k in ("정육", "식육", "축산코너", "축산물", "정육코너", "정육매장", "축산"))
+    return any(k in combined for k in ("정육", "식육", "축산", "임대", "수수료"))
 
 
 def infer_region(text: str, fallback: str = "전국") -> tuple:
@@ -144,15 +213,12 @@ def extract_date_from_text(text: str) -> str:
     if not text:
         return ""
     now = datetime.now(KST)
-    # 1) YYYY.MM.DD / YYYY-MM-DD / YYYY/MM/DD
     m = re.search(r"(20[12]\d)\s*[.\-/년]\s*(\d{1,2})\s*[.\-/월]\s*(\d{1,2})", text)
     if m:
         return f"{m.group(1)}-{int(m.group(2)):02d}-{int(m.group(3)):02d}"
-    # 2) YY.MM.DD (e.g. 26.12.01)
     m2 = re.search(r"(?<!\d)(2[0-9])[.\-/](\d{1,2})[.\-/](\d{1,2})(?!\d)", text)
     if m2:
         return f"20{m2.group(1)}-{int(m2.group(2)):02d}-{int(m2.group(3)):02d}"
-    # 3) MM.DD / MM-DD without year (e.g. 06.15 -> 2026-06-15)
     m3 = re.search(r"(?<!\d)(0[1-9]|1[0-2])[.\-/](0[1-9]|[12]\d|3[01])(?!\d)", text)
     if m3:
         mo, dy = int(m3.group(1)), int(m3.group(2))
@@ -162,8 +228,7 @@ def extract_date_from_text(text: str) -> str:
 
 
 def fetch_post_written_date(post_url: str) -> str:
-    """목록에서 작성일을 못 찾았을 때 게시물 상세 페이지에 들어가 '등록일/작성일'을 직접 추출"""
-    resp = safe_get(post_url, timeout=10)
+    resp = safe_get(post_url, timeout=8)
     if not resp:
         return ""
     resp.encoding = resp.apparent_encoding or "utf-8"
@@ -171,22 +236,18 @@ def fetch_post_written_date(post_url: str) -> str:
     for tag in soup.select("header, nav, footer, .gnb, .lnb, #header, #footer"):
         tag.decompose()
     text = soup.get_text(" ", strip=True)
-    # 우선순위 1: '등록일', '작성일', '게시일', 'Date' 바로 뒤의 날짜
     m_lbl = re.search(r"(?:등록일|작성일|게시일|Date|posted)[^0-9]{0,12}(20[12]\d[.\-/]\d{1,2}[.\-/]\d{1,2})", text, re.IGNORECASE)
     if m_lbl:
         return extract_date_from_text(m_lbl.group(1))
-    # 우선순위 2: 본문 상단 800자 내 첫 번째 날짜
     return extract_date_from_text(text[:800])
 
 
 def extract_date(a_tag, post_url: str = "") -> str:
-    # 1) <tr>, <li>, <article>, <dd> 등 목록 행 전체에서 먼저 검색
     row_el = a_tag.find_parent(["tr", "li", "article", "dd"]) or (a_tag.parent.parent if a_tag.parent and a_tag.parent.parent else a_tag.parent)
     row_text = row_el.get_text(" ", strip=True) if row_el else ""
     d = extract_date_from_text(row_text)
     if d:
         return d
-    # 2) 목록에 날짜가 없으면 상세 게시물 페이지에 직접 들어가 작성일 추출
     if post_url and post_url.startswith("http"):
         d2 = fetch_post_written_date(post_url)
         if d2:
@@ -197,7 +258,6 @@ def extract_date(a_tag, post_url: str = "") -> str:
 def infer_lifecycle(title: str, date_str: str) -> tuple:
     now = datetime.now(KST)
     if not date_str:
-        # 날짜를 끝내 못 찾은 글은 오늘 글로 둔갑시키지 않고 마감/날짜미상 처리
         return "공고종료/임대중", "", ""
     is_closed = any(h in title for h in CLOSED_HINTS)
     try:
@@ -224,12 +284,13 @@ def resolve_post_url(a_tag, base_url: str) -> str:
     if m_k2:
         return f"{origin}/bbs/{m_k2.group(1)}/{m_k2.group(2)}/{m_k2.group(3)}/artclView.do"
     if href and not href.startswith(("javascript:", "#")):
-        return urljoin(base_url, href)
-    return base_url
+        return clean_url_for_display(urljoin(base_url, href))
+    return clean_url_for_display(base_url)
 
 
 def make_notice(org: str, title: str, url: str, fallback_region: str, date_str: str, source_site_url: str) -> dict:
-    clean_title = re.sub(r"\s+", " ", title).strip()
+    clean_title = normalize_title(title)
+    clean_u = clean_url_for_display(url)
     item_id = hashlib.md5(f"{org}:{clean_title}".encode("utf-8")).hexdigest()[:12]
     lifecycle, deadline_str, renewal_due = infer_lifecycle(clean_title, date_str)
     reg, prov = infer_region(clean_title + " " + org, fallback_region)
@@ -241,8 +302,8 @@ def make_notice(org: str, title: str, url: str, fallback_region: str, date_str: 
         "title": clean_title,
         "date": date_str,
         "foundAt": datetime.now(KST).strftime("%Y-%m-%d"),
-        "url": url,
-        "sourceSiteUrl": source_site_url,
+        "url": clean_u,
+        "sourceSiteUrl": clean_url_for_display(source_site_url),
         "lifecycle": lifecycle,
         "disappearedAt": deadline_str,
         "renewalDue": renewal_due,
@@ -259,71 +320,75 @@ def scan_html_for_notices(html: str, base_url: str, org: str, region: str, sourc
     notices = []
     candidate_boards = []  # (priority_score, url)
 
-    for a in soup.find_all("a", href=True):
-        title = re.sub(r"\s+", " ", a.get_text(" ", strip=True))
-        full_url = resolve_post_url(a, base_url)
-
-        verdict = classify_title(title)
-        if verdict == "confirmed" or (verdict == "needs_body_check" and full_url != base_url and verify_post_body_has_meat(full_url)):
-            written_date = extract_date(a, full_url)
-            notices.append(make_notice(org, title, full_url, region, written_date, source_site_url))
-            continue
-
-        # Board discovery: catch 공지사항/입찰/알림/소식 + 농협 CMS 표준 URL 패턴(선거 제외)
-        if full_url.startswith("http") and full_url != base_url and "선거" not in title:
-            low_u = full_url.lower()
-            if title in ("공지사항", "공지사항/이벤트", "입찰공고", "공지/입찰"):
-                candidate_boards.append((0, full_url))
-            elif any(k in title for k in ("공지", "입찰", "공고")):
-                candidate_boards.append((1, full_url))
-            elif any(h in low_u for h in ("artcllist", "boardlist", "mid=m6_1", "mid=m7_1", "subview.do", "indexsub.do", "/bbs/")):
-                if any(k in title for k in ("알림", "열린마당", "소식", "더보기", "notice", "게시판", "새소식", "홍보", "광장", "커뮤니티")):
-                    candidate_boards.append((2, full_url))
-                elif any(h in low_u for h in ("artcllist", "boardlist", "mid=m6_1", "mid=m7_1")):
-                    candidate_boards.append((3, full_url))
-
-    # Also detect K2Web hidden bbs number (e.g. fnctId=bbs,fnctNo=15611 on sjc.nonghyup.com)
+    # 1) K2Web fnctId=bbs,fnctNo=<N> 를 최우선(-1)으로 탐지
     m_site = re.match(r"^([a-z0-9\-]+)\.nonghyup\.com$", parsed.netloc.lower())
     if m_site:
         site_id = m_site.group(1)
         for bbs_no in set(re.findall(r"fnctId=bbs,fnctNo=(\d+)", html)):
-            candidate_boards.append((0, f"{origin}/bbs/{site_id}/{bbs_no}/artclList.do"))
+            candidate_boards.append((-1, f"https://{parsed.netloc}/bbs/{site_id}/{bbs_no}/artclList.do"))
+
+    for a in soup.find_all("a", href=True):
+        raw_title = re.sub(r"\s+", " ", a.get_text(" ", strip=True))
+        full_url = resolve_post_url(a, base_url)
+
+        verdict = classify_title(raw_title)
+        if verdict == "confirmed" or (verdict == "needs_body_check" and full_url != base_url and verify_post_body_has_meat(full_url)):
+            written_date = extract_date(a, full_url)
+            notices.append(make_notice(org, raw_title, full_url, region, written_date, source_site_url))
+            continue
+
+        # 게시판 목록 링크만 후보에 추가 (단일 게시물 링크는 절대 게시판 후보에 넣지 않음!)
+        if (
+            full_url.startswith("http")
+            and full_url != base_url
+            and not is_single_post_url(full_url)
+            and "선거" not in raw_title
+            and urlparse(full_url).netloc.lower() == parsed.netloc.lower()
+        ):
+            low_u = full_url.lower()
+            if raw_title in ("공지사항", "공지사항/이벤트", "입찰공고", "공지/입찰"):
+                candidate_boards.append((0, full_url))
+            elif any(k in raw_title for k in ("공지사항", "입찰공고")) and len(raw_title) <= 20:
+                candidate_boards.append((1, full_url))
+            elif any(k in raw_title for k in ("공지", "입찰", "공고")) and len(raw_title) <= 14:
+                candidate_boards.append((2, full_url))
+            elif any(h in low_u for h in ("artcllist", "boardlist", "mid=m6_1", "mid=m7_1", "mid=m5_1", "bo_table=notice", "announce")):
+                candidate_boards.append((2, full_url))
+            elif any(h in low_u for h in ("subview.do", "/bbs/", "list.html", "list.php")):
+                if any(k in raw_title for k in ("알림", "열린마당", "소식", "새소식", "공지", "게시판")):
+                    candidate_boards.append((3, full_url))
 
     candidate_boards.sort(key=lambda x: x[0])
     seen_b, ordered_boards = set(), []
     for _, u in candidate_boards:
-        if u not in seen_b:
-            seen_b.add(u)
-            ordered_boards.append(u)
+        cu = clean_url_for_display(u)
+        if cu not in seen_b:
+            seen_b.add(cu)
+            ordered_boards.append(cu)
     return notices, ordered_boards[:4]
 
 
-def _is_direct_board_url(u: str) -> bool:
-    low = (u or "").lower()
-    return any(h in low for h in ("artcllist.do", "boardlist.do", "mid=m6_1", "mid=m7_1", "subview.do", "/bbs/", "notice"))
-
-
-def follow_client_redirects(resp, max_hops: int = 2):
-    """농협 루트 홈페이지의 JS(location.href) / meta refresh / frame 리다이렉트를 최대 2회 따라감."""
+def follow_client_redirects(resp, max_hops: int = 3):
     cur = resp
     for _ in range(max_hops):
         if not cur or not cur.text:
             break
         cur.encoding = cur.apparent_encoding or "utf-8"
         html = cur.text
-        # 이미 링크가 충분히 많은 본 페이지면 중단
         if html.lower().count("<a ") >= 15:
             break
         target = None
-        m_meta = re.search(r'<meta[^>]+http-equiv=["\']?refresh["\']?[^>]+url=([^"\'>\s]+)', html, re.I)
+        m_meta = re.search(r'<meta[^>]+http-equiv=["\']?refresh["\']?[^>]+url\s*=\s*([^"\'>\s;]+)', html, re.I)
         if m_meta:
             target = m_meta.group(1).strip()
         if not target:
             m_js = re.search(r'(?:window\.|top\.|self\.)?location(?:\.href|\.replace)?\s*(?:=|\()\s*["\']([^"\']+)["\']', html, re.I)
             if m_js:
-                target = m_js.group(1).strip()
+                cand = m_js.group(1).strip()
+                if cand and "http://203.233." not in cand:
+                    target = cand
         if not target:
-            m_fr = re.search(r'<(?:i?frame)[^>]+src=["\']([^"\']+)["\']', html, re.I)
+            m_fr = re.search(r'<frame[^>]+src=["\']([^"\']+)["\']', html, re.I)
             if m_fr:
                 target = m_fr.group(1).strip()
         if not target or target.startswith("#") or target.lower().startswith("javascript:"):
@@ -331,7 +396,7 @@ def follow_client_redirects(resp, max_hops: int = 2):
         next_url = urljoin(cur.url, target)
         if next_url == cur.url:
             break
-        nxt = safe_get(next_url, timeout=12)
+        nxt = safe_get(next_url, timeout=8)
         if not nxt or "request blocked" in nxt.text.lower():
             break
         cur = nxt
@@ -339,7 +404,6 @@ def follow_client_redirects(resp, max_hops: int = 2):
 
 
 def resolve_nonghyup_entry(resp, orig_url: str):
-    """루트 도메인에서 링크를 못 찾았을 때 농협 표준 메인/공지 진입 주소를 자동 탐색."""
     cur = follow_client_redirects(resp)
     if cur and cur.text and cur.text.lower().count("<a ") >= 10:
         return cur
@@ -355,8 +419,9 @@ def resolve_nonghyup_entry(resp, orig_url: str):
         ]
     elif host.endswith(".nonghyupi.com"):
         probes = [
-            f"{parsed.scheme}://{host}/xe/?mid=m6_1",
-            f"{parsed.scheme}://{host}/xe/?mid=m7_1",
+            f"{parsed.scheme}://{host}/xe/index.php?mid=m6_1",
+            f"{parsed.scheme}://{host}/xe/index.php?mid=m7_1",
+            f"{parsed.scheme}://{host}/xe/index.php?mid=m5_1",
             f"{parsed.scheme}://{host}/xe/",
         ]
     for p_url in probes:
@@ -366,6 +431,15 @@ def resolve_nonghyup_entry(resp, orig_url: str):
             if r2.text.lower().count("<a ") >= 8:
                 return r2
     return cur
+
+
+def add_page_param(url: str, page: int) -> str:
+    if page <= 1:
+        return url
+    p = urlparse(url)
+    qs = [(k, v) for k, v in parse_qsl(p.query, keep_blank_values=True) if k.lower() != "page"]
+    qs.append(("page", str(page)))
+    return urlunparse((p.scheme, p.netloc, p.path, p.params, urlencode(qs), ""))
 
 
 def crawl_single_site(site: dict, history_pages: int = 3) -> tuple:
@@ -383,8 +457,8 @@ def crawl_single_site(site: dict, history_pages: int = 3) -> tuple:
         "matched": 0,
     }
 
-    resp = safe_get(url, timeout=6)
-    if not resp or "request blocked" in resp.text.lower():
+    resp = safe_get(url, timeout=7)
+    if not resp or "request blocked" in resp.text.lower() or "찾을 수가 없습니다" in resp.text:
         return url, False, found, stat
 
     resp = resolve_nonghyup_entry(resp, url)
@@ -392,40 +466,64 @@ def crawl_single_site(site: dict, history_pages: int = 3) -> tuple:
     main_notices, board_links = scan_html_for_notices(resp.text, resp.url, org, region, url)
     found.extend(main_notices)
     stat["boards_found"] = len(board_links)
-    if board_links:
-        stat["discovered_board_url"] = board_links[0]
 
-    # 이미 공지사항/게시판 직통 주소로 접속된 경우(예: mid=m6_1, artclList.do 등) 정상 파싱(ok) 처리
+    # K2Web artclList.do 를 찾았으면 최우선으로 기록
+    artcl_boards = [b for b in board_links if "artcllist.do" in b.lower()]
+    if artcl_boards:
+        stat["discovered_artcl_url"] = artcl_boards[0]
+
+    # 이미 직통 게시판 목록 URL(subview.do 제외)에 접속한 경우: 해당 URL 자체를 1~N페이지 순회!
+    already_direct = _is_direct_board_url(resp.url) and "subview.do" not in resp.url.lower()
+    if already_direct:
+        boards_ok = 1
+        for p in range(2, history_pages + 1):
+            rb = safe_get(add_page_param(resp.url, p), timeout=7)
+            if not rb or "request blocked" in rb.text.lower():
+                break
+            boards_ok += 1
+            rb.encoding = rb.apparent_encoding or "utf-8"
+            b_notices, _ = scan_html_for_notices(rb.text, rb.url, org, region, url)
+            found.extend(b_notices)
+        stat["boards_ok"] = boards_ok
+        stat["matched"] = len(found)
+        stat["status"] = "ok"
+        return url, True, found, stat
+
     if not board_links:
         if _is_direct_board_url(resp.url) or _is_direct_board_url(url):
             stat["boards_ok"] = 1
             stat["status"] = "ok"
-            stat["discovered_board_url"] = resp.url
         else:
             stat["status"] = "no_board"
         stat["matched"] = len(found)
         return url, True, found, stat
 
+    # subview.do 나 루트 홈페이지인 경우: 발견된 게시판(artclList.do 최우선) 1~N페이지 순회
+    target_boards = artcl_boards[:1] if artcl_boards else board_links[:2]
     boards_ok = 0
-    for b_url in board_links[:2]:
+    for b_url in target_boards:
         for p in range(1, history_pages + 1):
-            target_u = b_url if p == 1 else (f"{b_url}&page={p}" if "?" in b_url else f"{b_url}?page={p}")
-            rb = safe_get(target_u, timeout=6)
+            target_u = add_page_param(b_url, p)
+            rb = safe_get(target_u, timeout=7)
             if not rb or "request blocked" in rb.text.lower():
                 break
             boards_ok += 1
             rb.encoding = rb.apparent_encoding or "utf-8"
             b_notices, sub_boards = scan_html_for_notices(rb.text, rb.url, org, region, url)
             found.extend(b_notices)
-            if p == 1:
+            if p == 1 and "subview.do" in b_url.lower():
                 for sb in sub_boards[:1]:
-                    if "artclList.do" in sb and sb != b_url:
-                        rsb = safe_get(sb, timeout=6)
-                        if rsb and "request blocked" not in rsb.text.lower():
+                    if "artcllist.do" in sb.lower() and sb != b_url:
+                        stat["discovered_artcl_url"] = sb
+                        for sp_i in range(1, history_pages + 1):
+                            rsb = safe_get(add_page_param(sb, sp_i), timeout=7)
+                            if not rsb or "request blocked" in rsb.text.lower():
+                                break
                             boards_ok += 1
                             rsb.encoding = rsb.apparent_encoding or "utf-8"
                             sb_notices, _ = scan_html_for_notices(rsb.text, rsb.url, org, region, url)
                             found.extend(sb_notices)
+                        break
 
     stat["boards_ok"] = boards_ok
     stat["matched"] = len(found)
@@ -440,7 +538,6 @@ def search_naver_openapi() -> list:
         return []
     results = []
     headers = {"X-Naver-Client-Id": cid, "X-Naver-Client-Secret": csec}
-    today = datetime.now(KST).strftime("%Y-%m-%d")
     for q in NAVER_QUERIES:
         try:
             resp = requests.get(
@@ -474,7 +571,7 @@ def notify_telegram(new_items: list, closed_items: list):
         return
     lines = []
     if new_items:
-        lines.append(f"[신규 농협 정육·축산 임대 공고 {len(new_items)}건]")
+        lines.append(f"[신규 농협 축산·임대·수수료·정육 공고 {len(new_items)}건]")
         for item in new_items[:10]:
             star = "★" if item["region"] in ("전남", "전북", "충남", "충북", "세종", "대전") else ""
             lines.append(f"- [{item['region']}{star}] {item['title']} ({item['org']})\n  {item['url']}")
@@ -490,6 +587,14 @@ def notify_telegram(new_items: list, closed_items: list):
         )
     except Exception:
         pass
+
+
+def canonical_post_key(item: dict) -> str:
+    """직통 게시물 URL이 있으면 URL 기반 중복 제거 키 생성."""
+    u = clean_url_for_display(item.get("url") or "")
+    if u and is_single_post_url(u):
+        return "url:" + u.lower()
+    return "id:" + item["id"]
 
 
 def main():
@@ -514,10 +619,29 @@ def main():
                 pass
 
     unique_sites = list({s["url"]: s for s in sites if s.get("url")}.values())
-    print(f"Scanning {len(unique_sites)} Nonghyup sites (축협 제외, history_pages={args.history_pages})...")
+    print(f"Scanning {len(unique_sites)} Nonghyup sites (키워드: 축산/임대/수수료/정육, history_pages={args.history_pages})...", flush=True)
 
     data = json.loads(DATA_PATH.read_text(encoding="utf-8")) if DATA_PATH.exists() else {"rentals": []}
-    existing_map = {r["id"]: r for r in data.get("rentals", []) if not any(ex in (r.get("title", "") + r.get("org", "")) for ex in EXCLUDE_KEYWORDS)}
+
+    # 기존 데이터 로드 + 동일 게시물 URL 중복 정리
+    existing_map = {}
+    url_to_id = {}
+    for r in data.get("rentals", []):
+        if any(ex in (r.get("title", "") + r.get("org", "")) for ex in EXCLUDE_KEYWORDS):
+            continue
+        r["title"] = normalize_title(r.get("title", ""))
+        r["url"] = clean_url_for_display(r.get("url", ""))
+        ckey = canonical_post_key(r)
+        if ckey.startswith("url:") and ckey in url_to_id:
+            # 더 짧고 깔끔한 제목을 유지
+            prev_id = url_to_id[ckey]
+            if len(r["title"]) < len(existing_map[prev_id]["title"]):
+                existing_map[prev_id]["title"] = r["title"]
+            continue
+        existing_map[r["id"]] = r
+        if ckey.startswith("url:"):
+            url_to_id[ckey] = r["id"]
+
     seen_this_run = set()
     succeeded_sites = set()
     new_items = []
@@ -532,28 +656,36 @@ def main():
             done_cnt += 1
             if done_cnt % 100 == 0 or done_cnt == len(unique_sites):
                 ok_so_far = sum(1 for x in health_stats if x["status"] == "ok")
-                print(f"[진행] {done_cnt}/{len(unique_sites)} 완료 (게시판 파싱 성공 {ok_so_far}개)", flush=True)
+                print(f"[진행] {done_cnt}/{len(unique_sites)} 완료 (게시판 파싱 성공 {ok_so_far}개, 누적 신규 {len(new_items)}건)", flush=True)
             if ok:
                 succeeded_sites.add(site_url)
             for item in items:
-                seen_this_run.add(item["id"])
-                if item["id"] not in existing_map:
-                    existing_map[item["id"]] = item
-                    new_items.append(item)
-                else:
-                    old = existing_map[item["id"]]
-                    if item.get("date") != old.get("date"):
+                ckey = canonical_post_key(item)
+                matched_id = item["id"] if item["id"] in existing_map else url_to_id.get(ckey)
+                if matched_id:
+                    seen_this_run.add(matched_id)
+                    old = existing_map[matched_id]
+                    if item.get("date") and item.get("date") != old.get("date"):
                         old["date"] = item["date"]
                         old["disappearedAt"] = item["disappearedAt"]
                         old["lifecycle"] = item["lifecycle"]
                         old["renewalDue"] = item["renewalDue"]
-                    if item.get("url") and ("artclView" in item["url"] or "document_srl" in item["url"]):
+                    if item.get("url") and is_single_post_url(item["url"]):
                         old["url"] = item["url"]
+                else:
+                    seen_this_run.add(item["id"])
+                    existing_map[item["id"]] = item
+                    if ckey.startswith("url:"):
+                        url_to_id[ckey] = item["id"]
+                    new_items.append(item)
 
     for item in search_naver_openapi():
-        seen_this_run.add(item["id"])
-        if item["id"] not in existing_map:
+        ckey = canonical_post_key(item)
+        if item["id"] not in existing_map and ckey not in url_to_id:
+            seen_this_run.add(item["id"])
             existing_map[item["id"]] = item
+            if ckey.startswith("url:"):
+                url_to_id[ckey] = item["id"]
             new_items.append(item)
 
     today_str = datetime.now(KST).strftime("%Y-%m-%d")
@@ -568,7 +700,7 @@ def main():
                 rec["renewalDue"] = next_year_str
             newly_closed.append(rec)
 
-    all_rentals = sorted(existing_map.values(), key=lambda x: x.get("date", ""), reverse=True)[:600]
+    all_rentals = sorted(existing_map.values(), key=lambda x: x.get("date", ""), reverse=True)[:2000]
     data["rentals"] = all_rentals
     data["totalCoopsScanned"] = len(unique_sites)
     data["rentalsUpdatedAt"] = datetime.now(KST).strftime("%Y-%m-%d %H:%M KST")
@@ -576,7 +708,6 @@ def main():
     DATA_PATH.parent.mkdir(parents=True, exist_ok=True)
     DATA_PATH.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
 
-    # 파싱 검증 요약 집계 및 저장 (data/scrape_health.json)
     ok_list = [s for s in health_stats if s["status"] == "ok"]
     no_board_list = [s for s in health_stats if s["status"] == "no_board"]
     board_err_list = [s for s in health_stats if s["status"] == "board_error"]
@@ -598,25 +729,28 @@ def main():
     health_path = ROOT / "data" / "scrape_health.json"
     health_path.write_text(json.dumps(health_report, ensure_ascii=False, indent=2), encoding="utf-8")
 
-    # 새로 찾은 공지사항 게시판 주소를 config/all_coops.json에 자동 저장 (다음 실행부터 직통 접속)
-    discovered_map = {
-        s["url"]: s["discovered_board_url"]
+    # K2Web subview.do -> 검증된 artclList.do 직통 주소만 안전하게 업그레이드 (단일 게시물 오염 원천 차단)
+    artcl_map = {
+        s["url"]: s["discovered_artcl_url"]
         for s in health_stats
-        if s.get("status") == "ok" and s.get("discovered_board_url") and s["discovered_board_url"] != s["url"]
+        if s.get("status") == "ok"
+        and s.get("discovered_artcl_url")
+        and "artcllist.do" in s["discovered_artcl_url"].lower()
+        and not is_single_post_url(s["discovered_artcl_url"])
     }
-    if discovered_map and ALL_COOPS_PATH.exists():
+    if artcl_map and ALL_COOPS_PATH.exists():
         try:
             coops_list = json.loads(ALL_COOPS_PATH.read_text(encoding="utf-8"))
             upgraded = 0
             for c in coops_list:
                 old_u = c.get("url", "")
-                if old_u in discovered_map and not _is_direct_board_url(old_u):
-                    c["url"] = discovered_map[old_u]
+                if old_u in artcl_map and "artcllist.do" not in old_u.lower():
+                    c["url"] = artcl_map[old_u]
                     c["isNoticeUrl"] = True
                     upgraded += 1
             if upgraded > 0:
                 ALL_COOPS_PATH.write_text(json.dumps(coops_list, ensure_ascii=False, indent=2), encoding="utf-8")
-                print(f"[AUTO-UPGRADE] config/all_coops.json 공지사항 직통 주소 {upgraded}개 자동 저장 완료")
+                print(f"[AUTO-UPGRADE] config/all_coops.json artclList.do 직통 주소 {upgraded}개 업그레이드 완료")
         except Exception as exc:
             print(f"[WARN] all_coops.json 자동 저장 실패: {exc}")
 

@@ -7,9 +7,9 @@ on:
   workflow_dispatch:
     inputs:
       history_pages:
-        description: '각 농협 공지사항 과거 페이지 역추적 수 (기본 3, 최초 전수 수집 시 10)'
+        description: '각 농협 공지사항 과거 페이지 역추적 수 (기본 5, 최초 전수 수집 시 10)'
         required: false
-        default: '3'
+        default: '5'
 
 permissions:
   contents: write
@@ -52,19 +52,33 @@ jobs:
             printf '%s\n' "$SURFSHARK_OVPN" > /tmp/kr.ovpn
             printf '%s\n%s\n' "$SURFSHARK_USER" "$SURFSHARK_PASS" > /tmp/auth.txt
             chmod 600 /tmp/auth.txt
-            sudo openvpn --config /tmp/kr.ovpn --auth-user-pass /tmp/auth.txt --daemon --log /tmp/ovpn.log </dev/null >/dev/null 2>&1
-            echo "Waiting for Korea VPN tunnel..."
-            for i in $(seq 1 25); do
-              COUNTRY=$(curl -s --max-time 4 https://ipinfo.io/country || true)
-              if [ "$COUNTRY" = "KR" ]; then
-                echo "Connected! Current IP Country: $COUNTRY"
+            CONNECTED=0
+            for attempt in 1 2; do
+              sudo pkill openvpn || true
+              sleep 1
+              sudo openvpn --config /tmp/kr.ovpn --auth-user-pass /tmp/auth.txt --daemon --log /tmp/ovpn.log </dev/null >/dev/null 2>&1
+              echo "Waiting for Korea VPN tunnel (attempt $attempt)..."
+              for i in $(seq 1 25); do
+                COUNTRY=$(curl -s --max-time 4 https://ipinfo.io/country || true)
+                if [ "$COUNTRY" = "KR" ]; then
+                  echo "Connected! Current IP Country: $COUNTRY"
+                  CONNECTED=1
+                  break
+                fi
+                sleep 2
+              done
+              if [ "$CONNECTED" = "1" ]; then
                 break
               fi
-              sleep 2
             done
+            if [ "$CONNECTED" != "1" ]; then
+              echo "ERROR: Surfshark KR VPN failed to connect! Aborting to prevent overwriting scrape_health.json."
+              tail -n 30 /tmp/ovpn.log || true
+              exit 1
+            fi
           fi
 
-          python -u scripts/scrape_rentals.py --workers 45 --history-pages "${{ github.event.inputs.history_pages || '3' }}"
+          python -u scripts/scrape_rentals.py --workers 45 --history-pages "${{ github.event.inputs.history_pages || '5' }}"
 
       - name: Commit and push updated notices
         run: |
