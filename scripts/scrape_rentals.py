@@ -49,7 +49,8 @@ STRICT_TARGET_KEYWORDS = (
     "정육코너", "정육 코너",
     "임대",
 )
-CORNER_CATEGORY_KEYWORDS = ("수수료", "정육", "코너")
+MEAT_CATEGORY_KEYWORDS = ("정육", "축산")
+FEE_CORNER_CATEGORY_KEYWORDS = ("수수료", "코너")
 EXCLUDE_KEYWORDS = (
     "채용", "기간제근로자", "직원 모집", "직원모집", "사원모집", "인턴", "아르바이트", "파트타이머",
     "선거", "대의원", "기한의 이익", "기한이익", "휴게소",
@@ -150,10 +151,12 @@ def normalize_title(title: str) -> str:
 
 
 def classify_category(title: str) -> str:
-    """수수료·정육·코너('corner')와 일반 임대('lease')로 비중복 분류."""
+    """3개 비중복 카테고리 분류: 정육·축산('meat') > 수수료·코너('fee_corner') > 일반 임대('lease')."""
     t = normalize_title(title)
-    if any(k in t for k in CORNER_CATEGORY_KEYWORDS):
-        return "corner"
+    if any(k in t for k in MEAT_CATEGORY_KEYWORDS):
+        return "meat"
+    if any(k in t for k in FEE_CORNER_CATEGORY_KEYWORDS):
+        return "fee_corner"
     return "lease"
 
 

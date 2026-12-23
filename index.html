@@ -9,24 +9,40 @@
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
   <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <style>
+    :root {
+      --bg-canvas: #f3f5f8;
+      --surface: #ffffff;
+      --border-soft: rgba(15, 23, 42, 0.08);
+    }
     body {
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
-      background-color: #f8fafc;
+      font-family: 'Pretendard Variable', 'Pretendard', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+      background-color: var(--bg-canvas);
       color: #0f172a;
+      letter-spacing: -0.012em;
+      -webkit-font-smoothing: antialiased;
       -webkit-tap-highlight-color: transparent;
     }
+    .tabular-nums { font-variant-numeric: tabular-nums; }
     .tab-panel { display: none; }
-    .tab-panel.active { display: block; }
+    .tab-panel.active { display: block; animation: fadeIn 0.18s ease-out; }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
     .no-scrollbar::-webkit-scrollbar { display: none; }
     .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
     .toast-enter { animation: slideUp 0.25s ease-out forwards; }
     @keyframes slideUp {
       from { opacity: 0; transform: translate(-50%, 16px); }
       to { opacity: 1; transform: translate(-50%, 0); }
+    }
+    .card-clean {
+      background: var(--surface);
+      border: 1px solid #e2e8f0;
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
     }
   </style>
 </head>
@@ -77,40 +93,40 @@
 
 
   <!-- Top Header -->
-  <header class="sticky top-0 z-30 bg-white/95 backdrop-blur border-b border-slate-200">
-    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
-      <div class="flex items-center gap-2.5 min-w-0">
-        <div class="w-9 h-9 rounded-xl bg-emerald-700 text-white flex items-center justify-center shrink-0 shadow-sm">
+  <header class="sticky top-0 z-30 bg-white/90 backdrop-blur-md border-b border-slate-200/80 shadow-[0_1px_3px_rgba(15,23,42,0.03)]">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-3 min-w-0">
+        <div class="w-10 h-10 rounded-2xl bg-gradient-to-br from-emerald-600 to-teal-700 text-white flex items-center justify-center shrink-0 shadow-sm">
           <i data-lucide="beef" class="w-5 h-5"></i>
         </div>
         <div class="min-w-0">
-          <h1 class="text-base sm:text-lg font-bold text-slate-900 truncate">축산 매입·임대 모니터</h1>
+          <h1 class="text-base sm:text-lg font-extrabold text-slate-900 tracking-tight truncate">축산 매입 · 임대 모니터</h1>
           <p class="text-[11px] sm:text-xs text-slate-500 truncate" id="headerSyncStatus">
-            단가 1시간 주기 · 임대 08/12/16시 자동수집
+            시세 1시간 주기 · 임대 08/12/16시 자동수집
           </p>
         </div>
       </div>
 
       <!-- Desktop Navigation -->
-      <nav class="hidden md:flex items-center gap-1 bg-slate-100 p-1 rounded-xl" aria-label="주 메뉴">
-        <button type="button" data-tab="prices" class="nav-btn px-3.5 py-1.5 rounded-lg text-sm font-semibold transition">시세·추이</button>
-        <button type="button" data-tab="pricing" class="nav-btn px-3.5 py-1.5 rounded-lg text-sm font-semibold transition">판매단가 계산</button>
-        <button type="button" data-tab="rentals" class="nav-btn px-3.5 py-1.5 rounded-lg text-sm font-semibold transition">임대 공고·미팅</button>
-        <button type="button" data-tab="automation" class="nav-btn px-3.5 py-1.5 rounded-lg text-sm font-semibold transition">자동 수집·연동</button>
+      <nav class="hidden md:flex items-center gap-1 bg-slate-100/90 p-1 rounded-2xl border border-slate-200/60" aria-label="주 메뉴">
+        <button type="button" data-tab="prices" class="nav-btn px-4 py-1.5 rounded-xl text-sm font-semibold transition">시세·추이</button>
+        <button type="button" data-tab="pricing" class="nav-btn px-4 py-1.5 rounded-xl text-sm font-semibold transition">판매단가 계산</button>
+        <button type="button" data-tab="rentals" class="nav-btn px-4 py-1.5 rounded-xl text-sm font-semibold transition">임대 공고·미팅</button>
+        <button type="button" data-tab="automation" class="nav-btn px-4 py-1.5 rounded-xl text-sm font-semibold transition">자동 수집·연동</button>
       </nav>
 
       <div class="flex items-center gap-2 shrink-0">
-        <span class="hidden sm:inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-medium bg-emerald-50 text-emerald-800 border border-emerald-200">
+        <span class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-800 border border-emerald-200/80 tabular-nums">
           <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
           <span id="lastUpdatedBadge">기준: 2026-12-01</span>
         </span>
-        <button type="button" id="btnLockApp" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-xs font-semibold text-slate-700 flex items-center gap-1" title="화면 잠그기"><i data-lucide="lock" class="w-3.5 h-3.5"></i>잠금</button>
+        <button type="button" id="btnLockApp" class="px-3 py-1.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-xs font-semibold text-slate-700 flex items-center gap-1 transition" title="화면 잠그기"><i data-lucide="lock" class="w-3.5 h-3.5"></i>잠금</button>
       </div>
     </div>
   </header>
 
   <!-- Main Content -->
-  <main class="max-w-6xl mx-auto px-4 pt-4 sm:pt-6">
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 pt-5 sm:pt-7">
 
     <!-- ==================== TAB 1: 시세·유통 추이 ==================== -->
     <section id="panel-prices" class="tab-panel space-y-5">
@@ -131,62 +147,62 @@
       </div>
 
       <!-- Beef & Pork Summary Cards: 매입 / 소매 / 차이 -->
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5">
-        <div class="bg-white rounded-2xl p-4 border border-slate-200 shadow-sm space-y-2.5">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <div class="card-clean rounded-2xl p-4 sm:p-5 border-t-4 border-t-emerald-600 space-y-3">
           <div class="flex items-center justify-between">
-            <span class="text-xs font-bold text-emerald-800 bg-emerald-50 px-2.5 py-0.5 rounded-full">1. 매입단가 (도매 경락가)</span>
+            <span class="text-xs font-extrabold text-emerald-800 bg-emerald-50 border border-emerald-200/70 px-2.5 py-1 rounded-lg">1. 매입단가 (도매 경락가)</span>
             <i data-lucide="trending-down" class="w-4 h-4 text-emerald-600"></i>
           </div>
-          <div class="grid grid-cols-2 gap-2 pt-1">
-            <div class="bg-slate-50 rounded-xl p-2.5">
-              <div class="text-[11px] text-slate-500 font-medium">한우 <span class="text-[10px] text-slate-400">(결함·등외 제외)</span></div>
-              <div class="text-lg font-bold text-slate-900 mt-0.5" id="sumBeefBuy">-</div>
-              <div class="text-[11px] font-medium mt-0.5" id="sumBeefBuyDiff">-</div>
+          <div class="grid grid-cols-2 gap-2.5">
+            <div class="bg-slate-50/90 border border-slate-100 rounded-xl p-3">
+              <div class="text-[11px] text-slate-500 font-semibold">한우 <span class="text-[10px] text-slate-400 font-normal">결함·등외 제외</span></div>
+              <div class="text-lg sm:text-xl font-extrabold text-slate-900 mt-1 tabular-nums tracking-tight" id="sumBeefBuy">-</div>
+              <div class="text-[11px] font-semibold mt-1 tabular-nums" id="sumBeefBuyDiff">-</div>
             </div>
-            <div class="bg-slate-50 rounded-xl p-2.5">
-              <div class="text-[11px] text-slate-500 font-medium">돼지 <span class="text-[10px] text-slate-400">(등외·제주 제외)</span></div>
-              <div class="text-lg font-bold text-slate-900 mt-0.5" id="sumPorkBuy">-</div>
-              <div class="text-[11px] font-medium mt-0.5" id="sumPorkBuyDiff">-</div>
-            </div>
-          </div>
-        </div>
-
-        <div class="bg-white rounded-2xl p-4 border border-slate-200 shadow-sm space-y-2.5">
-          <div class="flex items-center justify-between gap-1">
-            <span class="text-xs font-bold text-amber-800 bg-amber-50 px-2.5 py-0.5 rounded-full">2. 소매단가 (축산유통정보)</span>
-            <span id="retailBaseDateBadge" class="text-[11px] font-semibold text-amber-700">-</span>
-          </div>
-          <div class="grid grid-cols-2 gap-2 pt-1">
-            <div class="bg-slate-50 rounded-xl p-2.5">
-              <div class="text-[11px] text-slate-500 font-medium">한우 등심 (1등급)</div>
-              <div class="text-lg font-bold text-slate-900 mt-0.5" id="sumBeefRetail">-</div>
-              <div class="text-[10px] text-slate-400" id="sumBeefRetailKg">-</div>
-              <div class="text-[11px] font-medium mt-0.5" id="sumBeefRetailDiff">-</div>
-            </div>
-            <div class="bg-slate-50 rounded-xl p-2.5">
-              <div class="text-[11px] text-slate-500 font-medium">돼지 삼겹살</div>
-              <div class="text-lg font-bold text-slate-900 mt-0.5" id="sumPorkRetail">-</div>
-              <div class="text-[10px] text-slate-400" id="sumPorkRetailKg">-</div>
-              <div class="text-[11px] font-medium mt-0.5" id="sumPorkRetailDiff">-</div>
+            <div class="bg-slate-50/90 border border-slate-100 rounded-xl p-3">
+              <div class="text-[11px] text-slate-500 font-semibold">돼지 <span class="text-[10px] text-slate-400 font-normal">등외·제주 제외</span></div>
+              <div class="text-lg sm:text-xl font-extrabold text-slate-900 mt-1 tabular-nums tracking-tight" id="sumPorkBuy">-</div>
+              <div class="text-[11px] font-semibold mt-1 tabular-nums" id="sumPorkBuyDiff">-</div>
             </div>
           </div>
         </div>
 
-        <div class="bg-white rounded-2xl p-4 border border-slate-200 shadow-sm space-y-2.5">
+        <div class="card-clean rounded-2xl p-4 sm:p-5 border-t-4 border-t-amber-500 space-y-3">
           <div class="flex items-center justify-between gap-1">
-            <span class="text-xs font-bold text-indigo-800 bg-indigo-50 px-2.5 py-0.5 rounded-full">3. 소매-매입 단가 차이</span>
-            <span id="spreadBaseDateBadge" class="text-[11px] font-semibold text-indigo-700">-</span>
+            <span class="text-xs font-extrabold text-amber-900 bg-amber-50 border border-amber-200/70 px-2.5 py-1 rounded-lg">2. 소매단가 (축산유통정보)</span>
+            <span id="retailBaseDateBadge" class="text-[11px] font-bold text-amber-700 tabular-nums">-</span>
           </div>
-          <div class="grid grid-cols-2 gap-2 pt-1">
-            <div class="bg-slate-50 rounded-xl p-2.5">
-              <div class="text-[11px] text-slate-500 font-medium">한우 단가차</div>
-              <div class="text-lg font-bold text-indigo-700 mt-0.5" id="sumBeefGap">-</div>
-              <div class="text-[11px] text-slate-500 mt-0.5" id="sumBeefRatio">-</div>
+          <div class="grid grid-cols-2 gap-2.5">
+            <div class="bg-slate-50/90 border border-slate-100 rounded-xl p-3">
+              <div class="text-[11px] text-slate-500 font-semibold">한우 등심 (1등급)</div>
+              <div class="text-lg sm:text-xl font-extrabold text-slate-900 mt-1 tabular-nums tracking-tight" id="sumBeefRetail">-</div>
+              <div class="text-[11px] text-slate-400 tabular-nums" id="sumBeefRetailKg">-</div>
+              <div class="text-[11px] font-semibold mt-1 tabular-nums" id="sumBeefRetailDiff">-</div>
             </div>
-            <div class="bg-slate-50 rounded-xl p-2.5">
-              <div class="text-[11px] text-slate-500 font-medium">한돈 단가차</div>
-              <div class="text-lg font-bold text-indigo-700 mt-0.5" id="sumPorkGap">-</div>
-              <div class="text-[11px] text-slate-500 mt-0.5" id="sumPorkRatio">-</div>
+            <div class="bg-slate-50/90 border border-slate-100 rounded-xl p-3">
+              <div class="text-[11px] text-slate-500 font-semibold">돼지 삼겹살</div>
+              <div class="text-lg sm:text-xl font-extrabold text-slate-900 mt-1 tabular-nums tracking-tight" id="sumPorkRetail">-</div>
+              <div class="text-[11px] text-slate-400 tabular-nums" id="sumPorkRetailKg">-</div>
+              <div class="text-[11px] font-semibold mt-1 tabular-nums" id="sumPorkRetailDiff">-</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-clean rounded-2xl p-4 sm:p-5 border-t-4 border-t-indigo-600 space-y-3">
+          <div class="flex items-center justify-between gap-1">
+            <span class="text-xs font-extrabold text-indigo-900 bg-indigo-50 border border-indigo-200/70 px-2.5 py-1 rounded-lg">3. 소매-매입 단가 차이</span>
+            <span id="spreadBaseDateBadge" class="text-[11px] font-bold text-indigo-700 tabular-nums">-</span>
+          </div>
+          <div class="grid grid-cols-2 gap-2.5">
+            <div class="bg-indigo-50/40 border border-indigo-100/80 rounded-xl p-3">
+              <div class="text-[11px] text-slate-600 font-semibold">한우 단가차</div>
+              <div class="text-lg sm:text-xl font-extrabold text-indigo-700 mt-1 tabular-nums tracking-tight" id="sumBeefGap">-</div>
+              <div class="text-[11px] text-slate-500 font-medium mt-1 tabular-nums" id="sumBeefRatio">-</div>
+            </div>
+            <div class="bg-indigo-50/40 border border-indigo-100/80 rounded-xl p-3">
+              <div class="text-[11px] text-slate-600 font-semibold">한돈 단가차</div>
+              <div class="text-lg sm:text-xl font-extrabold text-indigo-700 mt-1 tabular-nums tracking-tight" id="sumPorkGap">-</div>
+              <div class="text-[11px] text-slate-500 font-medium mt-1 tabular-nums" id="sumPorkRatio">-</div>
             </div>
           </div>
         </div>
@@ -508,31 +524,37 @@
     </section>
 
     <!-- ==================== TAB 3: 정육매장 임대 공고·미팅 ==================== -->
-    <section id="panel-rentals" class="tab-panel active space-y-4">
+    <section id="panel-rentals" class="tab-panel active space-y-5">
       <!-- Nationwide Coop Crawler Status Banner -->
-      <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
-        <div class="bg-emerald-900 text-white rounded-2xl p-3.5 shadow-sm">
-          <div class="text-[11px] text-emerald-200 font-medium">전수 수집 엔진</div>
-          <div class="text-base sm:text-lg font-bold mt-0.5" id="statCoopsScanned">950개 농협 사이트 탑재</div>
-          <div class="text-[11px] text-emerald-300 mt-0.5">수수료매장·축산코너·정육코너·임대 전용</div>
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+        <div class="bg-gradient-to-br from-emerald-800 to-teal-900 text-white rounded-2xl p-4 shadow-sm flex flex-col justify-between">
+          <div class="text-[11px] text-emerald-200 font-semibold">전수 수집 엔진</div>
+          <div class="text-base sm:text-lg font-extrabold mt-1 tabular-nums tracking-tight" id="statCoopsScanned">949개 농협 사이트 탑재</div>
+          <div class="text-[11px] text-emerald-200/90 mt-1">수수료매장·축산·정육코너·임대</div>
         </div>
-        <div class="bg-white rounded-2xl p-3.5 border border-slate-200 shadow-sm">
-          <div class="text-[11px] text-slate-500 font-medium">우선권역 공고</div>
-          <div class="text-lg font-bold text-emerald-700 mt-0.5" id="statPriorityCount">-</div>
+        <div class="card-clean rounded-2xl p-4 flex flex-col justify-between">
+          <div class="flex items-center justify-between">
+            <span class="text-[11px] text-slate-500 font-semibold">우선권역 공고</span>
+            <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+          </div>
+          <div class="text-xl sm:text-2xl font-extrabold text-emerald-700 mt-1 tabular-nums" id="statPriorityCount">-</div>
           <div class="text-[11px] text-slate-400 mt-0.5">전남·전북·충남·충북</div>
         </div>
-        <div class="bg-white rounded-2xl p-3.5 border border-slate-200 shadow-sm">
-          <div class="text-[11px] text-slate-500 font-medium">미팅 예정 / 관심</div>
-          <div class="text-lg font-bold text-indigo-700 mt-0.5" id="statMeetingCount">-</div>
+        <div class="card-clean rounded-2xl p-4 flex flex-col justify-between">
+          <div class="flex items-center justify-between">
+            <span class="text-[11px] text-slate-500 font-semibold">미팅 예정 / 관심</span>
+            <span class="w-2 h-2 rounded-full bg-indigo-500"></span>
+          </div>
+          <div class="text-xl sm:text-2xl font-extrabold text-indigo-700 mt-1 tabular-nums" id="statMeetingCount">-</div>
           <div class="text-[11px] text-slate-400 mt-0.5">전체 공고 중 진행건</div>
         </div>
-        <div class="bg-white rounded-2xl p-3.5 border border-slate-200 shadow-sm">
+        <div class="card-clean rounded-2xl p-4 flex flex-col justify-between">
           <div class="flex items-center justify-between gap-1.5">
-            <div class="text-[11px] text-slate-500 font-medium">자동 수집 시각 (KST)</div>
-            <button type="button" id="btnOpenScrapeHealth" class="px-2 py-0.5 rounded border border-amber-400 bg-amber-50 hover:bg-amber-100 text-[11px] font-bold text-amber-900 transition shrink-0" title="실패·미탐지 농협 사이트 메모 목록 보기">실패·미탐지</button>
+            <div class="text-[11px] text-slate-500 font-semibold">자동 수집 (KST)</div>
+            <button type="button" id="btnOpenScrapeHealth" class="px-2 py-0.5 rounded-md border border-rose-300 bg-rose-50 hover:bg-rose-100 text-[11px] font-bold text-rose-800 transition shrink-0" title="미작동·미탐지 농협 사이트 목록 보기">미작동·미탐지</button>
           </div>
-          <div class="text-base sm:text-lg font-bold text-slate-900 mt-0.5">08 · 12 · 16시</div>
-          <div class="text-[11px] text-slate-400 mt-0.5" id="statRentalUpdated">매일 3회 자동 갱신</div>
+          <div class="text-lg sm:text-xl font-extrabold text-slate-900 mt-1 tabular-nums">08 · 12 · 16시</div>
+          <div class="text-[11px] text-slate-400 mt-0.5 tabular-nums truncate" id="statRentalUpdated">매일 3회 자동 갱신</div>
         </div>
       </div>
 
@@ -580,24 +602,25 @@
       </div>
 
       <!-- Top Controls -->
-      <div class="bg-white rounded-2xl p-4 border border-slate-200 shadow-sm space-y-3">
-        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+      <div class="card-clean rounded-2xl p-4 sm:p-5 space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
           <div>
-            <h2 class="text-base font-bold text-slate-900">전국 농협 하나로마트 정육·축산 임대/수수료매장 공고</h2>
-            <p class="text-xs text-slate-500 mt-0.5">매일 <strong class="text-emerald-700">08:00 · 12:00 · 16:00 (KST)</strong> 자동 검색 · 전남·전북·충남·충북 우선 표시</p>
+            <h2 class="text-base sm:text-lg font-extrabold text-slate-900 tracking-tight">전국 농협 하나로마트 공고 목록</h2>
+            <p class="text-xs text-slate-500 mt-0.5">매일 <strong class="text-emerald-700">08:00 · 12:00 · 16:00 (KST)</strong> 서프샤크 한국 VPN 자동 수집 · 3개 분야 비중복 분류</p>
           </div>
-          <button type="button" id="btnOpenAddRental" class="px-3.5 py-2 rounded-xl bg-emerald-700 text-white text-xs sm:text-sm font-semibold hover:bg-emerald-800 transition flex items-center justify-center gap-1.5 shrink-0">
+          <button type="button" id="btnOpenAddRental" class="px-4 py-2 rounded-xl bg-emerald-700 text-white text-xs sm:text-sm font-bold hover:bg-emerald-800 shadow-xs transition flex items-center justify-center gap-1.5 shrink-0">
             <i data-lucide="plus" class="w-4 h-4"></i>
             공고 직접 등록
           </button>
         </div>
 
-        <!-- Category Split Filter (비중복 구분: 수수료·정육·코너 vs 일반 임대) -->
-        <div class="flex flex-wrap items-center gap-2 pt-0.5" id="rentalCategoryBar">
-          <button type="button" data-rcat="all" class="rcat-chip px-3.5 py-1.5 rounded-xl text-xs font-bold border transition bg-slate-900 text-white border-slate-900">전체 <span class="ml-1 opacity-80" id="catCountAll">0</span></button>
-          <button type="button" data-rcat="corner" class="rcat-chip px-3.5 py-1.5 rounded-xl text-xs font-bold border transition bg-indigo-50 text-indigo-800 border-indigo-200 hover:bg-indigo-100">수수료 · 정육 · 코너 <span class="ml-1 opacity-80" id="catCountCorner">0</span></button>
-          <button type="button" data-rcat="lease" class="rcat-chip px-3.5 py-1.5 rounded-xl text-xs font-bold border transition bg-amber-50 text-amber-900 border-amber-200 hover:bg-amber-100">일반 임대 <span class="ml-1 opacity-80" id="catCountLease">0</span></button>
-          <span class="text-[11px] text-slate-400 ml-auto hidden sm:inline">※ 수수료·정육·코너와 일반 임대는 중복되지 않게 분리 표시됩니다</span>
+        <!-- 3-Way Category Split Filter (비중복 구분: 정육·축산 / 수수료·코너 / 일반 임대) -->
+        <div class="bg-slate-50/90 border border-slate-200/80 rounded-2xl p-2 flex flex-wrap items-center gap-1.5" id="rentalCategoryBar">
+          <button type="button" data-rcat="all" class="rcat-chip px-3.5 py-2 rounded-xl text-xs font-bold border transition bg-slate-900 text-white border-slate-900">전체 <span class="ml-1 tabular-nums opacity-80" id="catCountAll">0건</span></button>
+          <button type="button" data-rcat="meat" class="rcat-chip px-3.5 py-2 rounded-xl text-xs font-bold border transition bg-emerald-50 text-emerald-900 border-emerald-200 hover:bg-emerald-100">🥩 정육 · 축산 <span class="ml-1 tabular-nums opacity-80" id="catCountMeat">0건</span></button>
+          <button type="button" data-rcat="fee_corner" class="rcat-chip px-3.5 py-2 rounded-xl text-xs font-bold border transition bg-indigo-50 text-indigo-800 border-indigo-200 hover:bg-indigo-100">🏪 수수료 · 코너 <span class="ml-1 tabular-nums opacity-80" id="catCountFeeCorner">0건</span></button>
+          <button type="button" data-rcat="lease" class="rcat-chip px-3.5 py-2 rounded-xl text-xs font-bold border transition bg-amber-50 text-amber-900 border-amber-200 hover:bg-amber-100">🏢 일반 임대 <span class="ml-1 tabular-nums opacity-80" id="catCountLease">0건</span></button>
+          <span class="text-[11px] text-slate-400 ml-auto pr-1 hidden lg:inline">※ 중복 없이 3개 분야로 분리됩니다</span>
         </div>
 
         <!-- Region Filter Chips (17개 시·도 개별 분리) -->
@@ -1295,8 +1318,8 @@
       document.querySelectorAll('.nav-btn').forEach(btn => {
         const active = btn.dataset.tab === tabName;
         btn.className = active
-          ? 'nav-btn px-3.5 py-1.5 rounded-lg text-sm font-semibold transition bg-white text-emerald-800 shadow-sm'
-          : 'nav-btn px-3.5 py-1.5 rounded-lg text-sm font-semibold transition text-slate-600 hover:text-slate-900';
+          ? 'nav-btn px-4 py-1.5 rounded-xl text-sm font-bold transition bg-white text-emerald-800 shadow-xs'
+          : 'nav-btn px-4 py-1.5 rounded-xl text-sm font-semibold transition text-slate-600 hover:text-slate-900';
       });
 
       document.querySelectorAll('.mobile-nav-btn').forEach(btn => {
@@ -1831,8 +1854,21 @@
 
     function getRentalCategory(item) {
       if (!item) return 'lease';
-      if (item.category === 'corner' || item.category === 'lease') return item.category;
-      return /수수료|정육|코너/.test(item.title || '') ? 'corner' : 'lease';
+      if (item.category === 'meat' || item.category === 'fee_corner' || item.category === 'lease') return item.category;
+      const t = item.title || '';
+      if (/정육|축산/.test(t)) return 'meat';
+      if (/수수료|코너/.test(t)) return 'fee_corner';
+      return 'lease';
+    }
+
+    function getCategoryBadgeHtml(cat) {
+      if (cat === 'meat') {
+        return '<span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-emerald-100 text-emerald-900 border border-emerald-200">정육·축산</span>';
+      }
+      if (cat === 'fee_corner') {
+        return '<span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-indigo-100 text-indigo-800 border border-indigo-200">수수료·코너</span>';
+      }
+      return '<span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-amber-100 text-amber-900 border border-amber-200">일반 임대</span>';
     }
 
     function getProvinceCounts() {
@@ -1964,18 +2000,21 @@
           return;
         }
         listEl.innerHTML = items.map(item => `
-          <div class="p-3.5 rounded-xl bg-emerald-50/70 border border-emerald-200 space-y-1.5">
+          <div class="p-3.5 rounded-xl bg-white border border-slate-200 hover:border-emerald-300 shadow-2xs transition space-y-2">
             <div class="flex items-center justify-between gap-2 flex-wrap">
               <div class="flex items-center gap-1.5 min-w-0">
-                <span class="px-2 py-0.5 rounded text-[11px] font-bold bg-emerald-700 text-white shrink-0">${escapeHtml(FULL_LABEL[normalizeProvinceName(item)] || item.region)}</span>
-                <span class="px-1.5 py-0.5 rounded text-[10px] font-bold ${(item.lifecycle || '게시중') === '게시중' ? 'bg-sky-100 text-sky-800' : 'bg-purple-100 text-purple-800'} shrink-0">${escapeHtml(item.lifecycle || '게시중')}</span>
-                <span class="text-xs font-bold text-slate-900 truncate">${escapeHtml(item.org)}</span>
+                <span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-slate-800 text-white shrink-0">${escapeHtml(FULL_LABEL[normalizeProvinceName(item)] || item.region)}</span>
+                ${getCategoryBadgeHtml(getRentalCategory(item))}
+                <span class="px-1.5 py-0.5 rounded-md text-[10px] font-bold ${(item.lifecycle || '게시중') === '게시중' ? 'bg-sky-100 text-sky-800' : 'bg-slate-100 text-slate-600'} shrink-0">${escapeHtml(item.lifecycle || '게시중')}</span>
               </div>
-              <span class="text-[11px] text-slate-500 shrink-0">공고 ${escapeHtml(item.date)} · 마감 ${escapeHtml(item.disappearedAt || addDaysStr(item.date, 10))}</span>
+              <span class="text-[11px] text-slate-500 tabular-nums shrink-0">공고 ${escapeHtml(item.date)} · 마감 ${escapeHtml(item.disappearedAt || addDaysStr(item.date, 10))}</span>
             </div>
-            <div class="flex items-center justify-between gap-2">
-              <p class="text-xs sm:text-sm font-semibold text-slate-800">${escapeHtml(item.title)}</p>
-              ${item.url ? `<a href="${safeExternalUrl(item.url)}" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" class="px-2.5 py-1.5 rounded-lg bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-bold shrink-0">공고 보기 ↗</a>` : ''}
+            <div class="flex items-start justify-between gap-3">
+              <div class="min-w-0">
+                <p class="text-sm font-bold text-slate-900 leading-snug">${escapeHtml(item.title)}</p>
+                <p class="text-xs font-medium text-slate-500 mt-0.5 truncate">${escapeHtml(item.org)}</p>
+              </div>
+              ${item.url ? `<a href="${safeExternalUrl(item.url)}" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" class="px-3 py-1.5 rounded-lg bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-bold shrink-0">원문 ↗</a>` : ''}
             </div>
           </div>
         `).join('');
@@ -2204,32 +2243,39 @@
         elUpd.textContent = '최근: ' + state.data.rentalsUpdatedAt;
       }
 
-      // Update category split bar counts & styles
+      // Update 3-way category split bar counts & styles
       const allBase = state.data.rentals || [];
       const visibleBase = state.hideExpired ? allBase.filter(r => !isExpiredNotice(r)) : allBase;
-      const cornerCnt = visibleBase.filter(r => getRentalCategory(r) === 'corner').length;
+      const meatCnt = visibleBase.filter(r => getRentalCategory(r) === 'meat').length;
+      const feeCnt = visibleBase.filter(r => getRentalCategory(r) === 'fee_corner').length;
       const leaseCnt = visibleBase.filter(r => getRentalCategory(r) === 'lease').length;
       const elCatAll = document.getElementById('catCountAll');
-      const elCatCorner = document.getElementById('catCountCorner');
+      const elCatMeat = document.getElementById('catCountMeat');
+      const elCatFee = document.getElementById('catCountFeeCorner');
       const elCatLease = document.getElementById('catCountLease');
       if (elCatAll) elCatAll.textContent = visibleBase.length + '건';
-      if (elCatCorner) elCatCorner.textContent = cornerCnt + '건';
+      if (elCatMeat) elCatMeat.textContent = meatCnt + '건';
+      if (elCatFee) elCatFee.textContent = feeCnt + '건';
       if (elCatLease) elCatLease.textContent = leaseCnt + '건';
       document.querySelectorAll('.rcat-chip').forEach(btn => {
         const cat = btn.dataset.rcat;
         const active = cat === state.categoryFilter;
         if (cat === 'all') {
           btn.className = active
-            ? 'rcat-chip px-3.5 py-1.5 rounded-xl text-xs font-bold border transition bg-slate-900 text-white border-slate-900 shadow-xs'
-            : 'rcat-chip px-3.5 py-1.5 rounded-xl text-xs font-semibold border transition bg-white text-slate-700 border-slate-300 hover:bg-slate-50';
-        } else if (cat === 'corner') {
+            ? 'rcat-chip px-3.5 py-2 rounded-xl text-xs font-bold border transition bg-slate-900 text-white border-slate-900 shadow-xs'
+            : 'rcat-chip px-3.5 py-2 rounded-xl text-xs font-semibold border transition bg-white text-slate-700 border-slate-200 hover:bg-slate-100';
+        } else if (cat === 'meat') {
           btn.className = active
-            ? 'rcat-chip px-3.5 py-1.5 rounded-xl text-xs font-bold border transition bg-indigo-700 text-white border-indigo-700 shadow-xs'
-            : 'rcat-chip px-3.5 py-1.5 rounded-xl text-xs font-bold border transition bg-indigo-50 text-indigo-800 border-indigo-200 hover:bg-indigo-100';
+            ? 'rcat-chip px-3.5 py-2 rounded-xl text-xs font-bold border transition bg-emerald-700 text-white border-emerald-700 shadow-xs'
+            : 'rcat-chip px-3.5 py-2 rounded-xl text-xs font-bold border transition bg-white text-emerald-800 border-emerald-200 hover:bg-emerald-50';
+        } else if (cat === 'fee_corner') {
+          btn.className = active
+            ? 'rcat-chip px-3.5 py-2 rounded-xl text-xs font-bold border transition bg-indigo-700 text-white border-indigo-700 shadow-xs'
+            : 'rcat-chip px-3.5 py-2 rounded-xl text-xs font-bold border transition bg-white text-indigo-800 border-indigo-200 hover:bg-indigo-50';
         } else {
           btn.className = active
-            ? 'rcat-chip px-3.5 py-1.5 rounded-xl text-xs font-bold border transition bg-amber-600 text-white border-amber-600 shadow-xs'
-            : 'rcat-chip px-3.5 py-1.5 rounded-xl text-xs font-bold border transition bg-amber-50 text-amber-900 border-amber-200 hover:bg-amber-100';
+            ? 'rcat-chip px-3.5 py-2 rounded-xl text-xs font-bold border transition bg-amber-600 text-white border-amber-600 shadow-xs'
+            : 'rcat-chip px-3.5 py-2 rounded-xl text-xs font-bold border transition bg-white text-amber-900 border-amber-200 hover:bg-amber-50';
         }
       });
 
@@ -2270,75 +2316,88 @@
         const expired = isExpiredNotice(item);
         const elapsedYears = getNoticeElapsedYears(item);
         const itemCat = getRentalCategory(item);
-        const catBadgeHtml = itemCat === 'corner'
-          ? '<span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-indigo-100 text-indigo-800 border border-indigo-200">수수료·정육·코너</span>'
-          : '<span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-amber-100 text-amber-900 border border-amber-200">일반 임대</span>';
+        const catBadgeHtml = getCategoryBadgeHtml(itemCat);
         const regionBadge = isPriority
-          ? 'bg-emerald-100 text-emerald-800 border border-emerald-200'
+          ? 'bg-emerald-50 text-emerald-800 border border-emerald-200'
           : 'bg-slate-100 text-slate-700 border border-slate-200';
         const statusColors = {
-          '미확인': 'bg-amber-50 text-amber-800 border-amber-200',
-          '관심': 'bg-sky-50 text-sky-800 border-sky-200',
-          '미팅 예정': 'bg-indigo-50 text-indigo-800 border-indigo-200',
+          '미확인': 'bg-white text-slate-700 border-slate-300',
+          '관심': 'bg-sky-50 text-sky-800 border-sky-300',
+          '미팅 예정': 'bg-indigo-50 text-indigo-800 border-indigo-300',
           '완료/제외': 'bg-slate-100 text-slate-500 border-slate-200'
         };
-        const cardBgBorder = expired
-          ? 'bg-rose-50/80 border-rose-300'
-          : (isPriority ? 'bg-white border-emerald-200' : 'bg-white border-slate-200');
+        const leftStripe = expired
+          ? 'border-l-slate-300 bg-white/85'
+          : itemCat === 'meat'
+            ? 'border-l-emerald-600 bg-white'
+            : itemCat === 'fee_corner'
+              ? 'border-l-indigo-500 bg-white'
+              : 'border-l-amber-500 bg-white';
         const rebidBadgeHtml = elapsedYears >= 1 ? `
-          <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-md text-[11px] font-extrabold bg-yellow-200 text-amber-950 border-2 border-yellow-500 shadow-xs" title="계약 갱신 시기 도래: 입찰 시도 또는 입점 제안 추천">
-            <span class="inline-flex items-center justify-center w-4 h-4 rounded-xs bg-yellow-400 border border-amber-700 text-amber-950 text-[11px] leading-none font-black">✓</span>
-            <span>${elapsedYears >= 2 ? '2년 이상 경과 · 재입찰/제안 추천' : '1년 경과 · 입찰/제안 추천'}</span>
+          <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[11px] font-bold bg-amber-100 text-amber-950 border border-amber-300" title="계약 갱신 시기 도래: 입찰 시도 또는 입점 제안 추천">
+            <span>✓ ${elapsedYears >= 2 ? '2년+ 재입찰 추천' : '1년 경과 · 제안 추천'}</span>
           </span>
         ` : '';
-        const expiredBadgeHtml = expired
-          ? `<span class="px-2 py-0.5 rounded-md text-[11px] font-extrabold bg-rose-600 text-white">기간 만료</span>`
-          : '';
+        const lifecyclePill = (item.lifecycle || '게시중') === '게시중' && !expired
+          ? `<button type="button" data-toggle-lifecycle="${item.id}" class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-sky-100 text-sky-800 border border-sky-200 hover:bg-sky-200 transition" title="클릭하여 상태 전환">게시중</button>`
+          : `<button type="button" data-toggle-lifecycle="${item.id}" class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-slate-100 text-slate-500 border border-slate-200 hover:bg-slate-200 transition" title="클릭하여 상태 전환">마감·임대중</button>`;
         return `
-          <article class="${cardBgBorder} rounded-2xl p-4 border shadow-sm space-y-3 transition">
-            <div class="flex items-start justify-between gap-2">
-              <div class="space-y-1.5 min-w-0">
-                <div class="flex flex-wrap items-center gap-1.5">
-                  <span class="px-2 py-0.5 rounded-md text-[11px] font-bold ${regionBadge}">${escapeHtml(item.region)}${isPriority ? ' ★' : ''}</span>
-                  ${catBadgeHtml}
-                  ${expiredBadgeHtml}
-                  ${rebidBadgeHtml}
-                  <button type="button" data-toggle-lifecycle="${item.id}" class="px-2 py-0.5 rounded-md text-[11px] font-bold border ${(item.lifecycle || '게시중') === '게시중' ? 'bg-sky-50 text-sky-800 border-sky-200' : 'bg-rose-100 text-rose-800 border-rose-300'}" title="클릭하여 게시중/임대중 상태 전환">${escapeHtml(item.lifecycle || '게시중')}</button>
-                  <span class="text-xs font-semibold ${expired ? 'text-rose-900' : 'text-slate-600'}">${escapeHtml(item.org)}</span>
-                  <span class="text-xs ${expired ? 'text-rose-700 font-semibold' : 'text-slate-400'}">· 공고 ${escapeHtml(item.date)}${' / 마감 ' + escapeHtml(item.disappearedAt || addDaysStr(item.date, 10))}${item.renewalDue ? ' · 재공고예상 ' + escapeHtml(item.renewalDue) : ''}</span>
-                </div>
-                <h3 class="text-sm sm:text-base font-bold ${expired ? 'text-rose-950' : 'text-slate-900'} leading-snug">${escapeHtml(item.title)}</h3>
+          <article class="${leftStripe} rounded-2xl border border-slate-200/90 border-l-4 p-4 sm:p-5 shadow-[0_1px_2px_rgba(15,23,42,0.04)] hover:shadow-md hover:border-slate-300 transition space-y-3">
+            <!-- Row 1: Metadata & Dates -->
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div class="flex flex-wrap items-center gap-1.5">
+                <span class="px-2 py-0.5 rounded-md text-[11px] font-bold ${regionBadge}">${escapeHtml(item.region)}${isPriority ? ' ★' : ''}</span>
+                ${catBadgeHtml}
+                ${lifecyclePill}
+                ${rebidBadgeHtml}
               </div>
-              <div class="flex flex-wrap items-center justify-end gap-1.5 shrink-0">
-                <button type="button" data-edit-rental="${item.id}" class="px-2.5 py-1.5 rounded-lg bg-amber-100 hover:bg-amber-200 border border-amber-300 text-xs font-bold text-amber-900" title="날짜·시간·제목·내용 직접 수정">
-                  수정
-                </button>
-                ${item.url ? `
-                  <a href="${safeExternalUrl(item.url)}" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" class="px-2.5 py-1.5 rounded-lg bg-emerald-700 hover:bg-emerald-800 text-xs font-semibold text-white">
-                    게시물 ↗
-                  </a>
-                  <a href="${getRootHomepageUrl(item.sourceSiteUrl || item.url)}" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" class="px-2.5 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-xs font-semibold text-slate-700" title="게시물 직통이 차단될 때 대표 홈페이지로 이동">
-                    홈피 ↗
-                  </a>
-                ` : ''}
-                <button type="button" data-del-rental="${item.id}" class="px-2 py-1.5 rounded-lg bg-white/80 hover:bg-rose-100 border border-slate-200 text-xs font-semibold text-slate-500 hover:text-rose-700" title="이 공고 숨기기/삭제">✕</button>
+              <div class="text-xs text-slate-500 tabular-nums font-medium">
+                공고 <strong class="text-slate-700">${escapeHtml(item.date || '-')}</strong>
+                <span class="mx-1 text-slate-300">|</span>
+                마감 ${escapeHtml(item.disappearedAt || addDaysStr(item.date, 10) || '-')}
+                ${item.renewalDue ? `<span class="hidden sm:inline text-slate-400"> · 재공고예상 ${escapeHtml(item.renewalDue)}</span>` : ''}
               </div>
             </div>
 
-            <div class="grid grid-cols-1 sm:grid-cols-12 gap-2 pt-2 border-t ${expired ? 'border-rose-200/80' : 'border-slate-100'}">
+            <!-- Row 2: Title, Org, Actions -->
+            <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-3">
+              <div class="min-w-0 space-y-1">
+                <h3 class="text-[15px] sm:text-base font-extrabold ${expired ? 'text-slate-700' : 'text-slate-900'} leading-snug tracking-tight">${escapeHtml(item.title)}</h3>
+                <div class="text-xs font-semibold text-slate-500 flex items-center gap-1.5">
+                  <span>${escapeHtml(item.org)}</span>
+                </div>
+              </div>
+              <div class="flex flex-wrap items-center gap-1.5 shrink-0">
+                ${item.url ? `
+                  <a href="${safeExternalUrl(item.url)}" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" class="px-3 py-1.5 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-xs font-bold text-white shadow-2xs transition">
+                    게시물 ↗
+                  </a>
+                  <a href="${getRootHomepageUrl(item.sourceSiteUrl || item.url)}" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" class="px-2.5 py-1.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-xs font-semibold text-slate-700 transition" title="게시물 직통이 차단될 때 대표 홈페이지로 이동">
+                    홈피
+                  </a>
+                ` : ''}
+                <button type="button" data-edit-rental="${item.id}" class="px-2.5 py-1.5 rounded-xl bg-white hover:bg-slate-100 border border-slate-200 text-xs font-semibold text-slate-600 transition" title="날짜·시간·제목·내용 직접 수정">
+                  수정
+                </button>
+                <button type="button" data-del-rental="${item.id}" class="px-2 py-1.5 rounded-xl bg-white hover:bg-rose-50 border border-slate-200 text-xs font-semibold text-slate-400 hover:text-rose-600 hover:border-rose-200 transition" title="이 공고 숨기기/삭제">✕</button>
+              </div>
+            </div>
+
+            <!-- Row 3: Compact Meeting & Memo Strip -->
+            <div class="grid grid-cols-1 sm:grid-cols-12 gap-2 p-2 rounded-xl bg-slate-50/90 border border-slate-200/70">
               <div class="sm:col-span-2">
                 <select data-rental-status="${item.id}" class="w-full px-2.5 py-1.5 rounded-lg text-xs font-bold border ${statusColors[item.status] || statusColors['미확인']}">
                   ${['미확인', '관심', '미팅 예정', '완료/제외'].map(st => `<option value="${st}" ${item.status === st ? 'selected' : ''}>${st}</option>`).join('')}
                 </select>
               </div>
               <div class="sm:col-span-3">
-                <input type="date" data-rental-mdate="${item.id}" value="${escapeHtml(item.meetingDate || '')}" class="w-full px-2.5 py-1.5 rounded-lg text-xs border border-slate-300 bg-white text-slate-700" title="미팅 예정일" />
+                <input type="date" data-rental-mdate="${item.id}" value="${escapeHtml(item.meetingDate || '')}" class="w-full px-2.5 py-1.5 rounded-lg text-xs border border-slate-200 bg-white text-slate-700 tabular-nums" title="미팅 예정일" />
               </div>
               <div class="sm:col-span-2">
-                <input type="time" data-rental-mtime="${item.id}" value="${escapeHtml(item.meetingTime || '')}" class="w-full px-2.5 py-1.5 rounded-lg text-xs border border-slate-300 bg-white text-slate-700" title="미팅 예정 시간" />
+                <input type="time" data-rental-mtime="${item.id}" value="${escapeHtml(item.meetingTime || '')}" class="w-full px-2.5 py-1.5 rounded-lg text-xs border border-slate-200 bg-white text-slate-700 tabular-nums" title="미팅 예정 시간" />
               </div>
               <div class="sm:col-span-5">
-                <input type="text" data-rental-memo="${item.id}" value="${escapeHtml(item.memo || '')}" placeholder="담당자 연락처, 보증금/수수료 조건, 미팅 메모..." class="w-full px-2.5 py-1.5 rounded-lg text-xs border border-slate-300 bg-white text-slate-700" />
+                <input type="text" data-rental-memo="${item.id}" value="${escapeHtml(item.memo || '')}" placeholder="담당자 연락처, 보증금/수수료 조건, 미팅 메모..." class="w-full px-2.5 py-1.5 rounded-lg text-xs border border-slate-200 bg-white text-slate-700" />
               </div>
             </div>
           </article>
