@@ -42,7 +42,7 @@ ERROR_MARKERS = (
 )
 
 SINGLE_POST_RE = re.compile(
-    r"(document_srl=|artclview|/article/|read_form|bmode=view|_read\.html|mode=detail|boardseq=|view\.do|view\.php|[?&]no=\d+|[?&]idx=\d+)",
+    r"(document_srl=|artclview|/article/|read_form|bmode=view|_read\.html|mode=detail|boardseq=|(?:/|^)view\.do|(?:/|^)view\.php|[?&]no=\d+|[?&]idx=\d+)",
     re.IGNORECASE,
 )
 

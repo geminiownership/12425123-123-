@@ -66,7 +66,7 @@ CLOSED_HINTS = ("마감", "종료", "선정결과", "낙찰", "개찰결과", "�
 EXCLUDE_CHUKHYUP = ("축협", "축산농협", "낙농", "양돈", "양계", "우유")
 
 SINGLE_POST_RE = re.compile(
-    r"(document_srl=|artclview|/article/|read_form|bmode=view|_read\.html|mode=detail|boardseq=|view\.do|view\.php|[?&]no=\d+|[?&]idx=\d+)",
+    r"(document_srl=|artclview|/article/|read_form|bmode=view|_read\.html|mode=detail|boardseq=|(?:/|^)view\.do|(?:/|^)view\.php|[?&]no=\d+|[?&]idx=\d+)",
     re.IGNORECASE,
 )
 
