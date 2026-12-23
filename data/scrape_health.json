@@ -1,50 +1,15 @@
 {
-  "checkedAt": "2026-12-23 12:09 KST",
+  "checkedAt": "2026-12-23 15:40 KST",
+  "vpnVerified": true,
   "summary": {
-    "total": 946,
-    "ok": 862,
-    "ok_rate_pct": 91.1,
-    "no_board": 31,
-    "board_error": 1,
-    "blocked_or_error": 52
+    "total": 949,
+    "ok": 881,
+    "ok_rate_pct": 92.8,
+    "no_board": 23,
+    "board_error": 0,
+    "blocked_or_error": 45
   },
   "failed_sites": [
-    {
-      "name": "곤명농협",
-      "region": "경남",
-      "url": "http://www.gonmyeong.nonghyupi.com/xe/?mid=m6_1",
-      "status": "blocked_or_error",
-      "boards_found": 0,
-      "boards_ok": 0,
-      "matched": 0
-    },
-    {
-      "name": "양남농협",
-      "region": "경북",
-      "url": "http://yangnam.nonghyupi.com/xe/index.php?mid=m6_1",
-      "status": "blocked_or_error",
-      "boards_found": 0,
-      "boards_ok": 0,
-      "matched": 0
-    },
-    {
-      "name": "금마농협",
-      "region": "전북",
-      "url": "http://www.ikgeumma.com/ver3/community/community1_read.html?iSeq=208&start=0&sSearchStr=&sSearchType=",
-      "status": "blocked_or_error",
-      "boards_found": 0,
-      "boards_ok": 0,
-      "matched": 0
-    },
-    {
-      "name": "삽교농협",
-      "region": "충남",
-      "url": "http://sapgyo.nonghyupi.com/xe/index.php?mid=m7_1",
-      "status": "blocked_or_error",
-      "boards_found": 0,
-      "boards_ok": 0,
-      "matched": 0
-    },
     {
       "name": "대관령농협",
       "region": "강원",
@@ -172,18 +137,18 @@
       "matched": 0
     },
     {
-      "name": "웅천농협",
+      "name": "구산농협",
       "region": "경남",
-      "url": "http://uckimchi.nonghyup.com",
+      "url": "http://www.gusanbank.com",
       "status": "blocked_or_error",
       "boards_found": 0,
       "boards_ok": 0,
       "matched": 0
     },
     {
-      "name": "구산농협",
+      "name": "웅천농협",
       "region": "경남",
-      "url": "http://www.gusanbank.com",
+      "url": "http://uckimchi.nonghyup.com",
       "status": "blocked_or_error",
       "boards_found": 0,
       "boards_ok": 0,
@@ -226,15 +191,6 @@
       "matched": 0
     },
     {
-      "name": "동문경농협",
-      "region": "경북",
-      "url": "http://www.sdnh.co.kr",
-      "status": "blocked_or_error",
-      "boards_found": 0,
-      "boards_ok": 0,
-      "matched": 0
-    },
-    {
       "name": "새청도농협",
       "region": "경북",
       "url": "http://sanseonh.nonghyup.com",
@@ -244,9 +200,9 @@
       "matched": 0
     },
     {
-      "name": "김천혁신농협",
+      "name": "동문경농협",
       "region": "경북",
-      "url": "http://nam.nonghyupi.com",
+      "url": "http://www.sdnh.co.kr",
       "status": "blocked_or_error",
       "boards_found": 0,
       "boards_ok": 0,
@@ -262,18 +218,18 @@
       "matched": 0
     },
     {
-      "name": "함창농협",
-      "region": "경북",
-      "url": "http://hc.nonghyup.com",
+      "name": "광주비아농협",
+      "region": "광주",
+      "url": "http://bia.nonghyup.com",
       "status": "blocked_or_error",
       "boards_found": 0,
       "boards_ok": 0,
       "matched": 0
     },
     {
-      "name": "광주비아농협",
-      "region": "광주",
-      "url": "http://bia.nonghyup.com",
+      "name": "함창농협",
+      "region": "경북",
+      "url": "http://hc.nonghyup.com",
       "status": "blocked_or_error",
       "boards_found": 0,
       "boards_ok": 0,
@@ -298,45 +254,9 @@
       "matched": 0
     },
     {
-      "name": "오천농협",
-      "region": "경북",
-      "url": "http://www.ocheon.nonghyupi.com/xe/",
-      "status": "blocked_or_error",
-      "boards_found": 0,
-      "boards_ok": 0,
-      "matched": 0
-    },
-    {
-      "name": "은척농협",
-      "region": "경북",
-      "url": "http://www.euncheok.nong21.co.kr/xe/",
-      "status": "blocked_or_error",
-      "boards_found": 0,
-      "boards_ok": 0,
-      "matched": 0
-    },
-    {
       "name": "세종전의농협",
       "region": "세종",
       "url": "http://jeoneui.nonghyup.com",
-      "status": "blocked_or_error",
-      "boards_found": 0,
-      "boards_ok": 0,
-      "matched": 0
-    },
-    {
-      "name": "동군산농협",
-      "region": "전북",
-      "url": "http://dgs.nonghyup.com",
-      "status": "blocked_or_error",
-      "boards_found": 0,
-      "boards_ok": 0,
-      "matched": 0
-    },
-    {
-      "name": "조마농협",
-      "region": "경북",
-      "url": "http://joma.nonghyupi.com",
       "status": "blocked_or_error",
       "boards_found": 0,
       "boards_ok": 0,
@@ -361,9 +281,27 @@
       "matched": 0
     },
     {
-      "name": "도암농협",
-      "region": "전남",
-      "url": "http://www.doamnonghyup.com",
+      "name": "동군산농협",
+      "region": "전북",
+      "url": "http://dgs.nonghyup.com",
+      "status": "blocked_or_error",
+      "boards_found": 0,
+      "boards_ok": 0,
+      "matched": 0
+    },
+    {
+      "name": "칠보농협",
+      "region": "전북",
+      "url": "http://www.chilbonh.com",
+      "status": "blocked_or_error",
+      "boards_found": 0,
+      "boards_ok": 0,
+      "matched": 0
+    },
+    {
+      "name": "백제금산인삼농협",
+      "region": "충남",
+      "url": "http://bkginseng.nonghyup.com",
       "status": "blocked_or_error",
       "boards_found": 0,
       "boards_ok": 0,
@@ -379,9 +317,18 @@
       "matched": 0
     },
     {
-      "name": "칠보농협",
+      "name": "순창농협",
       "region": "전북",
-      "url": "http://www.chilbonh.com",
+      "url": "http://www.sunchang-nh.com",
+      "status": "blocked_or_error",
+      "boards_found": 0,
+      "boards_ok": 0,
+      "matched": 0
+    },
+    {
+      "name": "도암농협",
+      "region": "전남",
+      "url": "http://www.doamnonghyup.com",
       "status": "blocked_or_error",
       "boards_found": 0,
       "boards_ok": 0,
@@ -406,9 +353,36 @@
       "matched": 0
     },
     {
-      "name": "백제금산인삼농협",
+      "name": "북충주농협",
+      "region": "충북",
+      "url": "http://angseong.nonghyup.com",
+      "status": "blocked_or_error",
+      "boards_found": 0,
+      "boards_ok": 0,
+      "matched": 0
+    },
+    {
+      "name": "장암농협",
       "region": "충남",
-      "url": "http://bkginseng.nonghyup.com",
+      "url": "https://jangam.nonghyup.com/jangam/index.do",
+      "status": "blocked_or_error",
+      "boards_found": 0,
+      "boards_ok": 0,
+      "matched": 0
+    },
+    {
+      "name": "홍동농협",
+      "region": "충남",
+      "url": "https://hongdong.nonghyup.com/hongdong/index.do",
+      "status": "blocked_or_error",
+      "boards_found": 0,
+      "boards_ok": 0,
+      "matched": 0
+    },
+    {
+      "name": "대청농협",
+      "region": "충북",
+      "url": "https://nhdaecheong.nonghyup.com/nhdaecheong/index.do",
       "status": "blocked_or_error",
       "boards_found": 0,
       "boards_ok": 0,
@@ -424,15 +398,6 @@
       "matched": 0
     },
     {
-      "name": "북충주농협",
-      "region": "충북",
-      "url": "http://angseong.nonghyup.com",
-      "status": "blocked_or_error",
-      "boards_found": 0,
-      "boards_ok": 0,
-      "matched": 0
-    },
-    {
       "name": "고산농협",
       "region": "전북",
       "url": "http://www.kosannh.com/",
@@ -442,91 +407,27 @@
       "matched": 0
     },
     {
-      "name": "청량농협",
-      "region": "울산",
-      "url": "http://www.cheongnyang.nonghyupi.com/xe/",
-      "status": "blocked_or_error",
-      "boards_found": 0,
-      "boards_ok": 0,
-      "matched": 0
-    },
-    {
-      "name": "순창농협",
+      "name": "금마농협",
       "region": "전북",
-      "url": "http://www.sunchang-nh.com",
+      "url": "http://www.ikgeumma.com/",
       "status": "blocked_or_error",
       "boards_found": 0,
       "boards_ok": 0,
       "matched": 0
     },
     {
-      "name": "만인산농협",
-      "region": "충남",
-      "url": "http://www.maninsan.co.kr/",
-      "status": "blocked_or_error",
-      "boards_found": 0,
-      "boards_ok": 0,
-      "matched": 0
-    },
-    {
-      "name": "천안배농협",
-      "region": "충남",
-      "url": "http://www.bae.nonghyupi.com",
-      "status": "blocked_or_error",
-      "boards_found": 0,
-      "boards_ok": 0,
-      "matched": 0
-    },
-    {
-      "name": "백양사농협",
-      "region": "전남",
-      "url": "http://www.백양사농협.kr/",
-      "status": "board_error",
-      "boards_found": 4,
-      "boards_ok": 0,
-      "matched": 1,
-      "discovered_board_url": "http://www.xn--980bu5rlrdg7fr2x.kr/bbs/board.php?bo_table=notice"
-    },
-    {
-      "name": "외서농협",
-      "region": "경북",
-      "url": "http://www.osnonghyup.com/sub7/sub1.php?smenu=sub7&stitle=subtitle7_1",
-      "status": "no_board",
-      "boards_found": 0,
-      "boards_ok": 0,
-      "matched": 0
-    },
-    {
-      "name": "광양원예농협",
-      "region": "전남",
-      "url": "http://www.gyone.co.kr/news/01_announce.htm?smenu=sub2&stitle=subtitle2_1",
-      "status": "no_board",
-      "boards_found": 0,
-      "boards_ok": 0,
-      "matched": 0
-    },
-    {
-      "name": "북전주농협",
+      "name": "구이농협",
       "region": "전북",
-      "url": "http://www.bukjeonju.com/HOME/index.php?_zidx=1567656447_1_1567656452&bmode=view&bnum=250",
+      "url": "https://gui.nonghyup.com/user/indexSub.do?codyMenuSeq=1721994&siteId=gui",
       "status": "no_board",
       "boards_found": 0,
       "boards_ok": 0,
       "matched": 0
     },
     {
-      "name": "광시농협",
-      "region": "충남",
-      "url": "http://www.gwangsi.com/sub6/sub1.php?smenu=sub6&stitle=subtitle6_1",
-      "status": "no_board",
-      "boards_found": 0,
-      "boards_ok": 0,
-      "matched": 0
-    },
-    {
-      "name": "안성인삼농협",
-      "region": "경기",
-      "url": "http://asinsam.com",
+      "name": "전북인삼농협",
+      "region": "전북",
+      "url": "http://nhjbinsam.com/pages/customer1.html",
       "status": "no_board",
       "boards_found": 0,
       "boards_ok": 0,
@@ -535,25 +436,7 @@
     {
       "name": "창원진동농협",
       "region": "경남",
-      "url": "https://www.jdnh.net",
-      "status": "no_board",
-      "boards_found": 0,
-      "boards_ok": 0,
-      "matched": 0
-    },
-    {
-      "name": "강동농협",
-      "region": "경북",
-      "url": "http://www.kdnh.co.kr",
-      "status": "no_board",
-      "boards_found": 0,
-      "boards_ok": 0,
-      "matched": 0
-    },
-    {
-      "name": "대가농협",
-      "region": "경북",
-      "url": "http://www.daeganh.com/",
+      "url": "https://www.jdnh.net/shop/main/main.html",
       "status": "no_board",
       "boards_found": 0,
       "boards_ok": 0,
@@ -562,25 +445,16 @@
     {
       "name": "비금농협",
       "region": "전남",
-      "url": "http://www.bigumnh.com",
+      "url": "http://wepas.co.kr/error/index_expire.htm",
       "status": "no_board",
       "boards_found": 0,
       "boards_ok": 0,
       "matched": 0
     },
     {
-      "name": "영등포농협",
-      "region": "서울",
-      "url": "http://www.ydp.nonghyupi.com",
-      "status": "no_board",
-      "boards_found": 0,
-      "boards_ok": 0,
-      "matched": 0
-    },
-    {
-      "name": "현곡농협",
-      "region": "경북",
-      "url": "http://www.hyungoknonghyup.com",
+      "name": "북전주농협",
+      "region": "전북",
+      "url": "http://www.bukjeonju.com/",
       "status": "no_board",
       "boards_found": 0,
       "boards_ok": 0,
@@ -596,6 +470,15 @@
       "matched": 0
     },
     {
+      "name": "부안중앙농협",
+      "region": "전북",
+      "url": "http://www.bjbank.net/",
+      "status": "no_board",
+      "boards_found": 0,
+      "boards_ok": 0,
+      "matched": 0
+    },
+    {
       "name": "대화농협",
       "region": "강원",
       "url": "http://daehwa.nonghyupi.com/",
@@ -605,18 +488,9 @@
       "matched": 0
     },
     {
-      "name": "부안중앙농협",
-      "region": "전북",
-      "url": "http://www.bjbank.net",
-      "status": "no_board",
-      "boards_found": 0,
-      "boards_ok": 0,
-      "matched": 0
-    },
-    {
       "name": "물금농협",
       "region": "경남",
-      "url": "http://mulgeum.nonghyupi.com",
+      "url": "http://mulgeum.nonghyupi.com/",
       "status": "no_board",
       "boards_found": 0,
       "boards_ok": 0,
@@ -625,25 +499,7 @@
     {
       "name": "율곡농협",
       "region": "경남",
-      "url": "http://yulgok.nonghyupi.com",
-      "status": "no_board",
-      "boards_found": 0,
-      "boards_ok": 0,
-      "matched": 0
-    },
-    {
-      "name": "불국사농협",
-      "region": "경북",
-      "url": "http://www.bulguksa.nonghyupi.com",
-      "status": "no_board",
-      "boards_found": 0,
-      "boards_ok": 0,
-      "matched": 0
-    },
-    {
-      "name": "하북농협",
-      "region": "경남",
-      "url": "http://habuk.nonghyupi.com",
+      "url": "http://yulgok.nonghyupi.com/",
       "status": "no_board",
       "boards_found": 0,
       "boards_ok": 0,
@@ -652,34 +508,16 @@
     {
       "name": "감문농협",
       "region": "경북",
-      "url": "http://gammun.nonghyupi.com",
+      "url": "http://gammun.nonghyupi.com/",
       "status": "no_board",
       "boards_found": 0,
       "boards_ok": 0,
       "matched": 0
     },
     {
-      "name": "장암농협",
-      "region": "충남",
-      "url": "http://jangam.nonghyup.com",
-      "status": "no_board",
-      "boards_found": 0,
-      "boards_ok": 0,
-      "matched": 0
-    },
-    {
-      "name": "홍동농협",
-      "region": "충남",
-      "url": "http://hongdong.nonghyup.com",
-      "status": "no_board",
-      "boards_found": 0,
-      "boards_ok": 0,
-      "matched": 0
-    },
-    {
-      "name": "대청농협",
-      "region": "충북",
-      "url": "http://nhdaecheong.nonghyup.com",
+      "name": "하북농협",
+      "region": "경남",
+      "url": "http://habuk.nonghyupi.com/",
       "status": "no_board",
       "boards_found": 0,
       "boards_ok": 0,
@@ -688,7 +526,7 @@
     {
       "name": "신경주농협",
       "region": "경북",
-      "url": "http://newgyeongju.nonghyupi.com",
+      "url": "http://newgyeongju.nonghyupi.com/",
       "status": "no_board",
       "boards_found": 0,
       "boards_ok": 0,
@@ -697,16 +535,25 @@
     {
       "name": "아포농협",
       "region": "경북",
-      "url": "http://apo.nonghyupi.com",
+      "url": "http://apo.nonghyupi.com/",
       "status": "no_board",
       "boards_found": 0,
       "boards_ok": 0,
       "matched": 0
     },
     {
-      "name": "점촌농협",
+      "name": "오천농협",
       "region": "경북",
-      "url": "http://www.jeomchon.nonghyupi.com",
+      "url": "http://www.ocheon.nonghyupi.com/",
+      "status": "no_board",
+      "boards_found": 0,
+      "boards_ok": 0,
+      "matched": 0
+    },
+    {
+      "name": "양남농협",
+      "region": "경북",
+      "url": "http://yangnam.nonghyupi.com/",
       "status": "no_board",
       "boards_found": 0,
       "boards_ok": 0,
@@ -722,18 +569,18 @@
       "matched": 0
     },
     {
-      "name": "대저농협",
+      "name": "강동농협",
       "region": "부산",
-      "url": "http://daejeo.nonghyupi.com/",
+      "url": "http://gangdong.nonghyupi.com/",
       "status": "no_board",
       "boards_found": 0,
       "boards_ok": 0,
       "matched": 0
     },
     {
-      "name": "강동농협",
+      "name": "대저농협",
       "region": "부산",
-      "url": "http://gangdong.nonghyupi.com",
+      "url": "http://daejeo.nonghyupi.com/",
       "status": "no_board",
       "boards_found": 0,
       "boards_ok": 0,
@@ -749,9 +596,9 @@
       "matched": 0
     },
     {
-      "name": "현도농협",
-      "region": "충북",
-      "url": "http://hyeondo.nonghyupi.com",
+      "name": "삽교농협",
+      "region": "충남",
+      "url": "http://sapgyo.nonghyupi.com/",
       "status": "no_board",
       "boards_found": 0,
       "boards_ok": 0,
@@ -760,7 +607,16 @@
     {
       "name": "이월농협",
       "region": "충북",
-      "url": "http://iwol.nonghyupi.com",
+      "url": "http://iwol.nonghyupi.com/",
+      "status": "no_board",
+      "boards_found": 0,
+      "boards_ok": 0,
+      "matched": 0
+    },
+    {
+      "name": "현도농협",
+      "region": "충북",
+      "url": "http://hyeondo.nonghyupi.com/",
       "status": "no_board",
       "boards_found": 0,
       "boards_ok": 0,
