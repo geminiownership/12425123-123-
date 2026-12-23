@@ -8749,7 +8749,7 @@
     }
   ],
   "totalCoopsScanned": 949,
-  "rentalsUpdatedAt": "2026-12-23 15:40 KST",
+  "rentalsUpdatedAt": "2026-12-23 23:42 KST",
   "updatedAt": "2026-12-23 16:08 KST",
   "beef": {
     "label": "한우 (소)",
@@ -14099,7 +14099,7 @@
       "name": "고창농협",
       "url": "https://www.gochnh.com/bbs/board.php?bo_table=sub04_01",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0086",
