@@ -5685,7 +5685,7 @@
     "url": "https://www.gochnh.com/bbs/board.php?bo_table=sub04_01",
     "isNoticeUrl": true,
     "homeUrl": "https://www.gochnh.com/",
-    "siteStatus": "down"
+    "siteStatus": "ok"
   },
   {
     "id": "nh-0086",
@@ -8097,7 +8097,7 @@
     "url": "https://n-andong.com/adshop/index.php?doc=program/board.php&bo_table=notice_iljik",
     "isNoticeUrl": false,
     "homeUrl": "https://n-andong.com/",
-    "siteStatus": "ok"
+    "siteStatus": "down"
   },
   {
     "id": "nh-0221",
@@ -8142,7 +8142,7 @@
     "url": "http://www.melon.or.kr/board/board.php?b_id=notice",
     "isNoticeUrl": false,
     "homeUrl": "http://www.melon.or.kr/",
-    "siteStatus": "ok"
+    "siteStatus": "down"
   },
   {
     "id": "nh-0598",
@@ -8187,7 +8187,7 @@
     "url": "http://www.osnonghyup.com/sub7/sub1.php?smenu=sub7&stitle=subtitle7_1",
     "isNoticeUrl": false,
     "homeUrl": "http://www.osnonghyup.com/",
-    "siteStatus": "ok"
+    "siteStatus": "down"
   },
   {
     "id": "nh-0765",
@@ -8295,7 +8295,7 @@
     "url": "http://www.gyone.co.kr/news/01_announce.htm?smenu=sub2&stitle=subtitle2_1",
     "isNoticeUrl": false,
     "homeUrl": "http://www.gyone.co.kr/",
-    "siteStatus": "ok"
+    "siteStatus": "down"
   },
   {
     "id": "nh-0282",
@@ -8412,7 +8412,7 @@
     "url": "http://aewolnh.co.kr/open/01_notice.htm?smenu=sub6&stitle=subtitle6_1",
     "isNoticeUrl": false,
     "homeUrl": "http://aewolnh.co.kr/",
-    "siteStatus": "ok"
+    "siteStatus": "down"
   },
   {
     "id": "nh-0011",
@@ -8430,7 +8430,7 @@
     "url": "http://www.gwangsi.com/sub6/sub1.php?smenu=sub6&stitle=subtitle6_1",
     "isNoticeUrl": false,
     "homeUrl": "http://www.gwangsi.com/",
-    "siteStatus": "ok"
+    "siteStatus": "down"
   },
   {
     "id": "nh-0185",

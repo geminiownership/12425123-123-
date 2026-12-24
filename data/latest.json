@@ -8749,7 +8749,7 @@
     }
   ],
   "totalCoopsScanned": 949,
-  "rentalsUpdatedAt": "2026-12-23 23:42 KST",
+  "rentalsUpdatedAt": "2026-12-24 12:04 KST",
   "updatedAt": "2026-12-24 11:27 KST",
   "beef": {
     "label": "한우 (소)",
@@ -14094,7 +14094,7 @@
       "name": "고창농협",
       "url": "https://www.gochnh.com/bbs/board.php?bo_table=sub04_01",
       "isNoticeUrl": true,
-      "siteStatus": "down"
+      "siteStatus": "ok"
     },
     {
       "id": "nh-0086",
@@ -16238,7 +16238,7 @@
       "name": "남안동농협",
       "url": "https://n-andong.com/adshop/index.php?doc=program/board.php&bo_table=notice_iljik",
       "isNoticeUrl": false,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0221",
@@ -16278,7 +16278,7 @@
       "name": "성주참외원예농협",
       "url": "http://www.melon.or.kr/board/board.php?b_id=notice",
       "isNoticeUrl": false,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0598",
@@ -16318,7 +16318,7 @@
       "name": "외서농협",
       "url": "http://www.osnonghyup.com/sub7/sub1.php?smenu=sub7&stitle=subtitle7_1",
       "isNoticeUrl": false,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0765",
@@ -16414,7 +16414,7 @@
       "name": "광양원예농협",
       "url": "http://www.gyone.co.kr/news/01_announce.htm?smenu=sub2&stitle=subtitle2_1",
       "isNoticeUrl": false,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0282",
@@ -16518,7 +16518,7 @@
       "name": "애월농협",
       "url": "http://aewolnh.co.kr/open/01_notice.htm?smenu=sub6&stitle=subtitle6_1",
       "isNoticeUrl": false,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0011",
@@ -16534,7 +16534,7 @@
       "name": "광시농협",
       "url": "http://www.gwangsi.com/sub6/sub1.php?smenu=sub6&stitle=subtitle6_1",
       "isNoticeUrl": false,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0185",
