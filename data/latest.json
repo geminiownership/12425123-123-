@@ -8767,7 +8767,7 @@
     }
   ],
   "totalCoopsScanned": 949,
-  "rentalsUpdatedAt": "2026-12-25 11:56 KST",
+  "rentalsUpdatedAt": "2026-12-25 18:56 KST",
   "updatedAt": "2026-12-25 12:00 KST",
   "beef": {
     "label": "한우 (소)",
@@ -9069,7 +9069,7 @@
       "name": "간동농협",
       "url": "https://gandong.nonghyup.com/bbs/gandong/9907/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0021",
@@ -9077,7 +9077,7 @@
       "name": "강릉농협",
       "url": "https://kr.nonghyup.com/bbs/kr/9258/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0022",
@@ -9085,7 +9085,7 @@
       "name": "강릉원예농협",
       "url": "https://gnwy.nonghyup.com/bbs/gnwy/15497/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0026",
@@ -9101,7 +9101,7 @@
       "name": "강현농협",
       "url": "https://ganghyun.nonghyup.com/bbs/ganghyun/9488/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0040",
@@ -9109,7 +9109,7 @@
       "name": "거진농협",
       "url": "https://kujinnh.nonghyup.com/bbs/kujinnh/16382/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0085",
@@ -9117,7 +9117,7 @@
       "name": "공근농협",
       "url": "https://gonggeun.nonghyup.com/bbs/gonggeun/6237/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0140",
@@ -9125,7 +9125,7 @@
       "name": "근덕농협",
       "url": "https://gdnh.nonghyup.com/bbs/gdnh/14023/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0142",
@@ -9133,7 +9133,7 @@
       "name": "금강농협",
       "url": "https://gumgang.nonghyup.com/bbs/gumgang/6367/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0161",
@@ -9141,7 +9141,7 @@
       "name": "기린농협",
       "url": "https://injekirin.nonghyup.com/bbs/injekirin/16527/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0175",
@@ -9149,7 +9149,7 @@
       "name": "김화농협",
       "url": "https://kimhwanh.nonghyup.com/bbs/kimhwanh/16631/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0193",
@@ -9157,7 +9157,7 @@
       "name": "남산농협",
       "url": "https://namsannh.nonghyup.com/bbs/namsannh/4856/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0207",
@@ -9165,7 +9165,7 @@
       "name": "남원주농협",
       "url": "https://namwonju.nonghyup.com/bbs/namwonju/8763/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0222",
@@ -9173,7 +9173,7 @@
       "name": "내면농협",
       "url": "https://nm.nonghyup.com/user/indexSub.do?framePath=unknownboard&siteId=nm&dum=dum&boardId=68219&page=1&command=list",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0225",
@@ -9181,7 +9181,7 @@
       "name": "내촌농협",
       "url": "https://naechon.nonghyup.com/bbs/naechon/8431/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0279",
@@ -9189,7 +9189,7 @@
       "name": "도계농협",
       "url": "https://dogyenh.nonghyup.com/bbs/dogyenh/14003/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0311",
@@ -9197,7 +9197,7 @@
       "name": "동송농협",
       "url": "https://cheorwonrice.nonghyup.com/bbs/cheorwonrice/11207/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0317",
@@ -9205,7 +9205,7 @@
       "name": "동철원농협",
       "url": "https://galmal.nonghyup.com/bbs/galmal/10486/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0321",
@@ -9213,7 +9213,7 @@
       "name": "동춘천농협",
       "url": "https://dchnh.nonghyup.com/bbs/dchnh/7809/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0324",
@@ -9221,7 +9221,7 @@
       "name": "동해농협",
       "url": "https://dhnh.nonghyup.com/bbs/dhnh/6672/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0327",
@@ -9229,7 +9229,7 @@
       "name": "동횡성농협",
       "url": "https://dhs.nonghyup.com/bbs/dhs/13992/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0329",
@@ -9237,7 +9237,7 @@
       "name": "둔내농협",
       "url": "https://dunnae.nonghyup.com/bbs/dunnae/6783/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0355",
@@ -9245,7 +9245,7 @@
       "name": "묵호농협",
       "url": "https://mukho.nonghyup.com/bbs/mukho/8864/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0359",
@@ -9253,7 +9253,7 @@
       "name": "문막농협",
       "url": "https://munmak.nonghyup.com/bbs/munmak/14097/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0398",
@@ -9269,7 +9269,7 @@
       "name": "북강릉농협",
       "url": "https://bkr.nonghyup.com/bbs/bkr/12849/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0451",
@@ -9285,7 +9285,7 @@
       "name": "삼척농협",
       "url": "https://samcheok.nonghyup.com/bbs/samcheok/12496/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0493",
@@ -9293,7 +9293,7 @@
       "name": "서광농협",
       "url": "https://seokwang.nonghyup.com/bbs/seokwang/14387/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0514",
@@ -9301,7 +9301,7 @@
       "name": "서석농협",
       "url": "https://seoseok.nonghyup.com/bbs/seoseok/8783/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0535",
@@ -9309,7 +9309,7 @@
       "name": "서춘천농협",
       "url": "https://sccnh.nonghyup.com/bbs/sccnh/14158/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0539",
@@ -9317,7 +9317,7 @@
       "name": "서홍천농협",
       "url": "https://shc.nonghyup.com/bbs/shc/10020/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0570",
@@ -9333,7 +9333,7 @@
       "name": "속초농협",
       "url": "https://sokcho.nonghyup.com/bbs/sokcho/7788/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0604",
@@ -9341,7 +9341,7 @@
       "name": "신림농협",
       "url": "https://shinlimnh.nonghyup.com/bbs/shinlimnh/17518/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0606",
@@ -9349,7 +9349,7 @@
       "name": "신북농협",
       "url": "https://sinbuk.nonghyup.com/bbs/sinbuk/14825/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0637",
@@ -9357,7 +9357,7 @@
       "name": "안흥농협",
       "url": "https://anheung.nonghyup.com/bbs/anheung/6227/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0642",
@@ -9365,7 +9365,7 @@
       "name": "양구군농협",
       "url": "https://yanggu.nonghyup.com/bbs/yanggu/12233/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0649",
@@ -9373,7 +9373,7 @@
       "name": "양양농협",
       "url": "https://yyangnh.nonghyup.com/bbs/yyangnh/10728/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0681",
@@ -9389,7 +9389,7 @@
       "name": "예미농협",
       "url": "https://yemi.nonghyup.com/bbs/yemi/4347/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0704",
@@ -9397,7 +9397,7 @@
       "name": "옥계농협",
       "url": "https://okgye.nonghyup.com/bbs/okgye/14117/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0749",
@@ -9405,7 +9405,7 @@
       "name": "원덕농협",
       "url": "https://wdnh.nonghyup.com/bbs/wdnh/11811/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0752",
@@ -9413,7 +9413,7 @@
       "name": "원주농협",
       "url": "https://wj.nonghyup.com/bbs/wj/12223/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0792",
@@ -9421,7 +9421,7 @@
       "name": "인제농협",
       "url": "https://inje.nonghyup.com/bbs/inje/16501/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0804",
@@ -9429,7 +9429,7 @@
       "name": "임계농협",
       "url": "https://imgyenh.nonghyup.com/bbs/imgyenh/17367/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0844",
@@ -9437,7 +9437,7 @@
       "name": "정선농협",
       "url": "https://jeongseon.nonghyup.com/bbs/jeongseon/11625/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0889",
@@ -9445,7 +9445,7 @@
       "name": "진부농협",
       "url": "https://jinbu.nonghyup.com/bbs/jinbu/16578/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0931",
@@ -9453,7 +9453,7 @@
       "name": "철원농협",
       "url": "https://cheolwonnh.nonghyup.com/bbs/cheolwonnh/17454/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0953",
@@ -9461,7 +9461,7 @@
       "name": "춘천농협",
       "url": "https://chuncheon.nonghyup.com/user/indexSub.do?framePath=unknownboard&siteId=chuncheon&dum=dum&boardId=5100529&page=1&command=list",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0954",
@@ -9469,7 +9469,7 @@
       "name": "춘천원예농협",
       "url": "https://chuncheonwonye.nonghyup.com/bbs/chuncheonwonye/10456/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0968",
@@ -9477,7 +9477,7 @@
       "name": "태백농협",
       "url": "https://tbnh.nonghyup.com/bbs/tbnh/10060/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0971",
@@ -9485,7 +9485,7 @@
       "name": "토성농협",
       "url": "https://toseong.nonghyup.com/bbs/toseong/9083/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0979",
@@ -9501,7 +9501,7 @@
       "name": "평창농협",
       "url": "https://pyeongchang.nonghyup.com/bbs/pyeongchang/11696/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-1008",
@@ -9509,7 +9509,7 @@
       "name": "하조대농협",
       "url": "https://hajodae.nonghyup.com/bbs/hajodae/11604/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-1018",
@@ -9517,7 +9517,7 @@
       "name": "한반도농협",
       "url": "https://hanbandonh.nonghyup.com/bbs/hanbandonh/13624/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-1050",
@@ -9525,7 +9525,7 @@
       "name": "홍천농협",
       "url": "https://hongcheon.nonghyup.com/user/indexSub.do?framePath=unknownboard&siteId=hongcheon&dum=dum&boardId=118176&page=1&command=list",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-1061",
@@ -9533,7 +9533,7 @@
       "name": "화천농협",
       "url": "https://hwacheon.nonghyup.com/bbs/hwacheon/9248/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-1062",
@@ -9549,7 +9549,7 @@
       "name": "횡성농협",
       "url": "https://kwhsnh.nonghyup.com/bbs/kwhsnh/19077/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0004",
@@ -9557,7 +9557,7 @@
       "name": "가산농협",
       "url": "https://gasan.nonghyup.com/bbs/gasan/15917/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0008",
@@ -9565,7 +9565,7 @@
       "name": "가평군농협",
       "url": "https://gpn.nonghyup.com/bbs/gpn/8165/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0035",
@@ -9589,7 +9589,7 @@
       "name": "경기동부원예농협",
       "url": "https://dongbuwonye.nonghyup.com/bbs/dongbuwonye/7829/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0046",
@@ -9597,7 +9597,7 @@
       "name": "경기동부인삼농협",
       "url": "https://kginsam.nonghyup.com/bbs/kginsam/16618/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0067",
@@ -9613,7 +9613,7 @@
       "name": "곤지암농협",
       "url": "https://gonjiam.nonghyup.com/bbs/gonjiam/7869/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0091",
@@ -9621,7 +9621,7 @@
       "name": "과천농협",
       "url": "https://gwacheon.nonghyup.com/bbs/gwacheon/11583/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0094",
@@ -9629,7 +9629,7 @@
       "name": "관인농협",
       "url": "https://kinh.nonghyup.com/bbs/kinh/12758/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0095",
@@ -9637,7 +9637,7 @@
       "name": "광명농협",
       "url": "https://gmnacf.nonghyup.com/bbs/gmnacf/10287/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0101",
@@ -9645,7 +9645,7 @@
       "name": "광적농협",
       "url": "https://gwangjeok.nonghyup.com/bbs/gwangjeok/9009/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0103",
@@ -9653,7 +9653,7 @@
       "name": "광주농협",
       "url": "https://gjnh.nonghyup.com/bbs/gjnh/9917/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0109",
@@ -9661,7 +9661,7 @@
       "name": "광탄농협",
       "url": "https://kwangtan.nonghyup.com/bbs/kwangtan/12041/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0117",
@@ -9669,7 +9669,7 @@
       "name": "구리농협",
       "url": "https://guri.nonghyup.com/bbs/guri/12619/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0123",
@@ -9677,7 +9677,7 @@
       "name": "구성농협",
       "url": "https://gusung.nonghyup.com/bbs/gusung/6438/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0136",
@@ -9685,7 +9685,7 @@
       "name": "군자농협",
       "url": "https://gunja.nonghyup.com/bbs/gunja/7575/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0137",
@@ -9693,7 +9693,7 @@
       "name": "군포농협",
       "url": "https://gunpo.nonghyup.com/bbs/gunpo/11572/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0143",
@@ -9701,7 +9701,7 @@
       "name": "금광농협",
       "url": "https://geumgwang.nonghyup.com/bbs/geumgwang/9594/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0148",
@@ -9709,7 +9709,7 @@
       "name": "금사농협",
       "url": "https://keumsa.nonghyup.com/bbs/keumsa/12020/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0159",
@@ -9725,7 +9725,7 @@
       "name": "기흥농협",
       "url": "https://giheung.nonghyup.com/bbs/giheung/7859/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0170",
@@ -9733,7 +9733,7 @@
       "name": "김포농협",
       "url": "https://kimpo.nonghyup.com/bbs/kimpo/10963/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0172",
@@ -9749,7 +9749,7 @@
       "name": "남면농협",
       "url": "https://nmnh.nonghyup.com/bbs/nmnh/9696/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0192",
@@ -9757,7 +9757,7 @@
       "name": "남사농협",
       "url": "https://namsa.nonghyup.com/bbs/namsa/13681/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0199",
@@ -9765,7 +9765,7 @@
       "name": "남양농협",
       "url": "https://namyangnh.nonghyup.com/bbs/namyangnh/8448/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0256",
@@ -9773,7 +9773,7 @@
       "name": "대덕농협",
       "url": "https://daedeok.nonghyup.com/bbs/daedeok/11217/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0263",
@@ -9781,7 +9781,7 @@
       "name": "대신농협",
       "url": "https://daesin.nonghyup.com/bbs/daesin/6611/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0265",
@@ -9789,7 +9789,7 @@
       "name": "대월농협",
       "url": "https://daewoll.nonghyup.com/bbs/daewoll/7375/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0283",
@@ -9805,7 +9805,7 @@
       "name": "동두천농협",
       "url": "https://dongducheon.nonghyup.com/bbs/dongducheon/12464/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0323",
@@ -9813,7 +9813,7 @@
       "name": "동탄농협",
       "url": "https://dongtan.nonghyup.com/bbs/dongtan/7839/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0334",
@@ -9821,7 +9821,7 @@
       "name": "마도농협",
       "url": "https://mado.nonghyup.com/bbs/mado/9237/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0336",
@@ -9829,7 +9829,7 @@
       "name": "마장농협",
       "url": "https://majang.nonghyup.com/bbs/majang/7110/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0344",
@@ -9837,7 +9837,7 @@
       "name": "모가농협",
       "url": "https://moga.nonghyup.com/bbs/moga/19052/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0346",
@@ -9845,7 +9845,7 @@
       "name": "모현농협",
       "url": "https://mohyunnh.nonghyup.com/bbs/mohyunnh/8418/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0363",
@@ -9853,7 +9853,7 @@
       "name": "미금농협",
       "url": "https://migeum.nonghyup.com/bbs/migeum/17055/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0364",
@@ -9861,7 +9861,7 @@
       "name": "미양농협",
       "url": "https://miyang.nonghyup.com/bbs/miyang/9465/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0368",
@@ -9869,7 +9869,7 @@
       "name": "반월농협",
       "url": "https://banwol.nonghyup.com/bbs/banwol/11539/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0375",
@@ -9877,7 +9877,7 @@
       "name": "백석농협",
       "url": "https://baekseok.nonghyup.com/bbs/baekseok/6267/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0377",
@@ -9885,7 +9885,7 @@
       "name": "백암농협",
       "url": "https://baegam.nonghyup.com/bbs/baegam/10818/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0384",
@@ -9893,7 +9893,7 @@
       "name": "벽제농협",
       "url": "https://bjnh.nonghyup.com/bbs/bjnh/6347/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0387",
@@ -9901,7 +9901,7 @@
       "name": "별내농협",
       "url": "https://byeolnaenh.nonghyup.com/bbs/byeolnaenh/7799/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0388",
@@ -9909,7 +9909,7 @@
       "name": "보개농협",
       "url": "https://bogae.nonghyup.com/bbs/bogae/11005/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0406",
@@ -9917,7 +9917,7 @@
       "name": "부발농협",
       "url": "https://bubal.nonghyup.com/bbs/bubal/8114/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0416",
@@ -9925,7 +9925,7 @@
       "name": "부천농협",
       "url": "https://bucheon.nonghyup.com/bbs/bucheon/10828/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0422",
@@ -9941,7 +9941,7 @@
       "name": "북시흥농협",
       "url": "https://buksiheung.nonghyup.com/bbs/buksiheung/6489/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0441",
@@ -9949,7 +9949,7 @@
       "name": "북파주농협",
       "url": "https://bukpaju.nonghyup.com/bbs/bukpaju/15351/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0467",
@@ -9957,7 +9957,7 @@
       "name": "삼죽농협",
       "url": "https://samjuk.nonghyup.com/bbs/samjuk/4030/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0516",
@@ -9965,7 +9965,7 @@
       "name": "서신농협",
       "url": "https://seosinnh.nonghyup.com/bbs/seosinnh/9857/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0518",
@@ -9973,7 +9973,7 @@
       "name": "서안성농협",
       "url": "https://seoanseong.nonghyup.com/bbs/seoanseong/4338/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0521",
@@ -9981,7 +9981,7 @@
       "name": "서운농협",
       "url": "https://seoun.nonghyup.com/bbs/seoun/12130/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0540",
@@ -9989,7 +9989,7 @@
       "name": "서화성농협",
       "url": "https://seohwaseong.nonghyup.com/bbs/seohwaseong/11087/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0548",
@@ -9997,7 +9997,7 @@
       "name": "설성농협",
       "url": "https://seolsung.nonghyup.com/bbs/seolsung/11759/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0550",
@@ -10005,7 +10005,7 @@
       "name": "성남농협",
       "url": "https://seongnam.nonghyup.com/bbs/seongnam/12538/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0562",
@@ -10021,7 +10021,7 @@
       "name": "소흘농협",
       "url": "https://sohl.nonghyup.com/bbs/sohl/9736/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0576",
@@ -10029,7 +10029,7 @@
       "name": "송산농협",
       "url": "https://songsannh.nonghyup.com/bbs/songsannh/9756/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0580",
@@ -10037,7 +10037,7 @@
       "name": "송탄농협",
       "url": "https://stac.nonghyup.com/bbs/stac/12183/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0582",
@@ -10045,7 +10045,7 @@
       "name": "송포농협",
       "url": "https://songpo.nonghyup.com/bbs/songpo/7142/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0584",
@@ -10053,7 +10053,7 @@
       "name": "수동농협",
       "url": "https://sudong.nonghyup.com/bbs/sudong/12599/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0589",
@@ -10061,7 +10061,7 @@
       "name": "수원농협",
       "url": "https://suwon.nonghyup.com/bbs/suwon/18562/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0590",
@@ -10069,7 +10069,7 @@
       "name": "수원원예농협",
       "url": "https://suwonwonye.nonghyup.com/bbs/suwonwonye/13817/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0592",
@@ -10077,7 +10077,7 @@
       "name": "수지농협",
       "url": "https://suji.nonghyup.com/bbs/suji/11801/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0599",
@@ -10085,7 +10085,7 @@
       "name": "신교하농협",
       "url": "https://shingyoha.nonghyup.com/bbs/shingyoha/13145/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0600",
@@ -10093,7 +10093,7 @@
       "name": "신김포농협",
       "url": "https://singimpo.nonghyup.com/bbs/singimpo/11107/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0602",
@@ -10101,7 +10101,7 @@
       "name": "신도농협",
       "url": "https://sindo.nonghyup.com/bbs/sindo/8998/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0603",
@@ -10109,7 +10109,7 @@
       "name": "신둔농협",
       "url": "https://sindoon.nonghyup.com/user/indexSub.do?framePath=unknownboard&siteId=sindoon&dum=dum&boardId=97534&page=1&command=list",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0626",
@@ -10117,7 +10117,7 @@
       "name": "안산농협",
       "url": "https://ansan.nonghyup.com/bbs/ansan/11873/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0627",
@@ -10125,7 +10125,7 @@
       "name": "안성농협",
       "url": "https://anseong.nonghyup.com/bbs/anseong/6247/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0628",
@@ -10133,7 +10133,7 @@
       "name": "안성원예농협",
       "url": "https://asgs.nonghyup.com/bbs/asgs/11187/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0629",
@@ -10149,7 +10149,7 @@
       "name": "안양농협",
       "url": "https://anyang.nonghyup.com/bbs/anyang/6257/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0633",
@@ -10157,7 +10157,7 @@
       "name": "안양원예농협",
       "url": "https://aywy.nonghyup.com/bbs/aywy/440/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0636",
@@ -10165,7 +10165,7 @@
       "name": "안중농협",
       "url": "https://anjung.nonghyup.com/bbs/anjung/15298/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0644",
@@ -10173,7 +10173,7 @@
       "name": "양동농협",
       "url": "https://ydnh.nonghyup.com/bbs/ydnh/10360/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0647",
@@ -10181,7 +10181,7 @@
       "name": "양서농협",
       "url": "https://ysnh.nonghyup.com/bbs/ysnh/15697/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0648",
@@ -10189,7 +10189,7 @@
       "name": "양성농협",
       "url": "https://yss.nonghyup.com/bbs/yss/9227/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0650",
@@ -10197,7 +10197,7 @@
       "name": "양주농협",
       "url": "https://yangju.nonghyup.com/bbs/yangju/8632/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0652",
@@ -10205,7 +10205,7 @@
       "name": "양평농협",
       "url": "https://yp.nonghyup.com/bbs/yp/14252/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0659",
@@ -10213,7 +10213,7 @@
       "name": "여주농협",
       "url": "https://yeoju.nonghyup.com/bbs/yeoju/8079/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0663",
@@ -10221,7 +10221,7 @@
       "name": "연천농협",
       "url": "https://ycnacf.nonghyup.com/bbs/ycnacf/18082/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0673",
@@ -10229,7 +10229,7 @@
       "name": "영북농협",
       "url": "https://youngbuk.nonghyup.com/bbs/youngbuk/11127/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0685",
@@ -10237,7 +10237,7 @@
       "name": "영중농협",
       "url": "https://youngjung.nonghyup.com/bbs/youngjung/12672/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0695",
@@ -10245,7 +10245,7 @@
       "name": "오산농협",
       "url": "https://osan.nonghyup.com/bbs/osan/12475/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0699",
@@ -10253,7 +10253,7 @@
       "name": "오정농협",
       "url": "https://ohjung.nonghyup.com/bbs/ohjung/16970/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0703",
@@ -10269,7 +10269,7 @@
       "name": "와부농협",
       "url": "https://wabu.nonghyup.com/bbs/wabu/4886/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0725",
@@ -10285,7 +10285,7 @@
       "name": "용인농협",
       "url": "https://yongin.nonghyup.com/bbs/yongin/8643/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0748",
@@ -10293,7 +10293,7 @@
       "name": "원당농협",
       "url": "https://wondang.nonghyup.com/bbs/wondang/718/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0751",
@@ -10301,7 +10301,7 @@
       "name": "원삼농협",
       "url": "https://wonsam.nonghyup.com/bbs/wonsam/8936/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0755",
@@ -10309,7 +10309,7 @@
       "name": "월롱농협",
       "url": "https://wolrong.nonghyup.com/bbs/wolrong/10383/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0764",
@@ -10325,7 +10325,7 @@
       "name": "은현농협",
       "url": "https://eh.nonghyup.com/bbs/eh/11894/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0777",
@@ -10333,7 +10333,7 @@
       "name": "의왕농협",
       "url": "https://uiwang.nonghyup.com/bbs/uiwang/8582/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0778",
@@ -10341,7 +10341,7 @@
       "name": "의정부농협",
       "url": "https://ujb.nonghyup.com/bbs/ujb/4266/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0779",
@@ -10349,7 +10349,7 @@
       "name": "이동농협",
       "url": "https://edongnh.nonghyup.com/bbs/edongnh/7979/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0786",
@@ -10357,7 +10357,7 @@
       "name": "이천농협",
       "url": "https://nhicheon.nonghyup.com/bbs/nhicheon/11561/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0799",
@@ -10365,7 +10365,7 @@
       "name": "일동농협",
       "url": "https://ildongnh.nonghyup.com/bbs/ildongnh/7435/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0801",
@@ -10373,7 +10373,7 @@
       "name": "일산농협",
       "url": "https://ilsan.nonghyup.com/bbs/ilsan/8286/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0803",
@@ -10381,7 +10381,7 @@
       "name": "일죽농협",
       "url": "https://iljuk.nonghyup.com/bbs/iljuk/11957/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0811",
@@ -10389,7 +10389,7 @@
       "name": "임진농협",
       "url": "https://imjin.nonghyup.com/bbs/imjin/13407/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0826",
@@ -10397,7 +10397,7 @@
       "name": "장호원농협",
       "url": "https://janghowon.nonghyup.com/bbs/janghowon/10646/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0827",
@@ -10405,7 +10405,7 @@
       "name": "장흥농협",
       "url": "https://jangheung.nonghyup.com/bbs/jangheung/600/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0829",
@@ -10413,7 +10413,7 @@
       "name": "전곡농협",
       "url": "https://jeongok.nonghyup.com/bbs/jeongok/16566/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0837",
@@ -10437,7 +10437,7 @@
       "name": "조리농협",
       "url": "https://jori.nonghyup.com/bbs/jori/8306/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0856",
@@ -10445,7 +10445,7 @@
       "name": "조암농협",
       "url": "https://joam.nonghyup.com/bbs/joam/16605/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0862",
@@ -10453,7 +10453,7 @@
       "name": "죽산농협",
       "url": "https://juksannh.nonghyup.com/bbs/juksannh/8316/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0865",
@@ -10469,7 +10469,7 @@
       "name": "지도농협",
       "url": "https://jido.nonghyup.com/bbs/jido/10350/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0881",
@@ -10477,7 +10477,7 @@
       "name": "지평농협",
       "url": "https://jpnh.nonghyup.com/bbs/jpnh/13166/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0884",
@@ -10485,7 +10485,7 @@
       "name": "진건농협",
       "url": "https://jingun.nonghyup.com/bbs/jingun/9499/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0898",
@@ -10493,7 +10493,7 @@
       "name": "진접농협",
       "url": "https://jinjub.nonghyup.com/bbs/jinjub/7459/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0930",
@@ -10501,7 +10501,7 @@
       "name": "천현농협",
       "url": "https://chnh.nonghyup.com/bbs/chnh/13367/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0944",
@@ -10509,7 +10509,7 @@
       "name": "청운농협",
       "url": "https://cheongun.nonghyup.com/bbs/cheongun/14345/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0966",
@@ -10517,7 +10517,7 @@
       "name": "탄현농협",
       "url": "https://thanhyun.nonghyup.com/bbs/thanhyun/7213/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0974",
@@ -10525,7 +10525,7 @@
       "name": "퇴촌농협",
       "url": "https://tcnh.nonghyup.com/bbs/tcnh/14356/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0975",
@@ -10533,7 +10533,7 @@
       "name": "파주농협",
       "url": "https://paju.nonghyup.com/bbs/paju/9138/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0977",
@@ -10541,7 +10541,7 @@
       "name": "판교낙생농협",
       "url": "https://naksaeng.nonghyup.com/bbs/naksaeng/10786/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0982",
@@ -10549,7 +10549,7 @@
       "name": "팔탄농협",
       "url": "https://paltan.nonghyup.com/bbs/paltan/7744/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0983",
@@ -10557,7 +10557,7 @@
       "name": "팽성농협",
       "url": "https://paengseong.nonghyup.com/bbs/paengseong/10550/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0987",
@@ -10565,7 +10565,7 @@
       "name": "평택농협",
       "url": "https://pyeongtaek.nonghyup.com/bbs/pyeongtaek/13103/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0990",
@@ -10573,7 +10573,7 @@
       "name": "포곡농협",
       "url": "https://pogok.nonghyup.com/bbs/pogok/3889/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0991",
@@ -10581,7 +10581,7 @@
       "name": "포천농협",
       "url": "https://pocheon.nonghyup.com/bbs/pocheon/14128/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-1000",
@@ -10589,7 +10589,7 @@
       "name": "하남농협",
       "url": "https://nhhanam.nonghyup.com/bbs/nhhanam/10007/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-1015",
@@ -10597,7 +10597,7 @@
       "name": "한국화훼농협",
       "url": "https://kflower.nonghyup.com/bbs/kflower/19194/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-1044",
@@ -10605,7 +10605,7 @@
       "name": "호법농협",
       "url": "https://hobeop.nonghyup.com/bbs/hobeop/16232/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-1053",
@@ -10613,7 +10613,7 @@
       "name": "화도농협",
       "url": "https://hwado.nonghyup.com/bbs/hwado/9873/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-1069",
@@ -10621,7 +10621,7 @@
       "name": "회천농협",
       "url": "https://hoecheon.nonghyup.com/bbs/hoecheon/10307/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-1077",
@@ -10629,7 +10629,7 @@
       "name": "흥천농협",
       "url": "https://hcnacf.nonghyup.com/bbs/hcnacf/14475/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0006",
@@ -10637,7 +10637,7 @@
       "name": "가야농협",
       "url": "https://haeinsa.nonghyup.com:443/haeinsa/4727/subview.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0038",
@@ -10661,7 +10661,7 @@
       "name": "거창농협",
       "url": "https://geochang.nonghyup.com/bbs/geochang/15736/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0042",
@@ -10669,7 +10669,7 @@
       "name": "거창사과농협",
       "url": "https://kcapple.nonghyup.com/bbs/kcapple/14076/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0047",
@@ -10685,7 +10685,7 @@
       "name": "고성농협",
       "url": "https://goseong.nonghyup.com/bbs/goseong/10297/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0070",
@@ -10693,7 +10693,7 @@
       "name": "고성동부농협",
       "url": "https://ksdongbu.nonghyup.com/bbs/ksdongbu/7096/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0082",
@@ -10709,7 +10709,7 @@
       "name": "군북농협",
       "url": "https://kunbuk.nonghyup.com/bbs/kunbuk/19031/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0144",
@@ -10717,7 +10717,7 @@
       "name": "금남농협",
       "url": "https://kn.nonghyup.com/bbs/kn/7689/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0155",
@@ -10725,7 +10725,7 @@
       "name": "금오농협",
       "url": "https://hadongkumoh.nonghyup.com/bbs/hadongkumoh/8394/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0173",
@@ -10741,7 +10741,7 @@
       "name": "남거창농협",
       "url": "https://namgeochang.nonghyup.com/bbs/namgeochang/13029/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0188",
@@ -10749,7 +10749,7 @@
       "name": "남밀양농협",
       "url": "https://namynacf.nonghyup.com/bbs/namynacf/11666/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0211",
@@ -10757,7 +10757,7 @@
       "name": "남지농협",
       "url": "https://namji.nonghyup.com/bbs/namji/7700/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0212",
@@ -10765,7 +10765,7 @@
       "name": "남창원농협",
       "url": "https://namchangwon.nonghyup.com/bbs/namchangwon/19182/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0218",
@@ -10773,7 +10773,7 @@
       "name": "남해농협",
       "url": "https://nh.nonghyup.com/bbs/nh/17005/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0223",
@@ -10781,7 +10781,7 @@
       "name": "내서농협",
       "url": "https://seochangwon.nonghyup.com/bbs/seochangwon/8438/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0257",
@@ -10789,7 +10789,7 @@
       "name": "대동농협",
       "url": "https://ddnh.nonghyup.com/bbs/ddnh/15523/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0261",
@@ -10797,7 +10797,7 @@
       "name": "대산농협",
       "url": "https://ds.nonghyup.com/bbs/ds/14707/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0260",
@@ -10805,7 +10805,7 @@
       "name": "대산농협",
       "url": "https://hamandaesan.nonghyup.com/bbs/hamandaesan/8874/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0286",
@@ -10813,7 +10813,7 @@
       "name": "동거창농협",
       "url": "https://donggeochang.nonghyup.com/bbs/donggeochang/15634/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0290",
@@ -10821,7 +10821,7 @@
       "name": "동고성농협",
       "url": "https://donggs.nonghyup.com/bbs/donggs/13479/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0296",
@@ -10829,7 +10829,7 @@
       "name": "동남해농협",
       "url": "https://dongnamhae.nonghyup.com/bbs/dongnamhae/12485/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0305",
@@ -10837,7 +10837,7 @@
       "name": "동부농협",
       "url": "https://dongbu.nonghyup.com/bbs/dongbu/13458/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0313",
@@ -10845,7 +10845,7 @@
       "name": "동읍농협",
       "url": "https://duac.nonghyup.com/bbs/duac/8793/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0315",
@@ -10853,7 +10853,7 @@
       "name": "동창원농협",
       "url": "https://dongchangwon.nonghyup.com/bbs/dongchangwon/13475/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0330",
@@ -10869,7 +10869,7 @@
       "name": "마산시농협",
       "url": "https://masansi.nonghyup.com/bbs/masansi/10528/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0350",
@@ -10877,7 +10877,7 @@
       "name": "무안농협",
       "url": "https://mymuan.nonghyup.com/bbs/mymuan/9634/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0365",
@@ -10885,7 +10885,7 @@
       "name": "밀양농협",
       "url": "https://my.nonghyup.com/bbs/my/12430/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0407",
@@ -10893,7 +10893,7 @@
       "name": "부북농협",
       "url": "https://bubuk.nonghyup.com/bbs/bubuk/14676/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0428",
@@ -10901,7 +10901,7 @@
       "name": "북부농협",
       "url": "https://bukbu.nonghyup.com/bbs/bukbu/15337/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0439",
@@ -10909,7 +10909,7 @@
       "name": "북창원농협",
       "url": "https://bukchangwon.nonghyup.com/bbs/bukchangwon/15364/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0447",
@@ -10941,7 +10941,7 @@
       "name": "산양농협",
       "url": "https://sanyangnh.nonghyup.com/bbs/sanyangnh/7919/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0458",
@@ -10957,7 +10957,7 @@
       "name": "삼랑진농협",
       "url": "https://samrangjin.nonghyup.com/bbs/samrangjin/11706/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0469",
@@ -10965,7 +10965,7 @@
       "name": "삼천포농협",
       "url": "https://scp.nonghyup.com/bbs/scp/11076/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0470",
@@ -10973,7 +10973,7 @@
       "name": "삼칠농협",
       "url": "https://donghaman.nonghyup.com/bbs/donghaman/14138/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0475",
@@ -10981,7 +10981,7 @@
       "name": "상남농협",
       "url": "https://sangnam.nonghyup.com/bbs/sangnam/13765/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0476",
@@ -10989,7 +10989,7 @@
       "name": "상동농협",
       "url": "https://sd.nonghyup.com/bbs/sd/15008/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0477",
@@ -10997,7 +10997,7 @@
       "name": "상북농협",
       "url": "https://sangbuk.nonghyup.com/bbs/sangbuk/3853/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0483",
@@ -11005,7 +11005,7 @@
       "name": "새고성농협",
       "url": "https://saegoseong.nonghyup.com/bbs/saegoseong/12110/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0488",
@@ -11013,7 +11013,7 @@
       "name": "새통영농협",
       "url": "https://saetongyeong.nonghyup.com/bbs/saetongyeong/3880/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0491",
@@ -11037,7 +11037,7 @@
       "name": "수동농협",
       "url": "https://hamyangsudong.nonghyup.com/bbs/hamyangsudong/6580/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0587",
@@ -11045,7 +11045,7 @@
       "name": "수승대농협",
       "url": "https://ssd.nonghyup.com/bbs/ssd/7163/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0614",
@@ -11053,7 +11053,7 @@
       "name": "신현농협",
       "url": "https://shnh.nonghyup.com/bbs/shnh/11379/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0646",
@@ -11077,7 +11077,7 @@
       "name": "옥종농협",
       "url": "https://okjong.nonghyup.com/user/indexSub.do?framePath=unknownboard&siteId=okjong&dum=dum&boardId=524256&page=1&command=list",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0723",
@@ -11085,7 +11085,7 @@
       "name": "용남농협",
       "url": "https://yongnamnh.nonghyup.com/bbs/yongnamnh/11821/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0732",
@@ -11093,7 +11093,7 @@
       "name": "용현농협",
       "url": "https://yonghyeon.nonghyup.com/bbs/yonghyeon/14367/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0735",
@@ -11101,7 +11101,7 @@
       "name": "우포농협",
       "url": "https://up.nonghyup.com/bbs/up/9169/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0744",
@@ -11109,7 +11109,7 @@
       "name": "웅동농협",
       "url": "https://ungdong.nonghyup.com/bbs/ungdong/8602/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0745",
@@ -11125,7 +11125,7 @@
       "name": "의령농협",
       "url": "https://uir.nonghyup.com/bbs/uir/12203/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0780",
@@ -11133,7 +11133,7 @@
       "name": "이방농협",
       "url": "https://ibang.nonghyup.com/bbs/ibang/8245/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0802",
@@ -11165,7 +11165,7 @@
       "name": "장유농협",
       "url": "https://jangyunh.nonghyup.com/bbs/jangyunh/9509/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0841",
@@ -11181,7 +11181,7 @@
       "name": "주촌농협",
       "url": "https://juchonnh.nonghyup.com/bbs/juchonnh/17540/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0874",
@@ -11189,7 +11189,7 @@
       "name": "지곡농협",
       "url": "https://jigok.nonghyup.com/bbs/jigok/8742/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0877",
@@ -11197,7 +11197,7 @@
       "name": "지리산마천농협",
       "url": "https://jmc.nonghyup.com/user/indexSub.do?framePath=unknownboard&siteId=jmc&dum=dum&boardId=390094&page=1&command=list",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0878",
@@ -11205,7 +11205,7 @@
       "name": "지리산청학농협",
       "url": "https://cheonghak.nonghyup.com/bbs/cheonghak/12871/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0887",
@@ -11213,7 +11213,7 @@
       "name": "진례농협",
       "url": "https://jrac.nonghyup.com/bbs/jrac/9655/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0890",
@@ -11221,7 +11221,7 @@
       "name": "진북농협",
       "url": "https://jinbuk.nonghyup.com/bbs/jinbuk/11988/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0894",
@@ -11229,7 +11229,7 @@
       "name": "진영농협",
       "url": "https://jinyoung.nonghyup.com/bbs/jinyoung/12010/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0897",
@@ -11245,7 +11245,7 @@
       "name": "진주금산농협",
       "url": "https://geumsan.nonghyup.com/bbs/geumsan/6937/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0901",
@@ -11253,7 +11253,7 @@
       "name": "진주남부농협",
       "url": "https://jinjunambu.nonghyup.com/user/indexSub.do?framePath=unknownboard&siteId=jinjunambu&dum=dum&boardId=39801&page=1&command=list",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0902",
@@ -11261,7 +11261,7 @@
       "name": "진주대곡농협",
       "url": "https://daegok.nonghyup.com/bbs/daegok/6601/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0903",
@@ -11269,7 +11269,7 @@
       "name": "진주동부농협",
       "url": "https://jinjudongbu.nonghyup.com/bbs/jinjudongbu/13572/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0904",
@@ -11277,7 +11277,7 @@
       "name": "진주문산농협",
       "url": "https://munsannh.nonghyup.com/bbs/munsannh/14804/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0905",
@@ -11285,7 +11285,7 @@
       "name": "진주북부농협",
       "url": "https://ijinju.nonghyup.com/bbs/ijinju/14431/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0906",
@@ -11293,7 +11293,7 @@
       "name": "진주서부농협",
       "url": "https://jinjuseobu.nonghyup.com/bbs/jinjuseobu/6906/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0908",
@@ -11301,7 +11301,7 @@
       "name": "진주원예농협",
       "url": "https://jinjuwonye.nonghyup.com/bbs/jinjuwonye/7395/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0909",
@@ -11309,7 +11309,7 @@
       "name": "진주중부농협",
       "url": "https://jbnh.nonghyup.com/bbs/jbnh/13510/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0910",
@@ -11317,7 +11317,7 @@
       "name": "진주진양농협",
       "url": "https://jinjujinyang.nonghyup.com/bbs/jinjujinyang/393/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0914",
@@ -11325,7 +11325,7 @@
       "name": "진해농협",
       "url": "https://jinhae.nonghyup.com/bbs/jinhae/11999/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0915",
@@ -11333,7 +11333,7 @@
       "name": "창녕농협",
       "url": "https://cnac.nonghyup.com/bbs/cnac/13971/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0917",
@@ -11341,7 +11341,7 @@
       "name": "창선농협",
       "url": "https://changsun.nonghyup.com/bbs/changsun/15389/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0919",
@@ -11349,7 +11349,7 @@
       "name": "창원원예농협",
       "url": "https://changwonwonhyup.nonghyup.com/bbs/changwonwonhyup/9299/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0934",
@@ -11357,7 +11357,7 @@
       "name": "청도농협",
       "url": "https://chongdo.nonghyup.com/user/indexSub.do?framePath=unknownboard&siteId=chongdo&dum=dum&boardId=48914&page=1&command=list",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0972",
@@ -11365,7 +11365,7 @@
       "name": "통영농협",
       "url": "https://ty.nonghyup.com/bbs/ty/7635/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-1002",
@@ -11373,7 +11373,7 @@
       "name": "하동농협",
       "url": "https://hadong.nonghyup.com/bbs/hadong/6479/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-1009",
@@ -11389,7 +11389,7 @@
       "name": "한림농협",
       "url": "https://hanlm.nonghyup.com/user/indexSub.do?framePath=unknownboard&siteId=hanlm&dum=dum&boardId=51792&page=1&command=list",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-1020",
@@ -11397,7 +11397,7 @@
       "name": "한산농협",
       "url": "https://hansan.nonghyup.com/bbs/hansan/17126/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-1023",
@@ -11405,7 +11405,7 @@
       "name": "함양농협",
       "url": "https://jhn.nonghyup.com/bbs/jhn/10666/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-1029",
@@ -11413,7 +11413,7 @@
       "name": "합천농협",
       "url": "https://hcjb.nonghyup.com/bbs/hcjb/10918/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-1030",
@@ -11421,7 +11421,7 @@
       "name": "합천동부농협",
       "url": "https://hcdongbu.nonghyup.com/bbs/hcdongbu/14975/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-1031",
@@ -11429,7 +11429,7 @@
       "name": "합천새남부농협",
       "url": "https://hapcheonsaenambu.nonghyup.com/bbs/hapcheonsaenambu/14055/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-1033",
@@ -11437,7 +11437,7 @@
       "name": "합천호농협",
       "url": "https://hapcheonhonh.nonghyup.com/bbs/hapcheonhonh/6662/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-1052",
@@ -11445,7 +11445,7 @@
       "name": "화개악양농협",
       "url": "https://hwagaeakyang.nonghyup.com/user/indexSub.do?framePath=unknownboard&siteId=hwagaeakyang&dum=dum&boardId=4877397&page=1&command=list",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0003",
@@ -11453,7 +11453,7 @@
       "name": "가산농협",
       "url": "https://kasan.nonghyup.com/bbs/kasan/10676/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0015",
@@ -11469,7 +11469,7 @@
       "name": "강동농협",
       "url": "https://kangdong.nonghyup.com/bbs/kangdong/13317/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0049",
@@ -11477,7 +11477,7 @@
       "name": "경산농협",
       "url": "https://kyungsan.nonghyup.com/bbs/kyungsan/8398/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0052",
@@ -11493,7 +11493,7 @@
       "name": "고경농협",
       "url": "https://gokyung.nonghyup.com/bbs/gokyung/7060/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0061",
@@ -11501,7 +11501,7 @@
       "name": "고령농협",
       "url": "https://goryeongnh.nonghyup.com/bbs/goryeongnh/13604/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0073",
@@ -11509,7 +11509,7 @@
       "name": "고아농협",
       "url": "https://goa.nonghyup.com/bbs/goa/9937/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0084",
@@ -11517,7 +11517,7 @@
       "name": "공검농협",
       "url": "https://gonggeom.nonghyup.com/bbs/gonggeom/7070/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0089",
@@ -11525,7 +11525,7 @@
       "name": "공성농협",
       "url": "https://gongsung.nonghyup.com/bbs/gongsung/7505/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0116",
@@ -11533,7 +11533,7 @@
       "name": "구룡포농협",
       "url": "https://guryongpo.nonghyup.com/bbs/guryongpo/14793/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0119",
@@ -11541,7 +11541,7 @@
       "name": "구미농협",
       "url": "https://kumi.nonghyup.com/bbs/kumi/7100/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0153",
@@ -11549,7 +11549,7 @@
       "name": "금성농협",
       "url": "https://gsnice.nonghyup.com/bbs/gsnice/15781/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0160",
@@ -11557,7 +11557,7 @@
       "name": "금호농협",
       "url": "https://kumho.nonghyup.com/bbs/kumho/17611/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0167",
@@ -11565,7 +11565,7 @@
       "name": "김천농협",
       "url": "https://kchanaro.nonghyup.com/bbs/kchanaro/12941/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0169",
@@ -11573,7 +11573,7 @@
       "name": "김천혁신농협",
       "url": "https://nam.nonghyup.com/bbs/nam/9278/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0180",
@@ -11581,7 +11581,7 @@
       "name": "낙동농협",
       "url": "https://nakdong.nonghyup.com/bbs/nakdong/8009/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0194",
@@ -11589,7 +11589,7 @@
       "name": "남상주농협",
       "url": "https://namsangju.nonghyup.com/bbs/namsangju/14411/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0201",
@@ -11613,7 +11613,7 @@
       "name": "남울진농협",
       "url": "https://namuljin.nonghyup.com/bbs/namuljin/4320/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0213",
@@ -11629,7 +11629,7 @@
       "name": "남포항농협",
       "url": "https://nampohang.nonghyup.com/bbs/nampohang/18150/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0238",
@@ -11637,7 +11637,7 @@
       "name": "다산농협",
       "url": "https://nhdasan.nonghyup.com/bbs/nhdasan/10686/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0241",
@@ -11645,7 +11645,7 @@
       "name": "다인농협",
       "url": "https://dain.nonghyup.com/bbs/dain/10148/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0250",
@@ -11653,7 +11653,7 @@
       "name": "대가농협",
       "url": "https://daega.nonghyup.com/bbs/daega/9798/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0259",
@@ -11669,7 +11669,7 @@
       "name": "동고령농협",
       "url": "https://dongkoryung.nonghyup.com/bbs/dongkoryung/8135/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0293",
@@ -11677,7 +11677,7 @@
       "name": "동구미농협",
       "url": "https://donggumi.nonghyup.com/bbs/donggumi/363/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0302",
@@ -11685,7 +11685,7 @@
       "name": "동명농협",
       "url": "https://dongmyung.nonghyup.com/bbs/dongmyung/11562/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0312",
@@ -11693,7 +11693,7 @@
       "name": "동안동농협",
       "url": "https://dongandong.com/dongandong/87736/subview.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0318",
@@ -11701,7 +11701,7 @@
       "name": "동청도농협",
       "url": "https://cdsd.nonghyup.com/bbs/cdsd/15376/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0325",
@@ -11709,7 +11709,7 @@
       "name": "동해농협",
       "url": "https://donghaenh.nonghyup.com/bbs/donghaenh/15646/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0340",
@@ -11717,7 +11717,7 @@
       "name": "매전농협",
       "url": "https://mj.nonghyup.com/bbs/mj/9665/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0345",
@@ -11725,7 +11725,7 @@
       "name": "모서농협",
       "url": "https://moseo.nonghyup.com/bbs/moseo/7121/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0351",
@@ -11733,7 +11733,7 @@
       "name": "무을농협",
       "url": "https://muul.nonghyup.com/bbs/muul/12972/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0356",
@@ -11741,7 +11741,7 @@
       "name": "문경농협",
       "url": "https://mk.nonghyup.com/bbs/mk/9686/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0362",
@@ -11749,7 +11749,7 @@
       "name": "물야농협",
       "url": "https://mulya.nonghyup.com/bbs/mulya/12068/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0385",
@@ -11757,7 +11757,7 @@
       "name": "벽진농협",
       "url": "https://byeokjin.nonghyup.com/bbs/byeokjin/17106/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0399",
@@ -11765,7 +11765,7 @@
       "name": "봉화농협",
       "url": "https://bonghwa.nonghyup.com/bbs/bonghwa/6377/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0426",
@@ -11773,7 +11773,7 @@
       "name": "북면농협",
       "url": "https://bukmyeon.nonghyup.com/bbs/bukmyeon/17599/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0430",
@@ -11781,7 +11781,7 @@
       "name": "북삼농협",
       "url": "https://buksamnh.nonghyup.com/bbs/buksamnh/6448/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0434",
@@ -11789,7 +11789,7 @@
       "name": "북안농협",
       "url": "https://bukan.nonghyup.com/bbs/bukan/9553/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0435",
@@ -11821,7 +11821,7 @@
       "name": "사벌농협",
       "url": "https://sabeol.nonghyup.com/bbs/sabeol/8377/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0480",
@@ -11837,7 +11837,7 @@
       "name": "상주원예농협",
       "url": "https://sjwh.nonghyup.com/bbs/sjwh/16788/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0484",
@@ -11853,7 +11853,7 @@
       "name": "새의성농협",
       "url": "https://saeus.nonghyup.com/bbs/saeus/11056/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0500",
@@ -11861,7 +11861,7 @@
       "name": "서문경농협",
       "url": "https://smk.nonghyup.com/bbs/smk/13176/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0503",
@@ -11877,7 +11877,7 @@
       "name": "서상주농협",
       "url": "https://seosangju.nonghyup.com/bbs/seosangju/9706/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0517",
@@ -11893,7 +11893,7 @@
       "name": "서의성농협",
       "url": "https://susnh.nonghyup.com/bbs/susnh/7405/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0533",
@@ -11901,7 +11901,7 @@
       "name": "서청도농협",
       "url": "https://scd.nonghyup.com/bbs/scd/7755/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0538",
@@ -11909,7 +11909,7 @@
       "name": "서포항농협",
       "url": "https://sph.nonghyup.com/bbs/sph/10050/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0543",
@@ -11917,7 +11917,7 @@
       "name": "석적농협",
       "url": "https://seokjeok.nonghyup.com/bbs/seokjeok/8884/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0544",
@@ -11925,7 +11925,7 @@
       "name": "선남농협",
       "url": "https://sunnam.nonghyup.com/bbs/sunnam/17498/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0546",
@@ -11933,7 +11933,7 @@
       "name": "선산농협",
       "url": "https://seonsan.nonghyup.com/bbs/seonsan/12559/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0556",
@@ -11941,7 +11941,7 @@
       "name": "성주농협",
       "url": "https://seongju.nonghyup.com/bbs/seongju/13775/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0585",
@@ -11949,7 +11949,7 @@
       "name": "수륜농협",
       "url": "https://suryun.nonghyup.com/bbs/suryun/12193/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0601",
@@ -11957,7 +11957,7 @@
       "name": "신녕농협",
       "url": "https://sn.nonghyup.com/bbs/sn/13786/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0612",
@@ -11965,7 +11965,7 @@
       "name": "신포항농협",
       "url": "https://sinpohang.nonghyup.com/user/indexSub.do?framePath=unknownboard&siteId=sinpohang&dum=dum&boardId=35789&page=1&command=list",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0615",
@@ -11973,7 +11973,7 @@
       "name": "쌍림농협",
       "url": "https://ssanglim.nonghyup.com/bbs/ssanglim/15957/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0619",
@@ -11981,7 +11981,7 @@
       "name": "안강농협",
       "url": "https://angang.nonghyup.com/bbs/angang/13266/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0620",
@@ -11989,7 +11989,7 @@
       "name": "안계농협",
       "url": "https://angye.nonghyup.com/bbs/angye/11863/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0622",
@@ -12013,7 +12013,7 @@
       "name": "안정농협",
       "url": "https://anjungnh.nonghyup.com/bbs/anjungnh/15311/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0638",
@@ -12021,7 +12021,7 @@
       "name": "압량농협",
       "url": "https://apryang.nonghyup.com/bbs/apryang/15324/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0641",
@@ -12029,7 +12029,7 @@
       "name": "약목농협",
       "url": "https://yakmok.nonghyup.com/bbs/yakmok/9029/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0668",
@@ -12045,7 +12045,7 @@
       "name": "영순농협",
       "url": "https://youngsun.nonghyup.com/bbs/youngsun/11831/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0680",
@@ -12053,7 +12053,7 @@
       "name": "영양농협",
       "url": "https://yeongyang.nonghyup.com/bbs/yeongyang/16218/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0683",
@@ -12069,7 +12069,7 @@
       "name": "영천농협",
       "url": "https://yc.nonghyup.com/bbs/yc/13216/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0693",
@@ -12077,7 +12077,7 @@
       "name": "예천농협",
       "url": "https://ycnh.nonghyup.com/bbs/ycnh/17635/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0717",
@@ -12085,7 +12085,7 @@
       "name": "와촌농협",
       "url": "https://wachon.nonghyup.com/bbs/wachon/6142/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0720",
@@ -12093,7 +12093,7 @@
       "name": "왜관농협",
       "url": "https://wgnacf.nonghyup.com/bbs/wgnacf/422/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0721",
@@ -12101,7 +12101,7 @@
       "name": "외동농협",
       "url": "https://oedong.nonghyup.com/bbs/oedong/10403/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0727",
@@ -12109,7 +12109,7 @@
       "name": "용성농협",
       "url": "https://ys.nonghyup.com/bbs/ys/8721/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0728",
@@ -12133,7 +12133,7 @@
       "name": "울진농협",
       "url": "https://uljin.nonghyup.com/bbs/uljin/10071/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0743",
@@ -12141,7 +12141,7 @@
       "name": "울진중앙농협",
       "url": "https://ujja.nonghyup.com/bbs/ujja/5022/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0758",
@@ -12149,7 +12149,7 @@
       "name": "월항농협",
       "url": "https://wolhang.nonghyup.com/bbs/wolhang/7535/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0774",
@@ -12157,7 +12157,7 @@
       "name": "의성농협",
       "url": "https://us.nonghyup.com/bbs/us/12213/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0791",
@@ -12165,7 +12165,7 @@
       "name": "인동농협",
       "url": "https://indong.nonghyup.com/bbs/indong/10340/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0805",
@@ -12181,7 +12181,7 @@
       "name": "자인농협",
       "url": "https://jain.nonghyup.com/bbs/jain/16540/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0817",
@@ -12189,7 +12189,7 @@
       "name": "장기농협",
       "url": "https://jangginh.nonghyup.com/bbs/jangginh/8296/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0838",
@@ -12205,7 +12205,7 @@
       "name": "조마농협",
       "url": "https://joma.nonghyup.com/bbs/joma/19000/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0871",
@@ -12213,7 +12213,7 @@
       "name": "중화농협",
       "url": "https://jhnh.nonghyup.com/bbs/jhnh/17094/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0879",
@@ -12229,7 +12229,7 @@
       "name": "지천농협",
       "url": "https://jichun.nonghyup.com/bbs/jichun/6876/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0883",
@@ -12245,7 +12245,7 @@
       "name": "진량농협",
       "url": "https://jinrang.nonghyup.com/bbs/jinrang/11635/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0935",
@@ -12253,7 +12253,7 @@
       "name": "청도농협",
       "url": "https://cd.nonghyup.com/bbs/cd/13357/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0940",
@@ -12269,7 +12269,7 @@
       "name": "초전농협",
       "url": "https://chojeon.nonghyup.com/bbs/chojeon/10320/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0951",
@@ -12277,7 +12277,7 @@
       "name": "춘양농협",
       "url": "https://cynha.nonghyup.com/bbs/cynha/19236/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0993",
@@ -12285,7 +12285,7 @@
       "name": "포항농협",
       "url": "https://pohang.nonghyup.com/bbs/pohang/15565/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0996",
@@ -12293,7 +12293,7 @@
       "name": "풍기농협",
       "url": "https://punggi.nonghyup.com/bbs/punggi/13093/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0997",
@@ -12309,7 +12309,7 @@
       "name": "하양농협",
       "url": "https://hayang.nonghyup.com/bbs/hayang/6712/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-1038",
@@ -12317,7 +12317,7 @@
       "name": "해평농협",
       "url": "https://haepyeong.nonghyup.com/bbs/haepyeong/13614/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-1055",
@@ -12333,7 +12333,7 @@
       "name": "흥해농협",
       "url": "https://hh.nonghyup.com/bbs/hh/11267/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0102",
@@ -12341,7 +12341,7 @@
       "name": "광주농협",
       "url": "https://farmersbank.nonghyup.com/bbs/farmersbank/6814/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0105",
@@ -12349,7 +12349,7 @@
       "name": "광주원예농협",
       "url": "https://wonhyup.nonghyup.com/bbs/wonhyup/11438/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0182",
@@ -12357,7 +12357,7 @@
       "name": "남광주농협",
       "url": "https://nkj.nonghyup.com/bbs/nkj/13702/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0274",
@@ -12365,7 +12365,7 @@
       "name": "대촌농협",
       "url": "https://daechon.nonghyup.com/bbs/daechon/13417/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0291",
@@ -12373,7 +12373,7 @@
       "name": "동곡농협",
       "url": "https://donggok.nonghyup.com/bbs/donggok/6742/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0394",
@@ -12381,7 +12381,7 @@
       "name": "본량농협",
       "url": "https://bonryang.nonghyup.com/bbs/bonryang/9897/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0421",
@@ -12389,7 +12389,7 @@
       "name": "북광주농협",
       "url": "https://bkj.nonghyup.com/bbs/bkj/709/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0462",
@@ -12397,7 +12397,7 @@
       "name": "삼도농협",
       "url": "https://samdonh.nonghyup.com/bbs/samdonh/8366/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0494",
@@ -12405,7 +12405,7 @@
       "name": "서광주농협",
       "url": "https://seogwangju.nonghyup.com/bbs/seogwangju/11736/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0530",
@@ -12413,7 +12413,7 @@
       "name": "서창농협",
       "url": "https://seochang.nonghyup.com/bbs/seochang/14189/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0579",
@@ -12421,7 +12421,7 @@
       "name": "송정농협",
       "url": "https://sjnh.nonghyup.com/bbs/sjnh/14210/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0806",
@@ -12429,7 +12429,7 @@
       "name": "임곡농협",
       "url": "https://imgok.nonghyup.com/bbs/imgok/6825/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0984",
@@ -12437,7 +12437,7 @@
       "name": "평동농협",
       "url": "https://pdnh.nonghyup.com/bbs/pdnh/12096/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-1001",
@@ -12445,7 +12445,7 @@
       "name": "하남농협",
       "url": "https://hanam.nonghyup.com/bbs/hanam/10636/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0007",
@@ -12453,7 +12453,7 @@
       "name": "가창농협",
       "url": "https://gachang.nonghyup.com/bbs/gachang/12548/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0066",
@@ -12461,7 +12461,7 @@
       "name": "고산농협",
       "url": "https://gosan.nonghyup.com/bbs/gosan/7879/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0088",
@@ -12469,7 +12469,7 @@
       "name": "공산농협",
       "url": "https://gongsan.nonghyup.com/bbs/gongsan/6297/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0126",
@@ -12477,7 +12477,7 @@
       "name": "구지농협",
       "url": "https://guji.nonghyup.com/bbs/guji/7889/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0133",
@@ -12485,7 +12485,7 @@
       "name": "군위농협",
       "url": "https://gunwi.nonghyup.com/bbs/gunwi/6397/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0231",
@@ -12493,7 +12493,7 @@
       "name": "논공농협",
       "url": "https://nongong.nonghyup.com/bbs/nongong/17136/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0237",
@@ -12501,7 +12501,7 @@
       "name": "다사농협",
       "url": "https://dasa.nonghyup.com/bbs/dasa/6621/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0253",
@@ -12509,7 +12509,7 @@
       "name": "대구경북능금농협",
       "url": "https://apple.nonghyup.com/bbs/apple/9822/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0255",
@@ -12517,7 +12517,7 @@
       "name": "대구경북원예농협",
       "url": "https://dk.nonghyup.com/bbs/dk/6682/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0297",
@@ -12525,7 +12525,7 @@
       "name": "동대구농협",
       "url": "https://green.nonghyup.com/bbs/green/15443/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0320",
@@ -12533,7 +12533,7 @@
       "name": "동촌농협",
       "url": "https://idongchon.nonghyup.com/bbs/idongchon/8265/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0367",
@@ -12541,7 +12541,7 @@
       "name": "반야월농협",
       "url": "https://byw.nonghyup.com/bbs/byw/15468/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0424",
@@ -12549,7 +12549,7 @@
       "name": "북대구농협",
       "url": "https://btg.nonghyup.com/bbs/btg/13929/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0498",
@@ -12557,7 +12557,7 @@
       "name": "서대구농협",
       "url": "https://sdg.nonghyup.com/bbs/sdg/12516/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0554",
@@ -12565,7 +12565,7 @@
       "name": "성서농협",
       "url": "https://seongseo.nonghyup.com/bbs/seongseo/8479/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0712",
@@ -12573,7 +12573,7 @@
       "name": "옥포농협",
       "url": "https://okpo.nonghyup.com/bbs/okpo/10539/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0756",
@@ -12581,7 +12581,7 @@
       "name": "월배농협",
       "url": "https://wolbae.nonghyup.com/bbs/wolbae/8612/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0760",
@@ -12589,7 +12589,7 @@
       "name": "유가농협",
       "url": "https://yuga.nonghyup.com/bbs/yuga/17146/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0962",
@@ -12597,7 +12597,7 @@
       "name": "칠곡농협",
       "url": "https://ichilgok.nonghyup.com/bbs/ichilgok/12712/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0980",
@@ -12613,7 +12613,7 @@
       "name": "하빈농협",
       "url": "https://habin.nonghyup.com/bbs/habin/9958/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-1043",
@@ -12621,7 +12621,7 @@
       "name": "현풍농협",
       "url": "https://hpnonghyup.nonghyup.com/bbs/hpnonghyup/11277/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-1060",
@@ -12629,7 +12629,7 @@
       "name": "화원농협",
       "url": "https://hwawon.nonghyup.com/bbs/hwawon/8225/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0162",
@@ -12637,7 +12637,7 @@
       "name": "기성농협",
       "url": "https://kisung.nonghyup.com/bbs/kisung/8336/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0183",
@@ -12645,7 +12645,7 @@
       "name": "남대전농협",
       "url": "https://namdaejeon.nonghyup.com/bbs/namdaejeon/13671/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "c-tjwy",
@@ -12653,7 +12653,7 @@
       "name": "대전원예농협 하나로마트",
       "url": "https://tjwy.nonghyup.com/bbs/tjwy/313/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0298",
@@ -12661,7 +12661,7 @@
       "name": "동대전농협",
       "url": "https://podo.nonghyup.com/bbs/podo/12100/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0425",
@@ -12669,7 +12669,7 @@
       "name": "북대전농협",
       "url": "https://ndj.nonghyup.com/bbs/ndj/8490/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0453",
@@ -12677,7 +12677,7 @@
       "name": "산내농협",
       "url": "https://sannaenh.nonghyup.com/bbs/sannaenh/11369/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0499",
@@ -12685,7 +12685,7 @@
       "name": "서대전농협",
       "url": "https://sdj.nonghyup.com/bbs/sdj/11716/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0504",
@@ -12693,7 +12693,7 @@
       "name": "서부농협",
       "url": "https://daejeonseobu.nonghyup.com/bbs/daejeonseobu/9812/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0609",
@@ -12701,7 +12701,7 @@
       "name": "신탄진농협",
       "url": "https://sintanjin.nonghyup.com/bbs/sintanjin/11779/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0762",
@@ -12709,7 +12709,7 @@
       "name": "유성농협",
       "url": "https://yuseong.nonghyup.com/bbs/yuseong/7929/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0896",
@@ -12717,7 +12717,7 @@
       "name": "진잠농협",
       "url": "https://jinjam.nonghyup.com/bbs/jinjam/9072/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0964",
@@ -12725,7 +12725,7 @@
       "name": "탄동농협",
       "url": "https://tandong.nonghyup.com/bbs/tandong/13186/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-1068",
@@ -12733,7 +12733,7 @@
       "name": "회덕농협",
       "url": "https://hoedeok.nonghyup.com/user/indexSub.do?framePath=unknownboard&siteId=hoedeok&dum=dum&boardId=5569597&page=1&command=list",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0002",
@@ -12749,7 +12749,7 @@
       "name": "남부산농협",
       "url": "https://nambusan.nonghyup.com/bbs/nambusan/8838/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0230",
@@ -12773,7 +12773,7 @@
       "name": "동부산농협",
       "url": "https://dongbusan.nonghyup.com/bbs/dongbusan/17403/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0343",
@@ -12781,7 +12781,7 @@
       "name": "명지농협",
       "url": "https://myeongji.nonghyup.com/bbs/myeongji/9618/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0402",
@@ -12789,7 +12789,7 @@
       "name": "부경원예농협",
       "url": "https://bkflower.nonghyup.com/bbs/bkflower/17158/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0429",
@@ -12797,7 +12797,7 @@
       "name": "북부산농협",
       "url": "https://bukbusannonghyup.com/bukbusannonghyup/52753/subview.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0505",
@@ -12805,7 +12805,7 @@
       "name": "서부산농협",
       "url": "https://nhseobusan.nonghyup.com/bbs/nhseobusan/13692/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0866",
@@ -12821,7 +12821,7 @@
       "name": "해운대농협",
       "url": "https://haeundae.nonghyup.com/bbs/haeundae/12951/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0019",
@@ -12829,7 +12829,7 @@
       "name": "강동농협",
       "url": "https://kdnh.nonghyup.com/bbs/kdnh/8326/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0051",
@@ -12837,7 +12837,7 @@
       "name": "경서농협",
       "url": "https://kyungseo.nonghyup.com/bbs/kyungseo/11318/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0093",
@@ -12845,7 +12845,7 @@
       "name": "관악농협",
       "url": "https://kanh.nonghyup.com/bbs/kanh/14986/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0195",
@@ -12853,7 +12853,7 @@
       "name": "남서울농협",
       "url": "https://nsw.nonghyup.com/bbs/nsw/12444/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0308",
@@ -12861,7 +12861,7 @@
       "name": "동서울농협",
       "url": "https://dongseoul.nonghyup.com/bbs/dongseoul/10466/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0431",
@@ -12869,7 +12869,7 @@
       "name": "북서울농협",
       "url": "https://bukseoul.nonghyup.com/bbs/bukseoul/6469/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0512",
@@ -12877,7 +12877,7 @@
       "name": "서서울농협",
       "url": "https://seoseoul.nonghyup.com/bbs/seoseoul/11097/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0524",
@@ -12885,7 +12885,7 @@
       "name": "서울원예농협",
       "url": "https://seoulwynh.nonghyup.com/bbs/seoulwynh/14200/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0581",
@@ -12893,7 +12893,7 @@
       "name": "송파농협",
       "url": "https://songpa.nonghyup.com/bbs/songpa/8541/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0671",
@@ -12901,7 +12901,7 @@
       "name": "영동농협",
       "url": "https://gangnam.nonghyup.com/bbs/gangnam/17530/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0672",
@@ -12917,7 +12917,7 @@
       "name": "중앙농협",
       "url": "https://sjanh.nonghyup.com/bbs/sjanh/10570/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0196",
@@ -12925,7 +12925,7 @@
       "name": "남세종농협",
       "url": "https://sejonggangnam.nonghyup.com/bbs/sejonggangnam/14179/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0310",
@@ -12933,7 +12933,7 @@
       "name": "동세종농협",
       "url": "https://dongsejong.nonghyup.com/bbs/dongsejong/13531/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0563",
@@ -12941,7 +12941,7 @@
       "name": "세종동부농협",
       "url": "https://sejongbugang.nonghyup.com/bbs/sejongbugang/8905/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0564",
@@ -12949,7 +12949,7 @@
       "name": "세종서부농협",
       "url": "https://jknacf.nonghyup.com/bbs/jknacf/6947/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0566",
@@ -12957,7 +12957,7 @@
       "name": "세종중앙농협",
       "url": "https://sjc.nonghyup.com/bbs/sjc/15611/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0858",
@@ -12965,7 +12965,7 @@
       "name": "조치원농협",
       "url": "https://jochiwon.nonghyup.com/bbs/jochiwon/13134/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0018",
@@ -12973,7 +12973,7 @@
       "name": "강동농협",
       "url": "https://gangdongnonghyup.nonghyup.com/bbs/gangdongnonghyup/14454/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0235",
@@ -12981,7 +12981,7 @@
       "name": "농소농협",
       "url": "https://nongso.nonghyup.com/bbs/nongso/10227/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0370",
@@ -12989,7 +12989,7 @@
       "name": "방어진농협",
       "url": "https://bej.nonghyup.com/bbs/bej/12829/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0383",
@@ -12997,7 +12997,7 @@
       "name": "범서농협",
       "url": "https://beomseo.nonghyup.com/bbs/beomseo/13286/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0461",
@@ -13005,7 +13005,7 @@
       "name": "삼남농협",
       "url": "https://samnam.nonghyup.com/bbs/samnam/13735/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0478",
@@ -13021,7 +13021,7 @@
       "name": "서생농협",
       "url": "https://seosaeng.nonghyup.com/bbs/seosaeng/8500/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0654",
@@ -13029,7 +13029,7 @@
       "name": "언양농협",
       "url": "https://eonyang.nonghyup.com/bbs/eonyang/11247/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0713",
@@ -13037,7 +13037,7 @@
       "name": "온산농협",
       "url": "https://onsan.nonghyup.com/bbs/onsan/13723/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0715",
@@ -13045,7 +13045,7 @@
       "name": "온양농협",
       "url": "https://onyang.nonghyup.com/bbs/onyang/8955/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0868",
@@ -13053,7 +13053,7 @@
       "name": "중앙농협",
       "url": "https://ulsanja.nonghyup.com/bbs/ulsanja/4275/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0869",
@@ -13061,7 +13061,7 @@
       "name": "중울산농협",
       "url": "https://jusnh.nonghyup.com/bbs/jusnh/11645/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0937",
@@ -13077,7 +13077,7 @@
       "name": "강화남부농협",
       "url": "https://ganghwanambu.nonghyup.com/bbs/ganghwanambu/9584/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0033",
@@ -13085,7 +13085,7 @@
       "name": "강화농협",
       "url": "https://ganghwa.nonghyup.com/bbs/ganghwa/10882/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0034",
@@ -13093,7 +13093,7 @@
       "name": "강화인삼농협",
       "url": "https://ganghwainsam.nonghyup.com/bbs/ganghwainsam/6846/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0043",
@@ -13101,7 +13101,7 @@
       "name": "검단농협",
       "url": "https://geomdan.nonghyup.com/bbs/geomdan/12569/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0056",
@@ -13109,7 +13109,7 @@
       "name": "계양농협",
       "url": "https://g.nonghyup.com/bbs/g/7849/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0184",
@@ -13117,7 +13117,7 @@
       "name": "남동농협",
       "url": "https://nd.nonghyup.com/bbs/nd/10138/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0209",
@@ -13125,7 +13125,7 @@
       "name": "남인천농협",
       "url": "https://nicac.nonghyup.com/bbs/nicac/11339/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0373",
@@ -13133,7 +13133,7 @@
       "name": "백령농협",
       "url": "https://blnh.nonghyup.com/bbs/blnh/9393/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0419",
@@ -13141,7 +13141,7 @@
       "name": "부평농협",
       "url": "https://bpnh.nonghyup.com/bbs/bpnh/12306/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0492",
@@ -13149,7 +13149,7 @@
       "name": "서강화농협",
       "url": "https://seogh.nonghyup.com/bbs/seogh/11726/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0528",
@@ -13157,7 +13157,7 @@
       "name": "서인천농협",
       "url": "https://seoincheon.nonghyup.com/bbs/seoincheon/11748/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0796",
@@ -13165,7 +13165,7 @@
       "name": "인천옹진농협",
       "url": "https://incheonongjin.nonghyup.com/bbs/incheonongjin/14421/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0797",
@@ -13173,7 +13173,7 @@
       "name": "인천원예농협",
       "url": "https://icwy.nonghyup.com/bbs/icwy/10330/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0863",
@@ -13181,7 +13181,7 @@
       "name": "중구농협",
       "url": "https://junggu.nonghyup.com/bbs/junggu/9978/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "c-nhbid",
@@ -13205,7 +13205,7 @@
       "name": "강진남부농협",
       "url": "https://kjnb.nonghyup.com/bbs/kjnb/12961/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0028",
@@ -13213,7 +13213,7 @@
       "name": "강진농협",
       "url": "https://kangjin.nonghyup.com/bbs/kangjin/18979/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0030",
@@ -13221,7 +13221,7 @@
       "name": "강진한들농협",
       "url": "https://handeul.nonghyup.com/bbs/handeul/12982/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0037",
@@ -13229,7 +13229,7 @@
       "name": "거금도농협",
       "url": "https://geogeumdo.nonghyup.com/user/indexSub.do?framePath=unknownboard&siteId=geogeumdo&dum=dum&boardId=65240&page=1&command=list",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0054",
@@ -13237,7 +13237,7 @@
       "name": "계곡농협",
       "url": "https://gyegok.nonghyup.com/bbs/gyegok/16168/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0068",
@@ -13245,7 +13245,7 @@
       "name": "고서농협",
       "url": "https://goseo.nonghyup.com/bbs/goseo/18497/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0078",
@@ -13253,7 +13253,7 @@
       "name": "고흥농협",
       "url": "https://goheung.nonghyup.com/bbs/goheung/14965/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0080",
@@ -13261,7 +13261,7 @@
       "name": "곡성농협",
       "url": "https://gokseongnh.nonghyup.com/bbs/gokseongnh/14464/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0087",
@@ -13269,7 +13269,7 @@
       "name": "공산농협",
       "url": "https://njgsnh.nonghyup.com/bbs/njgsnh/13053/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0092",
@@ -13277,7 +13277,7 @@
       "name": "관산농협",
       "url": "https://jhgwansan.nonghyup.com/bbs/jhgwansan/16180/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0098",
@@ -13301,7 +13301,7 @@
       "name": "구례농협",
       "url": "https://gurye.nonghyup.com/bbs/gurye/16204/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0132",
@@ -13309,7 +13309,7 @@
       "name": "군서농협",
       "url": "https://gunseo.nonghyup.com/bbs/gunseo/14045/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0138",
@@ -13317,7 +13317,7 @@
       "name": "굴비골농협",
       "url": "https://gulbigol.nonghyup.com/bbs/gulbigol/6357/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0152",
@@ -13325,7 +13325,7 @@
       "name": "금성농협",
       "url": "https://kkk.nonghyup.com/bbs/kkk/8356/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0157",
@@ -13333,7 +13333,7 @@
       "name": "금정농협",
       "url": "https://kjnh.nonghyup.com/bbs/kjnh/15555/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0158",
@@ -13341,7 +13341,7 @@
       "name": "금천농협",
       "url": "https://kc.nonghyup.com/bbs/kc/12747/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0176",
@@ -13349,7 +13349,7 @@
       "name": "나비골농협",
       "url": "https://nabigol.nonghyup.com/bbs/nabigol/13654/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0177",
@@ -13365,7 +13365,7 @@
       "name": "나주배원예농협",
       "url": "https://najupear.nonghyup.com/bbs/najupear/16667/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0187",
@@ -13373,7 +13373,7 @@
       "name": "남면농협",
       "url": "https://nanonh.nonghyup.com/bbs/nanonh/8462/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0197",
@@ -13381,7 +13381,7 @@
       "name": "남신안농협",
       "url": "https://namsinan.nonghyup.com/bbs/namsinan/17017/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0215",
@@ -13389,7 +13389,7 @@
       "name": "남평농협",
       "url": "https://np.nonghyup.com/bbs/np/8155/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0227",
@@ -13397,7 +13397,7 @@
       "name": "노안농협",
       "url": "https://noan.nonghyup.com/bbs/noan/14815/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0228",
@@ -13405,7 +13405,7 @@
       "name": "노화농협",
       "url": "https://nohwa.nonghyup.com/bbs/nohwa/11016/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0229",
@@ -13413,7 +13413,7 @@
       "name": "녹동농협",
       "url": "https://nokdong.nonghyup.com/bbs/nokdong/11026/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0236",
@@ -13421,7 +13421,7 @@
       "name": "능주농협",
       "url": "https://neungju.nonghyup.com/bbs/neungju/10973/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0239",
@@ -13429,7 +13429,7 @@
       "name": "다시농협",
       "url": "https://dasinh.nonghyup.com/bbs/dasinh/11549/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0240",
@@ -13437,7 +13437,7 @@
       "name": "다압농협",
       "url": "https://dbnh.nonghyup.com/bbs/dbnh/7969/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0245",
@@ -13445,7 +13445,7 @@
       "name": "담양농협",
       "url": "https://dydamyang.nonghyup.com/bbs/dydamyang/14013/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0267",
@@ -13453,7 +13453,7 @@
       "name": "대전농협",
       "url": "https://dj.nonghyup.com/bbs/dj/12920/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0280",
@@ -13461,7 +13461,7 @@
       "name": "도곡농협",
       "url": "https://dogok.nonghyup.com/bbs/dogok/16416/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0284",
@@ -13469,7 +13469,7 @@
       "name": "도초농협",
       "url": "https://docho.nonghyup.com/bbs/docho/15542/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0285",
@@ -13477,7 +13477,7 @@
       "name": "동강농협",
       "url": "https://dongkangari.nonghyup.com/bbs/dongkangari/10869/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0292",
@@ -13485,7 +13485,7 @@
       "name": "동광양농협",
       "url": "https://dgynh.nonghyup.com/bbs/dgynh/7819/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0304",
@@ -13493,7 +13493,7 @@
       "name": "동복농협",
       "url": "https://dongboknh.nonghyup.com/bbs/dongboknh/15621/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0332",
@@ -13501,7 +13501,7 @@
       "name": "득량농협",
       "url": "https://deukryang.nonghyup.com/bbs/deukryang/14686/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0333",
@@ -13509,7 +13509,7 @@
       "name": "땅끝농협",
       "url": "https://ttangkkeut.nonghyup.com/bbs/ttangkkeut/13849/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0337",
@@ -13517,7 +13517,7 @@
       "name": "마한농협",
       "url": "https://mahan.nonghyup.com/bbs/mahan/11328/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0347",
@@ -13525,7 +13525,7 @@
       "name": "목포농협",
       "url": "https://mokpo.nonghyup.com/bbs/mokpo/9989/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0348",
@@ -13533,7 +13533,7 @@
       "name": "목포원예농협",
       "url": "https://mokpowonye.nonghyup.com/bbs/mokpowonye/9726/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0349",
@@ -13541,7 +13541,7 @@
       "name": "몽탄농협",
       "url": "https://mongtannh.nonghyup.com/bbs/mongtannh/2428/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0352",
@@ -13549,7 +13549,7 @@
       "name": "무정농협",
       "url": "https://moojung.nonghyup.com/bbs/moojung/4001/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0358",
@@ -13557,7 +13557,7 @@
       "name": "문내농협",
       "url": "https://munnae.nonghyup.com/bbs/munnae/17043/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0376",
@@ -13565,7 +13565,7 @@
       "name": "백수농협",
       "url": "https://baeksu.nonghyup.com/bbs/baeksu/8987/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0378",
@@ -13581,7 +13581,7 @@
       "name": "벌교농협",
       "url": "https://beolgyo.nonghyup.com/bbs/beolgyo/11507/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0390",
@@ -13589,7 +13589,7 @@
       "name": "보성농협",
       "url": "https://boseong.nonghyup.com/bbs/boseong/6387/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0396",
@@ -13597,7 +13597,7 @@
       "name": "봉산농협",
       "url": "https://bs.nonghyup.com/bbs/bs/12319/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0400",
@@ -13605,7 +13605,7 @@
       "name": "봉황농협",
       "url": "https://bonghwang.nonghyup.com/bbs/bonghwang/12861/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0427",
@@ -13613,7 +13613,7 @@
       "name": "북부농협",
       "url": "https://bb.nonghyup.com/bbs/bb/15456/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0433",
@@ -13621,7 +13621,7 @@
       "name": "북신안농협",
       "url": "https://buksinan.nonghyup.com/bbs/buksinan/16742/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0442",
@@ -13629,7 +13629,7 @@
       "name": "북평농협",
       "url": "https://bukpyeong.nonghyup.com/bbs/bukpyeong/6428/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0454",
@@ -13637,7 +13637,7 @@
       "name": "산동농협",
       "url": "https://sandongnh.nonghyup.com/bbs/sandongnh/16921/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0456",
@@ -13645,7 +13645,7 @@
       "name": "산이농협",
       "url": "https://sani.nonghyup.com/bbs/sani/17195/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0459",
@@ -13653,7 +13653,7 @@
       "name": "산포농협",
       "url": "https://spnh.nonghyup.com/bbs/spnh/14220/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0460",
@@ -13661,7 +13661,7 @@
       "name": "삼계농협",
       "url": "https://essal.nonghyup.com/bbs/essal/13583/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0465",
@@ -13669,7 +13669,7 @@
       "name": "삼서농협",
       "url": "https://samseo.nonghyup.com/bbs/samseo/16944/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0471",
@@ -13677,7 +13677,7 @@
       "name": "삼향농협",
       "url": "https://samhyang.nonghyup.com/bbs/samhyang/14148/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0472",
@@ -13685,7 +13685,7 @@
       "name": "삼호농협",
       "url": "https://samho.nonghyup.com/bbs/samho/16957/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0519",
@@ -13693,7 +13693,7 @@
       "name": "서영광농협",
       "url": "https://seoyeonggwang.nonghyup.com/bbs/seoyeonggwang/11769/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0520",
@@ -13701,7 +13701,7 @@
       "name": "서영암농협",
       "url": "https://syanh.nonghyup.com/bbs/syanh/9372/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0529",
@@ -13709,7 +13709,7 @@
       "name": "서진도농협",
       "url": "https://seojindo.nonghyup.com/bbs/seojindo/16852/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0541",
@@ -13717,7 +13717,7 @@
       "name": "석곡농협",
       "url": "https://seokgok.nonghyup.com/bbs/seokgok/12120/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0547",
@@ -13725,7 +13725,7 @@
       "name": "선진농협",
       "url": "https://seonjin.nonghyup.com/bbs/seonjin/16826/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0567",
@@ -13741,7 +13741,7 @@
       "name": "손불농협",
       "url": "https://sonbul.nonghyup.com/bbs/sonbul/11390/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0586",
@@ -13749,7 +13749,7 @@
       "name": "수북농협",
       "url": "https://subuknh.nonghyup.com/bbs/subuknh/16654/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0605",
@@ -13757,7 +13757,7 @@
       "name": "신북농협",
       "url": "https://shinbuk.nonghyup.com/bbs/shinbuk/12140/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0607",
@@ -13765,7 +13765,7 @@
       "name": "신안농협",
       "url": "https://sinan.nonghyup.com/bbs/sinan/8059/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0632",
@@ -13773,7 +13773,7 @@
       "name": "안양농협",
       "url": "https://anyangnh.nonghyup.com/bbs/anyangnh/18957/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0639",
@@ -13781,7 +13781,7 @@
       "name": "압해농협",
       "url": "https://ahnh.nonghyup.com/bbs/ahnh/14666/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0656",
@@ -13789,7 +13789,7 @@
       "name": "여수농협",
       "url": "https://yeosu.nonghyup.com/bbs/yeosu/13237/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0657",
@@ -13797,7 +13797,7 @@
       "name": "여수원예농협",
       "url": "https://yswonhyup.nonghyup.com/bbs/yswonhyup/7233/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0661",
@@ -13805,7 +13805,7 @@
       "name": "여천농협",
       "url": "https://yeocheon.nonghyup.com/bbs/yeocheon/12659/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0666",
@@ -13813,7 +13813,7 @@
       "name": "영광농협",
       "url": "https://yg.nonghyup.com/bbs/yg/9051/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0675",
@@ -13821,7 +13821,7 @@
       "name": "영산포농협",
       "url": "https://ysp.nonghyup.com/bbs/ysp/7223/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0677",
@@ -13829,7 +13829,7 @@
       "name": "영암낭주농협",
       "url": "https://yeongamnangju.nonghyup.com/bbs/yeongamnangju/14241/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0678",
@@ -13837,7 +13837,7 @@
       "name": "영암농협",
       "url": "https://yanh.nonghyup.com/bbs/yanh/13880/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0705",
@@ -13845,7 +13845,7 @@
       "name": "옥과농협",
       "url": "https://ok.nonghyup.com/bbs/ok/18099/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0710",
@@ -13861,7 +13861,7 @@
       "name": "완도농협",
       "url": "https://wando.nonghyup.com/bbs/wando/13869/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0724",
@@ -13869,7 +13869,7 @@
       "name": "용두농협",
       "url": "https://yongdunh.nonghyup.com/bbs/yongdunh/15988/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0726",
@@ -13877,7 +13877,7 @@
       "name": "용산농협",
       "url": "https://yongsan.nonghyup.com/bbs/yongsan/15794/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0736",
@@ -13885,7 +13885,7 @@
       "name": "운남농협",
       "url": "https://unnam.nonghyup.com/bbs/unnam/13859/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0757",
@@ -13893,7 +13893,7 @@
       "name": "월출산농협",
       "url": "https://wcs.nonghyup.com/bbs/wcs/15967/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0782",
@@ -13901,7 +13901,7 @@
       "name": "이양청풍농협",
       "url": "https://iyang.nonghyup.com/bbs/iyang/15937/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0800",
@@ -13909,7 +13909,7 @@
       "name": "일로농협",
       "url": "https://illo.nonghyup.com/bbs/illo/8276/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0810",
@@ -13917,7 +13917,7 @@
       "name": "임자농협",
       "url": "https://imja.nonghyup.com/bbs/imja/16477/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0812",
@@ -13925,7 +13925,7 @@
       "name": "입면농협",
       "url": "https://ipmyeon.nonghyup.com/bbs/ipmyeon/13043/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0819",
@@ -13933,7 +13933,7 @@
       "name": "장성농협",
       "url": "https://jangseongnh.nonghyup.com/bbs/jangseongnh/10656/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0831",
@@ -13941,7 +13941,7 @@
       "name": "전남무안농협",
       "url": "https://muan.nonghyup.com/bbs/muan/7132/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0832",
@@ -13949,7 +13949,7 @@
       "name": "전남서남부채소농협",
       "url": "https://snb.nonghyup.com/bbs/snb/4986/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0840",
@@ -13957,7 +13957,7 @@
       "name": "정남진장흥농협",
       "url": "https://jnj.nonghyup.com/bbs/jnj/9309/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0885",
@@ -13965,7 +13965,7 @@
       "name": "진도농협",
       "url": "https://jindo.nonghyup.com/bbs/jindo/19278/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0892",
@@ -13981,7 +13981,7 @@
       "name": "진원농협",
       "url": "https://jinwonnh.nonghyup.com/bbs/jinwonnh/6927/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0921",
@@ -13989,7 +13989,7 @@
       "name": "창평농협",
       "url": "https://changpyeong.nonghyup.com/bbs/changpyeong/13950/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0922",
@@ -13997,7 +13997,7 @@
       "name": "천관농협",
       "url": "https://cg.nonghyup.com/bbs/cg/16043/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0928",
@@ -14013,7 +14013,7 @@
       "name": "천지농협",
       "url": "https://cjnong.nonghyup.com/bbs/cjnong/13387/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0932",
@@ -14021,7 +14021,7 @@
       "name": "청계농협",
       "url": "https://cheonggye.nonghyup.com/bbs/cheonggye/14335/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0981",
@@ -14029,7 +14029,7 @@
       "name": "팔영농협",
       "url": "https://palyoung.nonghyup.com/user/boardList.do?command=list2&boardId=115060&parent=%2Fuser%2FindexSub.do%3FframePath%3Dunknownboard%26siteId%3Dpalyoung",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0998",
@@ -14037,7 +14037,7 @@
       "name": "풍양농협",
       "url": "https://poongyang.nonghyup.com/bbs/poongyang/13073/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-1026",
@@ -14045,7 +14045,7 @@
       "name": "함평농협",
       "url": "https://hpnong.nonghyup.com/bbs/hpnong/18486/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-1034",
@@ -14053,7 +14053,7 @@
       "name": "해남농협",
       "url": "https://haenam.nonghyup.com/bbs/haenam/11593/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-1041",
@@ -14061,7 +14061,7 @@
       "name": "현산농협",
       "url": "https://hyunsan.nonghyup.com/bbs/hyunsan/16465/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-1054",
@@ -14069,7 +14069,7 @@
       "name": "화산농협",
       "url": "https://hwasannh.nonghyup.com/bbs/hwasannh/16439/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-1058",
@@ -14077,7 +14077,7 @@
       "name": "화순농협",
       "url": "https://hwasunnh.nonghyup.com/bbs/hwasunnh/14441/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-1065",
@@ -14085,7 +14085,7 @@
       "name": "황룡농협",
       "url": "https://hwangryong.nonghyup.com/bbs/hwangryong/16426/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-1066",
@@ -14093,7 +14093,7 @@
       "name": "황산농협",
       "url": "https://hwangsan.nonghyup.com/bbs/hwangsan/6773/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-1070",
@@ -14101,7 +14101,7 @@
       "name": "회천농협",
       "url": "https://hch.nonghyup.com/bbs/hch/18459/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0057",
@@ -14109,7 +14109,7 @@
       "name": "계화농협",
       "url": "https://gyehwa.nonghyup.com/bbs/gyehwa/15508/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0075",
@@ -14125,7 +14125,7 @@
       "name": "공덕농협",
       "url": "https://nhkd.nonghyup.com/bbs/nhkd/16993/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0111",
@@ -14133,7 +14133,7 @@
       "name": "광활농협",
       "url": "https://ghnh.nonghyup.com/bbs/ghnh/15768/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0124",
@@ -14141,7 +14141,7 @@
       "name": "구이농협",
       "url": "https://gui.nonghyup.com/user/indexSub.do?codyMenuSeq=1721994&siteId=gui",
       "isNoticeUrl": true,
-      "siteStatus": "no_board"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0127",
@@ -14149,7 +14149,7 @@
       "name": "구천동농협",
       "url": "https://gucheondong.nonghyup.com/bbs/gucheondong/7667/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0130",
@@ -14157,7 +14157,7 @@
       "name": "군산농협",
       "url": "https://gs.nonghyup.com/bbs/gs/6317/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0131",
@@ -14165,7 +14165,7 @@
       "name": "군산원예농협",
       "url": "https://kswonhyup.nonghyup.com/bbs/kswonhyup/8824/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0147",
@@ -14173,7 +14173,7 @@
       "name": "금만농협",
       "url": "https://geumman.nonghyup.com/bbs/geumman/11257/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0150",
@@ -14181,7 +14181,7 @@
       "name": "금산농협",
       "url": "https://geumsannh.nonghyup.com/bbs/geumsannh/9519/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0165",
@@ -14189,7 +14189,7 @@
       "name": "김제농협",
       "url": "https://gimje.nonghyup.com/bbs/gimje/7565/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0166",
@@ -14197,7 +14197,7 @@
       "name": "김제원예농협",
       "url": "https://kimjewh.nonghyup.com/bbs/kimjewh/10953/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0191",
@@ -14205,7 +14205,7 @@
       "name": "남부안농협",
       "url": "https://nambuan.nonghyup.com/bbs/nambuan/2410/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0204",
@@ -14213,7 +14213,7 @@
       "name": "남원농협",
       "url": "https://namwon.nonghyup.com/bbs/namwon/576/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0206",
@@ -14221,7 +14221,7 @@
       "name": "남원원예농협",
       "url": "https://nwwnh.nonghyup.com/bbs/nwwnh/8039/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0220",
@@ -14229,7 +14229,7 @@
       "name": "낭산농협",
       "url": "https://nangsan.nonghyup.com/bbs/nangsan/12434/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0264",
@@ -14237,7 +14237,7 @@
       "name": "대야농협",
       "url": "https://kissal.nonghyup.com/bbs/kissal/15599/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0288",
@@ -14245,7 +14245,7 @@
       "name": "동계농협",
       "url": "https://donggye.nonghyup.com/bbs/donggye/13490/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0295",
@@ -14253,7 +14253,7 @@
       "name": "동김제농협",
       "url": "https://dongkimjae.nonghyup.com/bbs/dongkimjae/6752/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0339",
@@ -14261,7 +14261,7 @@
       "name": "망성농협",
       "url": "https://mangsung.nonghyup.com/bbs/mangsung/9019/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0353",
@@ -14269,7 +14269,7 @@
       "name": "무주농협",
       "url": "https://muju.nonghyup.com/bbs/muju/14996/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0372",
@@ -14277,7 +14277,7 @@
       "name": "백구농협",
       "url": "https://backgu.nonghyup.com/bbs/backgu/10808/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0374",
@@ -14293,7 +14293,7 @@
       "name": "백운농협",
       "url": "https://baekun.nonghyup.com/bbs/baekun/11177/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0386",
@@ -14301,7 +14301,7 @@
       "name": "변산농협",
       "url": "https://byeonsan.nonghyup.com/bbs/byeonsan/13940/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0395",
@@ -14309,7 +14309,7 @@
       "name": "봉동농협",
       "url": "https://bongdongnh.nonghyup.com/bbs/bongdongnh/10247/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0404",
@@ -14317,7 +14317,7 @@
       "name": "부귀농협",
       "url": "https://bugwi.nonghyup.com/bbs/bugwi/6407/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0411",
@@ -14325,7 +14325,7 @@
       "name": "부안농협",
       "url": "https://buannh.nonghyup.com/bbs/buannh/13296/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0437",
@@ -14333,7 +14333,7 @@
       "name": "북익산농협",
       "url": "https://bukiksan.nonghyup.com/bbs/bukiksan/6418/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0464",
@@ -14341,7 +14341,7 @@
       "name": "삼례농협",
       "url": "https://samrye.nonghyup.com/bbs/samrye/13745/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0474",
@@ -14349,7 +14349,7 @@
       "name": "상관농협",
       "url": "https://sgnh.nonghyup.com/bbs/sgnh/8531/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0489",
@@ -14357,7 +14357,7 @@
       "name": "샘골농협",
       "url": "https://samgol.nonghyup.com/bbs/samgol/17956/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0495",
@@ -14365,7 +14365,7 @@
       "name": "서군산농협",
       "url": "https://sergunsan.nonghyup.com/bbs/sergunsan/15018/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0515",
@@ -14373,7 +14373,7 @@
       "name": "서순창농협",
       "url": "https://seosunchang.nonghyup.com/bbs/seosunchang/12589/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0527",
@@ -14381,7 +14381,7 @@
       "name": "서익산농협",
       "url": "https://seoiksan.nonghyup.com/bbs/seoiksan/8469/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0551",
@@ -14389,7 +14389,7 @@
       "name": "성당농협",
       "url": "https://sungdang.nonghyup.com/bbs/sungdang/11117/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0568",
@@ -14397,7 +14397,7 @@
       "name": "소양농협",
       "url": "https://soyang.nonghyup.com/bbs/soyang/7152/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0610",
@@ -14405,7 +14405,7 @@
       "name": "신태인농협",
       "url": "https://st.nonghyup.com/bbs/st/16713/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0655",
@@ -14413,7 +14413,7 @@
       "name": "여산농협",
       "url": "https://yeosan.nonghyup.com/bbs/yeosan/13227/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0696",
@@ -14421,7 +14421,7 @@
       "name": "오산농협",
       "url": "https://osannh.nonghyup.com/bbs/osannh/10101/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0698",
@@ -14429,7 +14429,7 @@
       "name": "오수관촌농협",
       "url": "https://osunh.nonghyup.com/bbs/osunh/14398/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0706",
@@ -14437,7 +14437,7 @@
       "name": "옥구농협",
       "url": "https://okku.nonghyup.com/bbs/okku/11349/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0708",
@@ -14445,7 +14445,7 @@
       "name": "옥산농협",
       "url": "https://nhoksan.nonghyup.com/bbs/nhoksan/7711/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0719",
@@ -14453,7 +14453,7 @@
       "name": "왕궁농협",
       "url": "https://wanggung.nonghyup.com/bbs/wanggung/9061/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0731",
@@ -14461,7 +14461,7 @@
       "name": "용진농협",
       "url": "https://yj.nonghyup.com/bbs/yj/9863/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0737",
@@ -14469,7 +14469,7 @@
       "name": "운봉농협",
       "url": "https://unbong.nonghyup.com/bbs/unbong/17205/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0739",
@@ -14477,7 +14477,7 @@
       "name": "운주농협",
       "url": "https://wjnh.nonghyup.com/bbs/wjnh/16154/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0781",
@@ -14485,7 +14485,7 @@
       "name": "이서농협",
       "url": "https://iseo.nonghyup.com/bbs/iseo/18507/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0789",
@@ -14493,7 +14493,7 @@
       "name": "익산농협",
       "url": "https://iksan.nonghyup.com/bbs/iksan/18436/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0790",
@@ -14501,7 +14501,7 @@
       "name": "익산원예농협",
       "url": "https://iksanwonhyup.nonghyup.com/bbs/iksanwonhyup/11287/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0807",
@@ -14509,7 +14509,7 @@
       "name": "임실농협",
       "url": "https://imsil.nonghyup.com/bbs/imsil/16489/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0809",
@@ -14533,7 +14533,7 @@
       "name": "장수농협",
       "url": "https://jangsu.nonghyup.com/bbs/jangsu/12725/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0833",
@@ -14549,7 +14549,7 @@
       "name": "전주농협",
       "url": "https://jjnh.nonghyup.com/bbs/jjnh/7678/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0846",
@@ -14557,7 +14557,7 @@
       "name": "정읍농협",
       "url": "https://jeongeup.nonghyup.com/bbs/jeongeup/11977/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0847",
@@ -14565,7 +14565,7 @@
       "name": "정읍원예농협",
       "url": "https://jwonhyup.nonghyup.com/bbs/jwonhyup/11656/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0876",
@@ -14573,7 +14573,7 @@
       "name": "지리산농협",
       "url": "https://ijirisan.nonghyup.com/bbs/ijirisan/13397/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0888",
@@ -14581,7 +14581,7 @@
       "name": "진봉농협",
       "url": "https://jingbongnh.nonghyup.com/bbs/jingbongnh/18969/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0893",
@@ -14589,7 +14589,7 @@
       "name": "진안농협",
       "url": "https://jinan.nonghyup.com/bbs/jinan/7445/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0956",
@@ -14597,7 +14597,7 @@
       "name": "춘향골농협",
       "url": "https://chg.nonghyup.com/bbs/chg/645/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0970",
@@ -14605,7 +14605,7 @@
       "name": "태인농협",
       "url": "https://taein.nonghyup.com/bbs/taein/7203/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-1006",
@@ -14613,7 +14613,7 @@
       "name": "하서농협",
       "url": "https://haseo.nonghyup.com/bbs/haseo/15833/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-1056",
@@ -14621,7 +14621,7 @@
       "name": "화산농협",
       "url": "https://hwasan.nonghyup.com/bbs/hwasan/8679/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-1064",
@@ -14629,7 +14629,7 @@
       "name": "황등농협",
       "url": "https://hwangdeung.nonghyup.com/bbs/hwangdeung/13012/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-1067",
@@ -14637,7 +14637,7 @@
       "name": "황토현농협",
       "url": "https://hwangtohyeon.nonghyup.com/bbs/hwangtohyeon/8215/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-1071",
@@ -14645,7 +14645,7 @@
       "name": "회현농협",
       "url": "https://hoehyeon.nonghyup.com/bbs/hoehyeon/12992/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-1075",
@@ -14653,7 +14653,7 @@
       "name": "흥덕농협",
       "url": "https://heungdeok.nonghyup.com/bbs/heungdeok/16192/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0065",
@@ -14661,7 +14661,7 @@
       "name": "고산농협",
       "url": "https://gosani.nonghyup.com/bbs/gosani/9442/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0125",
@@ -14669,7 +14669,7 @@
       "name": "구좌농협",
       "url": "https://gujwa.nonghyup.com/bbs/gujwa/562/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0164",
@@ -14677,7 +14677,7 @@
       "name": "김녕농협",
       "url": "https://gimnyeong.nonghyup.com/bbs/gimnyeong/6957/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0205",
@@ -14685,7 +14685,7 @@
       "name": "남원농협",
       "url": "https://jejunamwon.nonghyup.com/bbs/jejunamwon/16553/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0272",
@@ -14693,7 +14693,7 @@
       "name": "대정농협",
       "url": "https://daejung.nonghyup.com/bbs/daejung/12892/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0496",
@@ -14717,7 +14717,7 @@
       "name": "안덕농협",
       "url": "https://andeok.nonghyup.com/bbs/andeok/12819/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0759",
@@ -14725,7 +14725,7 @@
       "name": "위미농협",
       "url": "https://jejuwimi.nonghyup.com/bbs/jejuwimi/16244/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0848",
@@ -14733,7 +14733,7 @@
       "name": "제주감귤농협",
       "url": "https://citrusjeju.nonghyup.com/bbs/citrusjeju/15402/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0849",
@@ -14741,7 +14741,7 @@
       "name": "제주시농협",
       "url": "https://jejusinh.nonghyup.com/bbs/jejusinh/19457/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0857",
@@ -14749,7 +14749,7 @@
       "name": "조천농협",
       "url": "https://jocheon.nonghyup.com/bbs/jocheon/6978/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0864",
@@ -14765,7 +14765,7 @@
       "name": "표선농협",
       "url": "https://pyoseon.nonghyup.com/bbs/pyoseon/12629/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0999",
@@ -14773,7 +14773,7 @@
       "name": "하귀농협",
       "url": "https://hagwi.nonghyup.com/bbs/hagwi/7585/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-1011",
@@ -14781,7 +14781,7 @@
       "name": "한경농협",
       "url": "https://hk.nonghyup.com/bbs/hk/9927/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-1016",
@@ -14789,7 +14789,7 @@
       "name": "한림농협",
       "url": "https://hallim.nonghyup.com/bbs/hallim/7899/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-1021",
@@ -14797,7 +14797,7 @@
       "name": "함덕농협",
       "url": "https://hamduk.nonghyup.com/bbs/hamduk/7909/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-1074",
@@ -14805,7 +14805,7 @@
       "name": "효돈농협",
       "url": "https://hyodon.nonghyup.com/bbs/hyodon/13306/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0014",
@@ -14813,7 +14813,7 @@
       "name": "강경농협",
       "url": "https://kgnh.nonghyup.com/bbs/kgnh/13644/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0044",
@@ -14821,7 +14821,7 @@
       "name": "결성농협",
       "url": "https://ks.nonghyup.com/bbs/ks/12381/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0055",
@@ -14829,7 +14829,7 @@
       "name": "계룡농협",
       "url": "https://gyeryong.nonghyup.com/bbs/gyeryong/12692/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0059",
@@ -14837,7 +14837,7 @@
       "name": "고대농협",
       "url": "https://kodae.nonghyup.com/bbs/kodae/12030/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0060",
@@ -14845,7 +14845,7 @@
       "name": "고덕농협",
       "url": "https://gd.nonghyup.com/bbs/gd/6917/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0063",
@@ -14853,7 +14853,7 @@
       "name": "고북농협",
       "url": "https://gobuk.nonghyup.com/bbs/gobuk/18528/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0090",
@@ -14861,7 +14861,7 @@
       "name": "공주농협",
       "url": "https://gongju.nonghyup.com/bbs/gongju/11925/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0096",
@@ -14869,7 +14869,7 @@
       "name": "광석농협",
       "url": "https://kwangsuk.nonghyup.com/bbs/kwangsuk/7989/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0108",
@@ -14885,7 +14885,7 @@
       "name": "구룡농협",
       "url": "https://guryong.nonghyup.com/bbs/guryong/12639/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0128",
@@ -14893,7 +14893,7 @@
       "name": "구항농협",
       "url": "https://guhang.nonghyup.com/bbs/guhang/6337/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0139",
@@ -14901,7 +14901,7 @@
       "name": "규암농협",
       "url": "https://kyuam.nonghyup.com/bbs/kyuam/16643/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0141",
@@ -14909,7 +14909,7 @@
       "name": "근흥농협",
       "url": "https://geunheung.nonghyup.com/bbs/geunheung/14034/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0145",
@@ -14925,7 +14925,7 @@
       "name": "금산농협",
       "url": "https://geumsanbank.nonghyup.com/bbs/geumsanbank/8894/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0216",
@@ -14933,7 +14933,7 @@
       "name": "남포농협",
       "url": "https://nampo.nonghyup.com/bbs/nampo/10413/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0226",
@@ -14941,7 +14941,7 @@
       "name": "노성농협",
       "url": "https://noseong.nonghyup.com/bbs/noseong/19436/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0232",
@@ -14949,7 +14949,7 @@
       "name": "논산계룡농협",
       "url": "https://nsgyeryong.nonghyup.com/bbs/nsgyeryong/13713/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0234",
@@ -14957,7 +14957,7 @@
       "name": "논산농협",
       "url": "https://nsnh.nonghyup.com/bbs/nsnh/3898/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0248",
@@ -14965,7 +14965,7 @@
       "name": "당진농협",
       "url": "https://dangjin.nonghyup.com/bbs/dangjin/13428/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0258",
@@ -14973,7 +14973,7 @@
       "name": "대산농협",
       "url": "https://daesan.nonghyup.com/bbs/daesan/7959/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0275",
@@ -14981,7 +14981,7 @@
       "name": "대호지농협",
       "url": "https://dhg.nonghyup.com/bbs/dhg/6651/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0277",
@@ -14989,7 +14989,7 @@
       "name": "덕산농협",
       "url": "https://dsnh.nonghyup.com/bbs/dsnh/15671/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0307",
@@ -15005,7 +15005,7 @@
       "name": "동서천농협",
       "url": "https://dongseocheon.nonghyup.com/bbs/dongseocheon/6763/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0316",
@@ -15013,7 +15013,7 @@
       "name": "동천안농협",
       "url": "https://dcanh.nonghyup.com/bbs/dcanh/8803/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0331",
@@ -15021,7 +15021,7 @@
       "name": "둔포농협",
       "url": "https://dunponh.nonghyup.com/bbs/dunponh/13541/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0342",
@@ -15029,7 +15029,7 @@
       "name": "면천농협",
       "url": "https://mcnh.nonghyup.com/bbs/mcnh/17068/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0369",
@@ -15037,7 +15037,7 @@
       "name": "반포농협",
       "url": "https://banpo.nonghyup.com/bbs/banpo/6287/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0371",
@@ -15045,7 +15045,7 @@
       "name": "배방농협",
       "url": "https://baebang.nonghyup.com/bbs/baebang/10848/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0405",
@@ -15053,7 +15053,7 @@
       "name": "부리농협",
       "url": "https://buri.nonghyup.com/bbs/buri/6499/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0410",
@@ -15061,7 +15061,7 @@
       "name": "부석농협",
       "url": "https://sbs.nonghyup.com/bbs/sbs/8408/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0413",
@@ -15069,7 +15069,7 @@
       "name": "부여농협",
       "url": "https://buyeonh.nonghyup.com/bbs/buyeonh/16351/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0415",
@@ -15077,7 +15077,7 @@
       "name": "부적농협",
       "url": "https://bujuk.nonghyup.com/bbs/bujuk/15286/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0446",
@@ -15085,7 +15085,7 @@
       "name": "사곡농협",
       "url": "https://sagok.nonghyup.com/bbs/sagok/17182/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0479",
@@ -15093,7 +15093,7 @@
       "name": "상월농협",
       "url": "https://sangwol.nonghyup.com/bbs/sangwol/8844/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0501",
@@ -15101,7 +15101,7 @@
       "name": "서부농협",
       "url": "https://sb.nonghyup.com/bbs/sb/16909/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0506",
@@ -15109,7 +15109,7 @@
       "name": "서부여농협",
       "url": "https://seobuyeo.nonghyup.com/bbs/seobuyeo/12528/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0507",
@@ -15117,7 +15117,7 @@
       "name": "서산농협",
       "url": "https://seosan.nonghyup.com/bbs/seosan/8510/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0508",
@@ -15125,7 +15125,7 @@
       "name": "서산인삼농협",
       "url": "https://seosaninsam.nonghyup.com/bbs/seosaninsam/349/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0513",
@@ -15133,7 +15133,7 @@
       "name": "서서천농협",
       "url": "https://sscnh.nonghyup.com/bbs/sscnh/13797/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0531",
@@ -15141,7 +15141,7 @@
       "name": "서천농협",
       "url": "https://scnh.nonghyup.com/bbs/scnh/12506/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0542",
@@ -15149,7 +15149,7 @@
       "name": "석문농협",
       "url": "https://sukmun.nonghyup.com/bbs/sukmun/13807/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0545",
@@ -15157,7 +15157,7 @@
       "name": "선도농협",
       "url": "https://seondo.nonghyup.com/bbs/seondo/9947/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0549",
@@ -15173,7 +15173,7 @@
       "name": "성동농협",
       "url": "https://seongdong.nonghyup.com/bbs/seongdong/13114/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0555",
@@ -15181,7 +15181,7 @@
       "name": "성연농협",
       "url": "https://seongyeonnh.nonghyup.com/user/indexSub.do?framePath=unknownboard&siteId=seongyeonnh&dum=dum&boardId=86440&page=1&command=list",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0558",
@@ -15189,7 +15189,7 @@
       "name": "성환농협",
       "url": "https://seonghwan.nonghyup.com/bbs/seonghwan/16839/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0559",
@@ -15197,7 +15197,7 @@
       "name": "세도농협",
       "url": "https://sedo.nonghyup.com/bbs/sedo/14168/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0560",
@@ -15205,7 +15205,7 @@
       "name": "세종공주원예농협",
       "url": "https://sjkjwy.nonghyup.com/bbs/sjkjwy/12160/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0569",
@@ -15213,7 +15213,7 @@
       "name": "소원농협",
       "url": "https://sowonnh.nonghyup.com/bbs/sowonnh/16392/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0575",
@@ -15221,7 +15221,7 @@
       "name": "송산농협",
       "url": "https://songsan.nonghyup.com/bbs/songsan/8551/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0578",
@@ -15229,7 +15229,7 @@
       "name": "송악농협",
       "url": "https://songark.nonghyup.com/bbs/songark/15052/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0577",
@@ -15237,7 +15237,7 @@
       "name": "송악농협",
       "url": "https://songak.nonghyup.com/bbs/songak/10708/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0593",
@@ -15245,7 +15245,7 @@
       "name": "순성농협",
       "url": "https://sunseong.nonghyup.com/bbs/sunseong/16700/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0608",
@@ -15253,7 +15253,7 @@
       "name": "신양농협",
       "url": "https://sinyang.nonghyup.com/bbs/sinyang/10560/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0611",
@@ -15261,7 +15261,7 @@
       "name": "신평농협",
       "url": "https://spnonghyup.nonghyup.com/bbs/spnonghyup/18039/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0613",
@@ -15269,7 +15269,7 @@
       "name": "신풍농협",
       "url": "https://sinpung.nonghyup.com/bbs/sinpung/12150/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0616",
@@ -15277,7 +15277,7 @@
       "name": "아산원예농협",
       "url": "https://asanwnh.nonghyup.com/bbs/asanwnh/12296/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0625",
@@ -15293,7 +15293,7 @@
       "name": "양촌농협",
       "url": "https://yangchon.nonghyup.com/bbs/yangchon/13206/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0662",
@@ -15301,7 +15301,7 @@
       "name": "연무농협",
       "url": "https://ymnh.nonghyup.com/bbs/ymnh/10113/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0665",
@@ -15309,7 +15309,7 @@
       "name": "염치농협",
       "url": "https://yeomchi.nonghyup.com/bbs/yeomchi/10718/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0689",
@@ -15317,7 +15317,7 @@
       "name": "예산농협",
       "url": "https://yesan.nonghyup.com/bbs/yesan/10081/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0690",
@@ -15325,7 +15325,7 @@
       "name": "예산능금농협",
       "url": "https://appleyesan.nonghyup.com/bbs/appleyesan/11497/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0691",
@@ -15333,7 +15333,7 @@
       "name": "예산중앙농협",
       "url": "https://ysja.nonghyup.com/bbs/ysja/12263/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0701",
@@ -15341,7 +15341,7 @@
       "name": "오천농협",
       "url": "https://ocheon.nonghyup.com/bbs/ocheon/18896/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0714",
@@ -15349,7 +15349,7 @@
       "name": "온양농협",
       "url": "https://oynh.nonghyup.com/bbs/oynh/11359/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0733",
@@ -15357,7 +15357,7 @@
       "name": "우강농협",
       "url": "https://wookang.nonghyup.com/bbs/wookang/7425/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0734",
@@ -15365,7 +15365,7 @@
       "name": "우성농협",
       "url": "https://woosung.nonghyup.com/bbs/woosung/7595/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0738",
@@ -15373,7 +15373,7 @@
       "name": "운산농협",
       "url": "https://unsan.nonghyup.com/bbs/unsan/16269/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0746",
@@ -15381,7 +15381,7 @@
       "name": "웅천농협",
       "url": "https://ungcheon.nonghyup.com/bbs/ungcheon/8592/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0750",
@@ -15389,7 +15389,7 @@
       "name": "원북농협",
       "url": "https://wonbuk.nonghyup.com/bbs/wonbuk/5265/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0761",
@@ -15397,7 +15397,7 @@
       "name": "유구농협",
       "url": "https://yugu.nonghyup.com/bbs/yugu/13960/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0767",
@@ -15405,7 +15405,7 @@
       "name": "음봉농협",
       "url": "https://umbong.nonghyup.com/bbs/umbong/14847/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0770",
@@ -15413,7 +15413,7 @@
       "name": "음암농협",
       "url": "https://eumam.nonghyup.com/bbs/eumam/9040/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0771",
@@ -15421,7 +15421,7 @@
       "name": "의당농협",
       "url": "https://uidang.nonghyup.com/bbs/uidang/12609/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0785",
@@ -15429,7 +15429,7 @@
       "name": "이인농협",
       "url": "https://iin.nonghyup.com/bbs/iin/6803/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0794",
@@ -15437,7 +15437,7 @@
       "name": "인주농협",
       "url": "https://injunh.nonghyup.com/bbs/injunh/13033/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0813",
@@ -15453,7 +15453,7 @@
       "name": "장곡농협",
       "url": "https://janggok.nonghyup.com/bbs/janggok/7385/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0825",
@@ -15461,7 +15461,7 @@
       "name": "장항농협",
       "url": "https://janghangnh.nonghyup.com/bbs/janghangnh/14065/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0842",
@@ -15469,7 +15469,7 @@
       "name": "정미농협",
       "url": "https://jungmi.nonghyup.com/bbs/jungmi/7008/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0843",
@@ -15477,7 +15477,7 @@
       "name": "정산농협",
       "url": "https://jeongsan.nonghyup.com/bbs/jeongsan/13124/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0845",
@@ -15493,7 +15493,7 @@
       "name": "주산농협",
       "url": "https://jusan.nonghyup.com/bbs/jusan/10126/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0873",
@@ -15501,7 +15501,7 @@
       "name": "지곡농협",
       "url": "https://jigok.nonghyup.com/bbs/jigok/8742/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0882",
@@ -15509,7 +15509,7 @@
       "name": "직산농협",
       "url": "https://jiksan.nonghyup.com/bbs/jiksan/6886/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0891",
@@ -15517,7 +15517,7 @@
       "name": "진산농협",
       "url": "https://nhjinsan.nonghyup.com/bbs/nhjinsan/10983/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0923",
@@ -15533,7 +15533,7 @@
       "name": "천안농협",
       "url": "https://canh.nonghyup.com/bbs/canh/10607/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0926",
@@ -15549,7 +15549,7 @@
       "name": "청소농협",
       "url": "https://cheongso.nonghyup.com/bbs/cheongso/12882/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0942",
@@ -15557,7 +15557,7 @@
       "name": "청양농협",
       "url": "https://cheongyang.nonghyup.com/bbs/cheongyang/11528/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0959",
@@ -15565,7 +15565,7 @@
       "name": "충서원예농협",
       "url": "https://cswy.nonghyup.com/bbs/cswy/6590/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0965",
@@ -15573,7 +15573,7 @@
       "name": "탄천농협",
       "url": "https://tannong.nonghyup.com/bbs/tannong/14231/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0969",
@@ -15581,7 +15581,7 @@
       "name": "태안농협",
       "url": "https://taeannh.nonghyup.com/bbs/taeannh/8572/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0978",
@@ -15589,7 +15589,7 @@
       "name": "판교농협",
       "url": "https://pangyonh.nonghyup.com/bbs/pangyonh/13063/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-1019",
@@ -15605,7 +15605,7 @@
       "name": "합덕농협",
       "url": "https://hapduk.nonghyup.com/bbs/hapduk/6702/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-1036",
@@ -15613,7 +15613,7 @@
       "name": "해미농협",
       "url": "https://haemi.nonghyup.com/bbs/haemi/10178/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-1046",
@@ -15621,7 +15621,7 @@
       "name": "홍북농협",
       "url": "https://hongbuk.nonghyup.com/bbs/hongbuk/8175/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-1048",
@@ -15629,7 +15629,7 @@
       "name": "홍성농협",
       "url": "https://hsnong.nonghyup.com/bbs/hsnong/8915/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-1057",
@@ -15637,7 +15637,7 @@
       "name": "화성농협",
       "url": "https://cgs.nonghyup.com/bbs/cgs/6529/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0012",
@@ -15645,7 +15645,7 @@
       "name": "감곡농협",
       "url": "https://gamgok.nonghyup.com/bbs/gamgok/7485/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0016",
@@ -15653,7 +15653,7 @@
       "name": "강내농협",
       "url": "https://gn.nonghyup.com/bbs/gn/6988/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0110",
@@ -15677,7 +15677,7 @@
       "name": "금성농협",
       "url": "https://jcks.nonghyup.com/bbs/jcks/15947/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0156",
@@ -15693,7 +15693,7 @@
       "name": "남보은농협",
       "url": "https://namboeun.nonghyup.com/bbs/namboeun/14107/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0210",
@@ -15701,7 +15701,7 @@
       "name": "남제천농협",
       "url": "https://namchechon.nonghyup.com/bbs/namchechon/398/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0214",
@@ -15709,7 +15709,7 @@
       "name": "남청주농협",
       "url": "https://namcheongju.nonghyup.com/bbs/namcheongju/9676/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0224",
@@ -15717,7 +15717,7 @@
       "name": "내수농협",
       "url": "https://naesu.nonghyup.com/bbs/naesu/13002/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0242",
@@ -15725,7 +15725,7 @@
       "name": "단양농협",
       "url": "https://dynh.nonghyup.com/bbs/dynh/9573/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0243",
@@ -15733,7 +15733,7 @@
       "name": "단양소백농협",
       "url": "https://dysb.nonghyup.com/bbs/dysb/13551/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0262",
@@ -15741,7 +15741,7 @@
       "name": "대소농협",
       "url": "https://daeso.nonghyup.com/bbs/daeso/13981/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0278",
@@ -15749,7 +15749,7 @@
       "name": "덕산농협",
       "url": "https://deoksannh.nonghyup.com/bbs/deoksannh/6631/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0319",
@@ -15757,7 +15757,7 @@
       "name": "동청주농협",
       "url": "https://miwonnacf.nonghyup.com/bbs/miwonnacf/14086/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0322",
@@ -15765,7 +15765,7 @@
       "name": "동충주농협",
       "url": "https://umjung.nonghyup.com/bbs/umjung/8773/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0341",
@@ -15773,7 +15773,7 @@
       "name": "맹동농협",
       "url": "https://md.nonghyup.com/bbs/md/12058/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0360",
@@ -15781,7 +15781,7 @@
       "name": "문백농협",
       "url": "https://munbaek.nonghyup.com/bbs/munbaek/12414/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0379",
@@ -15789,7 +15789,7 @@
       "name": "백운농협",
       "url": "https://bwnh.nonghyup.com/bbs/bwnh/19226/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0392",
@@ -15797,7 +15797,7 @@
       "name": "보은농협",
       "url": "https://boeun.nonghyup.com/bbs/boeun/15485/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0397",
@@ -15805,7 +15805,7 @@
       "name": "봉양농협",
       "url": "https://cjbynh.nonghyup.com/bbs/cjbynh/7949/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0423",
@@ -15813,7 +15813,7 @@
       "name": "북단양농협",
       "url": "https://bukdanyang.nonghyup.com/bbs/bukdanyang/10189/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0444",
@@ -15821,7 +15821,7 @@
       "name": "불정농협",
       "url": "https://bj.nonghyup.com/bbs/bj/6307/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0457",
@@ -15829,7 +15829,7 @@
       "name": "산척농협",
       "url": "https://sancheok.nonghyup.com/bbs/sancheok/3862/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0466",
@@ -15845,7 +15845,7 @@
       "name": "생극농협",
       "url": "https://saenggeuk.nonghyup.com/bbs/saenggeuk/10393/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0534",
@@ -15853,7 +15853,7 @@
       "name": "서청주농협",
       "url": "https://seocheongju.nonghyup.com/bbs/seocheongju/8049/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0536",
@@ -15861,7 +15861,7 @@
       "name": "서충주농협",
       "url": "https://scj.nonghyup.com/bbs/scj/7766/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0588",
@@ -15869,7 +15869,7 @@
       "name": "수안보농협",
       "url": "https://suanbonh.nonghyup.com/bbs/suanbonh/7173/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0670",
@@ -15877,7 +15877,7 @@
       "name": "영동농협",
       "url": "https://yd.nonghyup.com/bbs/yd/11851/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0697",
@@ -15885,7 +15885,7 @@
       "name": "오송농협",
       "url": "https://osong.nonghyup.com/bbs/osong/8235/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0700",
@@ -15893,7 +15893,7 @@
       "name": "오창농협",
       "url": "https://ochangnh.nonghyup.com/bbs/ochangnh/11686/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0707",
@@ -15901,7 +15901,7 @@
       "name": "옥산농협",
       "url": "https://oksan.nonghyup.com/bbs/oksan/11956/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0711",
@@ -15909,7 +15909,7 @@
       "name": "옥천농협",
       "url": "https://oc.nonghyup.com/bbs/oc/8195/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0768",
@@ -15917,7 +15917,7 @@
       "name": "음성농협",
       "url": "https://eumseong.nonghyup.com/bbs/eumseong/6793/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0783",
@@ -15925,7 +15925,7 @@
       "name": "이원농협",
       "url": "https://leewonnh.nonghyup.com/bbs/leewonnh/9382/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0852",
@@ -15933,7 +15933,7 @@
       "name": "제천농협",
       "url": "https://jcac.nonghyup.com/bbs/jcac/13561/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0859",
@@ -15941,7 +15941,7 @@
       "name": "주덕농협",
       "url": "https://judeok.nonghyup.com/bbs/judeok/6998/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0870",
@@ -15949,7 +15949,7 @@
       "name": "중원농협",
       "url": "https://jungwon.nonghyup.com/bbs/jungwon/7030/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0872",
@@ -15957,7 +15957,7 @@
       "name": "증평농협",
       "url": "https://jpnacf.nonghyup.com/bbs/jpnacf/10200/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0912",
@@ -15965,7 +15965,7 @@
       "name": "진천농협",
       "url": "https://jcnh.nonghyup.com/bbs/jcnh/10943/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0933",
@@ -15973,7 +15973,7 @@
       "name": "청남농협",
       "url": "https://cheongnam.nonghyup.com/bbs/cheongnam/10838/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0938",
@@ -15981,7 +15981,7 @@
       "name": "청산농협",
       "url": "https://cheongsan.nonghyup.com/bbs/cheongsan/9159/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0945",
@@ -15989,7 +15989,7 @@
       "name": "청주농협",
       "url": "https://cheongjunh.nonghyup.com/bbs/cheongjunh/12352/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0947",
@@ -15997,7 +15997,7 @@
       "name": "청천농협",
       "url": "https://cheongcheon.nonghyup.com/bbs/cheongcheon/7620/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0949",
@@ -16005,7 +16005,7 @@
       "name": "초평농협",
       "url": "https://cpnh.nonghyup.com/bbs/cpnh/6570/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0950",
@@ -16013,7 +16013,7 @@
       "name": "추풍령농협",
       "url": "https://chupungryung.nonghyup.com/bbs/chupungryung/16080/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0957",
@@ -16021,7 +16021,7 @@
       "name": "충북원예농협",
       "url": "https://cbapple.nonghyup.com/bbs/cbapple/6509/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0958",
@@ -16029,7 +16029,7 @@
       "name": "충북인삼농협",
       "url": "https://cbinsam.nonghyup.com/bbs/cbinsam/12329/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0960",
@@ -16037,7 +16037,7 @@
       "name": "충주농협",
       "url": "https://cj.nonghyup.com/bbs/cj/13377/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-1010",
@@ -16045,7 +16045,7 @@
       "name": "학산농협",
       "url": "https://hsnonghyup.nonghyup.com/bbs/hsnonghyup/10168/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-1063",
@@ -16053,7 +16053,7 @@
       "name": "황간농협",
       "url": "https://hg.nonghyup.com/bbs/hg/13634/artclList.do",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0251",
@@ -16301,7 +16301,7 @@
       "name": "성주참외원예농협",
       "url": "http://www.melon.or.kr/board/board.php?b_id=notice",
       "isNoticeUrl": false,
-      "siteStatus": "down"
+      "siteStatus": "ok"
     },
     {
       "id": "nh-0598",
