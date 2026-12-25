@@ -8768,7 +8768,7 @@
   ],
   "totalCoopsScanned": 949,
   "rentalsUpdatedAt": "2026-12-25 11:56 KST",
-  "updatedAt": "2026-12-25 07:46 KST",
+  "updatedAt": "2026-12-25 12:00 KST",
   "beef": {
     "label": "한우 (소)",
     "retailCutLabel": "한우 등심 1등급",
@@ -16666,7 +16666,7 @@
       "changePct": "-1.1%",
       "changeAmt": -915,
       "baseDate": "26년 11월 기준",
-      "updatedAt": "2026-12-25 07:46 KST"
+      "updatedAt": "2026-12-25 12:00 KST"
     },
     "pork": {
       "title": "돼지",
@@ -16677,10 +16677,10 @@
       "changePct": "-0.6%",
       "changeAmt": -118,
       "baseDate": "26년 47주 (11/16 ~ 11/22) 기준",
-      "updatedAt": "2026-12-25 07:46 KST"
+      "updatedAt": "2026-12-25 12:00 KST"
     }
   },
-  "packagingUpdatedAt": "2026-12-25 07:46 KST",
+  "packagingUpdatedAt": "2026-12-25 12:00 KST",
   "supplySignals": {
     "beef": [
       {
