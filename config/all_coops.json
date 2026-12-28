@@ -5748,7 +5748,7 @@
     "url": "https://gui.nonghyup.com/user/indexSub.do?codyMenuSeq=1721994&siteId=gui",
     "isNoticeUrl": true,
     "homeUrl": "https://gui.nonghyup.com/",
-    "siteStatus": "ok"
+    "siteStatus": "no_board"
   },
   {
     "id": "nh-0127",
@@ -6198,7 +6198,7 @@
     "url": "http://nhjbinsam.com/pages/customer1.html",
     "isNoticeUrl": true,
     "homeUrl": "http://nhjbinsam.com/",
-    "siteStatus": "ok"
+    "siteStatus": "no_board"
   },
   {
     "id": "nh-0836",
@@ -8223,7 +8223,7 @@
     "url": "https://www.euncheok.nong21.co.kr/xe/",
     "homeUrl": "http://www.euncheok.nong21.co.kr/",
     "isNoticeUrl": false,
-    "siteStatus": "no_board"
+    "siteStatus": "ok"
   },
   {
     "id": "nh-0775",
@@ -8250,7 +8250,7 @@
     "url": "https://www.hyungoknonghyup.com/xe/",
     "homeUrl": "http://www.hyungoknonghyup.com/",
     "isNoticeUrl": false,
-    "siteStatus": "no_board"
+    "siteStatus": "ok"
   },
   {
     "id": "nh-1042",
@@ -8448,7 +8448,7 @@
     "url": "https://www.maninsan.co.kr/xe/",
     "homeUrl": "http://www.maninsan.co.kr/",
     "isNoticeUrl": false,
-    "siteStatus": "no_board"
+    "siteStatus": "ok"
   },
   {
     "id": "nh-0381",
@@ -8484,7 +8484,7 @@
     "url": "https://jangam.nonghyup.com/jangam/index.do",
     "homeUrl": "https://jangam.nonghyup.com/",
     "isNoticeUrl": false,
-    "siteStatus": "no_board"
+    "siteStatus": "down"
   },
   {
     "id": "nh-0967",
@@ -8502,7 +8502,7 @@
     "url": "https://hongdong.nonghyup.com/hongdong/index.do",
     "homeUrl": "https://hongdong.nonghyup.com/",
     "isNoticeUrl": false,
-    "siteStatus": "no_board"
+    "siteStatus": "down"
   },
   {
     "id": "nh-0273",
@@ -8511,7 +8511,7 @@
     "url": "https://nhdaecheong.nonghyup.com/nhdaecheong/index.do",
     "homeUrl": "https://nhdaecheong.nonghyup.com/",
     "isNoticeUrl": false,
-    "siteStatus": "no_board"
+    "siteStatus": "down"
   },
   {
     "id": "nh-0440",

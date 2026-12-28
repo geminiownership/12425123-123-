@@ -8767,7 +8767,7 @@
     }
   ],
   "totalCoopsScanned": 949,
-  "rentalsUpdatedAt": "2026-12-27 18:52 KST",
+  "rentalsUpdatedAt": "2026-12-28 11:43 KST",
   "updatedAt": "2026-12-28 08:44 KST",
   "beef": {
     "label": "한우 (소)",
@@ -14173,7 +14173,7 @@
       "name": "구이농협",
       "url": "https://gui.nonghyup.com/user/indexSub.do?codyMenuSeq=1721994&siteId=gui",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "no_board"
     },
     {
       "id": "nh-0127",
@@ -14573,7 +14573,7 @@
       "name": "전북인삼농협",
       "url": "http://nhjbinsam.com/pages/customer1.html",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "no_board"
     },
     {
       "id": "nh-0836",
@@ -16373,7 +16373,7 @@
       "name": "은척농협",
       "url": "https://www.euncheok.nong21.co.kr/xe/",
       "isNoticeUrl": false,
-      "siteStatus": "no_board"
+      "siteStatus": "ok"
     },
     {
       "id": "nh-0775",
@@ -16397,7 +16397,7 @@
       "name": "현곡농협",
       "url": "https://www.hyungoknonghyup.com/xe/",
       "isNoticeUrl": false,
-      "siteStatus": "no_board"
+      "siteStatus": "ok"
     },
     {
       "id": "nh-1042",
@@ -16573,7 +16573,7 @@
       "name": "만인산농협",
       "url": "https://www.maninsan.co.kr/xe/",
       "isNoticeUrl": false,
-      "siteStatus": "no_board"
+      "siteStatus": "ok"
     },
     {
       "id": "nh-0381",
@@ -16605,7 +16605,7 @@
       "name": "장암농협",
       "url": "https://jangam.nonghyup.com/jangam/index.do",
       "isNoticeUrl": false,
-      "siteStatus": "no_board"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0967",
@@ -16621,7 +16621,7 @@
       "name": "홍동농협",
       "url": "https://hongdong.nonghyup.com/hongdong/index.do",
       "isNoticeUrl": false,
-      "siteStatus": "no_board"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0273",
@@ -16629,7 +16629,7 @@
       "name": "대청농협",
       "url": "https://nhdaecheong.nonghyup.com/nhdaecheong/index.do",
       "isNoticeUrl": false,
-      "siteStatus": "no_board"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0440",
