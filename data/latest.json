@@ -8768,7 +8768,7 @@
   ],
   "totalCoopsScanned": 949,
   "rentalsUpdatedAt": "2026-12-28 19:53 KST",
-  "updatedAt": "2026-12-28 15:03 KST",
+  "updatedAt": "2026-12-29 01:25 KST",
   "beef": {
     "label": "한우 (소)",
     "retailCutLabel": "한우 등심 1등급",
@@ -8866,7 +8866,7 @@
       107270,
       104900,
       104090,
-      null
+      103610
     ],
     "marketHeads": [
       null,
@@ -8927,7 +8927,7 @@
         "heads": 222
       }
     ],
-    "retailUpdatedDate": "2026-12-27"
+    "retailUpdatedDate": "2026-12-28"
   },
   "pork": {
     "label": "한돈 (돼지)",
@@ -8990,11 +8990,11 @@
       5689,
       5704,
       5580,
-      5294,
+      5389,
       null,
       null,
       null,
-      5415
+      5474
     ],
     "retail": [
       26330,
@@ -9026,7 +9026,7 @@
       27690,
       27710,
       27690,
-      null
+      28050
     ],
     "marketHeads": [
       null,
@@ -9058,9 +9058,9 @@
       null,
       null,
       null,
-      1522
+      3133
     ],
-    "retailUpdatedDate": "2026-12-27"
+    "retailUpdatedDate": "2026-12-28"
   },
   "coopTargets": [
     {
@@ -16666,7 +16666,7 @@
       "changePct": "-2.7%",
       "changeAmt": -2242,
       "baseDate": "26년 12월 기준",
-      "updatedAt": "2026-12-28 15:03 KST"
+      "updatedAt": "2026-12-29 01:25 KST"
     },
     "pork": {
       "title": "돼지",
@@ -16677,10 +16677,10 @@
       "changePct": "-0.4%",
       "changeAmt": -65,
       "baseDate": "26년 51주 (12/14 ~ 12/20) 기준",
-      "updatedAt": "2026-12-28 15:03 KST"
+      "updatedAt": "2026-12-29 01:25 KST"
     }
   },
-  "packagingUpdatedAt": "2026-12-28 15:03 KST",
+  "packagingUpdatedAt": "2026-12-29 01:25 KST",
   "supplySignals": {
     "beef": [
       {
