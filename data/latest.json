@@ -8785,7 +8785,7 @@
     }
   ],
   "totalCoopsScanned": 949,
-  "rentalsUpdatedAt": "2026-12-29 13:36 KST",
+  "rentalsUpdatedAt": "2026-12-30 00:41 KST",
   "updatedAt": "2026-12-29 17:11 KST",
   "beef": {
     "label": "한우 (소)",
@@ -9111,7 +9111,7 @@
       "name": "강원인삼농협",
       "url": "https://www.gangwoninsam.co.kr/skin-skin11/board/free/list.html?board_no=1",
       "isNoticeUrl": true,
-      "siteStatus": "down"
+      "siteStatus": "ok"
     },
     {
       "id": "nh-0031",
@@ -9399,7 +9399,7 @@
       "name": "영월농협",
       "url": "https://www.donggangmaru.com/board/free/list.html?board_no=1",
       "isNoticeUrl": true,
-      "siteStatus": "down"
+      "siteStatus": "ok"
     },
     {
       "id": "nh-0688",
@@ -13327,7 +13327,7 @@
       "name": "광양농협",
       "url": "http://www.xn--hc0b28fgtv1rp.kr/bbs/board1",
       "isNoticeUrl": true,
-      "siteStatus": "down"
+      "siteStatus": "ok"
     },
     {
       "id": "nh-0099",
