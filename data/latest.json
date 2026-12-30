@@ -8785,7 +8785,7 @@
     }
   ],
   "totalCoopsScanned": 949,
-  "rentalsUpdatedAt": "2026-12-30 00:41 KST",
+  "rentalsUpdatedAt": "2026-12-30 12:18 KST",
   "updatedAt": "2026-12-30 08:28 KST",
   "beef": {
     "label": "한우 (소)",
@@ -9111,7 +9111,7 @@
       "name": "강원인삼농협",
       "url": "https://www.gangwoninsam.co.kr/skin-skin11/board/free/list.html?board_no=1",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0031",
@@ -9399,7 +9399,7 @@
       "name": "영월농협",
       "url": "https://www.donggangmaru.com/board/free/list.html?board_no=1",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0688",
@@ -11615,7 +11615,7 @@
       "name": "남안동농협",
       "url": "https://n-andong.com/adshop/index.php?doc=program%2Fboard.php&bo_table=notice_iljik",
       "isNoticeUrl": true,
-      "siteStatus": "down"
+      "siteStatus": "ok"
     },
     {
       "id": "nh-0201",
@@ -11975,7 +11975,7 @@
       "name": "성주참외원예농협",
       "url": "http://www.melon.or.kr/board/board.php?b_id=notice",
       "isNoticeUrl": true,
-      "siteStatus": "down"
+      "siteStatus": "ok"
     },
     {
       "id": "nh-0585",
@@ -12143,7 +12143,7 @@
       "name": "외서농협",
       "url": "http://www.osnonghyup.com/sub7/sub1.php?smenu=sub7&stitle=subtitle7_1",
       "isNoticeUrl": true,
-      "siteStatus": "down"
+      "siteStatus": "ok"
     },
     {
       "id": "nh-0727",
@@ -13327,7 +13327,7 @@
       "name": "광양농협",
       "url": "http://www.xn--hc0b28fgtv1rp.kr/bbs/board1",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0099",
@@ -13343,7 +13343,7 @@
       "name": "광양원예농협",
       "url": "http://www.gyone.co.kr/news/01_announce.htm?smenu=sub2&stitle=subtitle2_1",
       "isNoticeUrl": true,
-      "siteStatus": "down"
+      "siteStatus": "ok"
     },
     {
       "id": "nh-0113",
@@ -14775,7 +14775,7 @@
       "name": "애월농협",
       "url": "http://aewolnh.co.kr/open/01_notice.htm?smenu=sub6&stitle=subtitle6_1",
       "isNoticeUrl": true,
-      "siteStatus": "down"
+      "siteStatus": "ok"
     },
     {
       "id": "nh-0759",
@@ -14935,7 +14935,7 @@
       "name": "광시농협",
       "url": "http://www.gwangsi.com/sub6/sub1.php?smenu=sub6&stitle=subtitle6_1",
       "isNoticeUrl": true,
-      "siteStatus": "down"
+      "siteStatus": "ok"
     },
     {
       "id": "nh-0108",
