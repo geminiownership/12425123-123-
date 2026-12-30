@@ -8786,12 +8786,11 @@
   ],
   "totalCoopsScanned": 949,
   "rentalsUpdatedAt": "2026-12-30 12:18 KST",
-  "updatedAt": "2026-12-30 08:28 KST",
+  "updatedAt": "2026-12-30 15:02 KST",
   "beef": {
     "label": "한우 (소)",
     "retailCutLabel": "한우 등심 1등급",
     "dates": [
-      "11-30",
       "12-01",
       "12-02",
       "12-03",
@@ -8820,10 +8819,10 @@
       "12-26",
       "12-27",
       "12-28",
-      "12-29"
+      "12-29",
+      "12-30"
     ],
     "wholesale": [
-      null,
       null,
       23612,
       23588,
@@ -8852,10 +8851,10 @@
       null,
       null,
       19717,
-      23273
+      23273,
+      23663
     ],
     "retail": [
-      120630,
       120660,
       119230,
       112620,
@@ -8884,10 +8883,10 @@
       104900,
       104090,
       103610,
-      104070
+      104070,
+      null
     ],
     "marketHeads": [
-      null,
       null,
       2931,
       1856,
@@ -8916,33 +8915,34 @@
       null,
       null,
       222,
-      3685
+      3685,
+      3290
     ],
     "regional": [
       {
         "region": "수도권",
-        "avgPrice": 23050,
-        "heads": 902
+        "avgPrice": 23248,
+        "heads": 849
       },
       {
         "region": "중부권",
-        "avgPrice": 23844,
-        "heads": 1380
+        "avgPrice": 24367,
+        "heads": 1371
       },
       {
         "region": "영남권",
-        "avgPrice": 22943,
-        "heads": 1325
+        "avgPrice": 23109,
+        "heads": 1034
       },
       {
         "region": "호남권",
-        "avgPrice": 20611,
-        "heads": 78
+        "avgPrice": 20342,
+        "heads": 36
       },
       {
         "region": "전국 평균",
-        "avgPrice": 23273,
-        "heads": 3685
+        "avgPrice": 23663,
+        "heads": 3290
       }
     ],
     "retailUpdatedDate": "2026-12-29"
@@ -8951,7 +8951,6 @@
     "label": "한돈 (돼지)",
     "retailCutLabel": "한돈 삼겹살",
     "dates": [
-      "11-30",
       "12-01",
       "12-02",
       "12-03",
@@ -8980,10 +8979,10 @@
       "12-26",
       "12-27",
       "12-28",
-      "12-29"
+      "12-29",
+      "12-30"
     ],
     "wholesale": [
-      null,
       5515,
       5957,
       5828,
@@ -9012,10 +9011,10 @@
       null,
       null,
       5640,
-      5494
+      5494,
+      5377
     ],
     "retail": [
-      27850,
       27890,
       27770,
       27640,
@@ -9044,10 +9043,10 @@
       27710,
       27690,
       28050,
-      28060
+      28060,
+      null
     ],
     "marketHeads": [
-      null,
       6546,
       2714,
       2914,
@@ -9076,7 +9075,8 @@
       null,
       null,
       3133,
-      3422
+      3422,
+      1436
     ],
     "retailUpdatedDate": "2026-12-29"
   },
@@ -16684,7 +16684,7 @@
       "changePct": "-2.7%",
       "changeAmt": -2242,
       "baseDate": "26년 12월 기준",
-      "updatedAt": "2026-12-30 08:28 KST"
+      "updatedAt": "2026-12-30 15:02 KST"
     },
     "pork": {
       "title": "돼지",
@@ -16695,10 +16695,10 @@
       "changePct": "-0.4%",
       "changeAmt": -65,
       "baseDate": "26년 51주 (12/14 ~ 12/20) 기준",
-      "updatedAt": "2026-12-30 08:28 KST"
+      "updatedAt": "2026-12-30 15:02 KST"
     }
   },
-  "packagingUpdatedAt": "2026-12-30 08:28 KST",
+  "packagingUpdatedAt": "2026-12-30 15:02 KST",
   "supplySignals": {
     "beef": [
       {
