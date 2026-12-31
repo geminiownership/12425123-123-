@@ -8804,7 +8804,7 @@
   ],
   "totalCoopsScanned": 949,
   "rentalsUpdatedAt": "2027-01-01 00:08 KST",
-  "updatedAt": "2026-12-31 19:37 KST",
+  "updatedAt": "2027-01-01 03:38 KST",
   "beef": {
     "label": "한우 (소)",
     "retailCutLabel": "한우 등심 1등급",
@@ -8902,7 +8902,7 @@
       103610,
       104070,
       101210,
-      null
+      118070
     ],
     "marketHeads": [
       2931,
@@ -8963,7 +8963,7 @@
         "heads": 2617
       }
     ],
-    "retailUpdatedDate": "2026-12-30"
+    "retailUpdatedDate": "2026-12-31"
   },
   "pork": {
     "label": "한돈 (돼지)",
@@ -9030,7 +9030,7 @@
       5640,
       5587,
       5436,
-      5296
+      4977
     ],
     "retail": [
       27770,
@@ -9062,7 +9062,7 @@
       28050,
       28060,
       27900,
-      null
+      26430
     ],
     "marketHeads": [
       2714,
@@ -9096,7 +9096,7 @@
       3166,
       2589
     ],
-    "retailUpdatedDate": "2026-12-30"
+    "retailUpdatedDate": "2026-12-31"
   },
   "coopTargets": [
     {
@@ -16702,7 +16702,7 @@
       "changePct": "-2.7%",
       "changeAmt": -2242,
       "baseDate": "26년 12월 기준",
-      "updatedAt": "2026-12-31 19:37 KST"
+      "updatedAt": "2027-01-01 03:38 KST"
     },
     "pork": {
       "title": "돼지",
@@ -16713,27 +16713,27 @@
       "changePct": "-0.4%",
       "changeAmt": -65,
       "baseDate": "26년 51주 (12/14 ~ 12/20) 기준",
-      "updatedAt": "2026-12-31 19:37 KST"
+      "updatedAt": "2027-01-01 03:38 KST"
     }
   },
-  "packagingUpdatedAt": "2026-12-31 19:37 KST",
+  "packagingUpdatedAt": "2027-01-01 03:38 KST",
   "supplySignals": {
     "beef": [
       {
         "term": "단기",
-        "period": "2026년",
+        "period": "2027년",
         "status": "공급안정",
         "color": "green"
       },
       {
         "term": "중기",
-        "period": "2027년,2028년",
+        "period": "2028년,2029년",
         "status": "부족주의",
         "color": "yellow"
       },
       {
         "term": "장기",
-        "period": "2029년,2030년",
+        "period": "2030년,2031년",
         "status": "공급안정",
         "color": "green"
       }
@@ -16741,19 +16741,19 @@
     "pork": [
       {
         "term": "단기",
-        "period": "2026년",
-        "status": "공급안정",
-        "color": "green"
-      },
-      {
-        "term": "중기",
         "period": "2027년",
         "status": "공급안정",
         "color": "green"
       },
       {
-        "term": "장기",
+        "term": "중기",
         "period": "2028년",
+        "status": "공급안정",
+        "color": "green"
+      },
+      {
+        "term": "장기",
+        "period": "2029년",
         "status": "공급안정",
         "color": "green"
       }
