@@ -1,6 +1,24 @@
 {
   "rentals": [
     {
+      "id": "auto-289e8f1245f9",
+      "region": "경북",
+      "province": "경상북도",
+      "org": "매전농협",
+      "title": "매전농협 농기계수리센터 임대 운영자 모집 공고",
+      "category": "lease",
+      "date": "2026-12-31",
+      "foundAt": "2027-01-01",
+      "url": "https://mj.nonghyup.com/bbs/mj/9665/1690874/artclView.do",
+      "sourceSiteUrl": "https://mj.nonghyup.com/bbs/mj/9665/artclList.do",
+      "lifecycle": "게시중",
+      "disappearedAt": "2027-01-10",
+      "renewalDue": "",
+      "status": "미확인",
+      "meetingDate": "",
+      "memo": ""
+    },
+    {
       "id": "auto-d9b1a367cc34",
       "region": "경기",
       "province": "경기도",
@@ -8785,7 +8803,7 @@
     }
   ],
   "totalCoopsScanned": 949,
-  "rentalsUpdatedAt": "2026-12-31 12:27 KST",
+  "rentalsUpdatedAt": "2027-01-01 00:08 KST",
   "updatedAt": "2026-12-31 19:37 KST",
   "beef": {
     "label": "한우 (소)",
@@ -10671,7 +10689,7 @@
       "name": "거제해금강농협",
       "url": "http://dongbunh.nonghyupi.com/xe/index.php?mid=board_aUYR26",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0041",
@@ -10935,7 +10953,7 @@
       "name": "사남농협",
       "url": "http://sanam.nonghyupi.com/xe/index.php?mid=m6_1",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0448",
@@ -10951,7 +10969,7 @@
       "name": "사천농협",
       "url": "http://sacheon.nonghyupi.com/xe/index.php?mid=m6_1",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0455",
@@ -11079,7 +11097,7 @@
       "name": "양산농협",
       "url": "http://dysnong.nonghyupi.com/xe/index.php?mid=m7_1",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0664",
@@ -11623,7 +11641,7 @@
       "name": "남영양농협",
       "url": "https://ipam21.com/new/bbs/board.php?bo_table=notice",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0202",
@@ -11631,7 +11649,7 @@
       "name": "남예천농협",
       "url": "https://namycnh.com/shop/index.php?doc=program%2Fboard.php&bo_table=pungyangnotice",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0203",
@@ -11687,7 +11705,7 @@
       "name": "대산농협",
       "url": "http://dsnh.nonghyupi.com/xe/index.php?mid=m7_1",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0289",
@@ -11831,7 +11849,7 @@
       "name": "북영덕농협",
       "url": "https://bydnh.com/bbs/board.php?bo_table=notify",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0443",
@@ -11911,7 +11929,7 @@
       "name": "서안동농협",
       "url": "https://s-andong.com/board/index.php?doc=program%2Fboard.php&bo_table=bbnew",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0526",
@@ -12303,7 +12321,7 @@
       "name": "청송농협",
       "url": "https://csenh.com/bbs/board.php?bo_table=notice&wr_id=402",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0948",
@@ -13327,7 +13345,7 @@
       "name": "광양농협",
       "url": "http://www.xn--hc0b28fgtv1rp.kr/bbs/board1",
       "isNoticeUrl": true,
-      "siteStatus": "down"
+      "siteStatus": "ok"
     },
     {
       "id": "nh-0099",
@@ -13623,7 +13641,7 @@
       "name": "백양사농협",
       "url": "https://hosting.nhn.com/bbs/notice_list.php",
       "isNoticeUrl": true,
-      "siteStatus": "down"
+      "siteStatus": "ok"
     },
     {
       "id": "nh-0382",
@@ -15751,7 +15769,7 @@
       "name": "금왕농협",
       "url": "http://kum.nong21.co.kr/xe/index.php?mid=m6_1",
       "isNoticeUrl": true,
-      "siteStatus": "ok"
+      "siteStatus": "down"
     },
     {
       "id": "nh-0189",
