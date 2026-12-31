@@ -8786,7 +8786,7 @@
   ],
   "totalCoopsScanned": 949,
   "rentalsUpdatedAt": "2026-12-31 12:27 KST",
-  "updatedAt": "2026-12-31 11:30 KST",
+  "updatedAt": "2026-12-31 19:37 KST",
   "beef": {
     "label": "한우 (소)",
     "retailCutLabel": "한우 등심 1등급",
@@ -8852,7 +8852,7 @@
       19717,
       23273,
       23658,
-      21962
+      23046
     ],
     "retail": [
       119230,
@@ -8916,23 +8916,23 @@
       222,
       3685,
       3292,
-      126
+      2617
     ],
     "regional": [
       {
         "region": "수도권",
-        "avgPrice": 26353,
-        "heads": 2
+        "avgPrice": 22341,
+        "heads": 722
       },
       {
         "region": "중부권",
-        "avgPrice": 21560,
-        "heads": 45
+        "avgPrice": 23790,
+        "heads": 1336
       },
       {
         "region": "영남권",
-        "avgPrice": 21877,
-        "heads": 58
+        "avgPrice": 22003,
+        "heads": 536
       },
       {
         "region": "호남권",
@@ -8941,8 +8941,8 @@
       },
       {
         "region": "전국 평균",
-        "avgPrice": 21962,
-        "heads": 126
+        "avgPrice": 23046,
+        "heads": 2617
       }
     ],
     "retailUpdatedDate": "2026-12-30"
@@ -9012,7 +9012,7 @@
       5640,
       5587,
       5436,
-      5013
+      5296
     ],
     "retail": [
       27770,
@@ -9076,7 +9076,7 @@
       3133,
       3422,
       3166,
-      61
+      2589
     ],
     "retailUpdatedDate": "2026-12-30"
   },
@@ -16684,7 +16684,7 @@
       "changePct": "-2.7%",
       "changeAmt": -2242,
       "baseDate": "26년 12월 기준",
-      "updatedAt": "2026-12-31 11:30 KST"
+      "updatedAt": "2026-12-31 19:37 KST"
     },
     "pork": {
       "title": "돼지",
@@ -16695,10 +16695,10 @@
       "changePct": "-0.4%",
       "changeAmt": -65,
       "baseDate": "26년 51주 (12/14 ~ 12/20) 기준",
-      "updatedAt": "2026-12-31 11:30 KST"
+      "updatedAt": "2026-12-31 19:37 KST"
     }
   },
-  "packagingUpdatedAt": "2026-12-31 11:30 KST",
+  "packagingUpdatedAt": "2026-12-31 19:37 KST",
   "supplySignals": {
     "beef": [
       {
