@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02 12:21 KST",
+  "updatedAt": "2027-01-02 20:20 KST",
   "records": [
     {
       "date": "2026-12-03",
@@ -464,7 +464,7 @@
       "price_avg": 4977,
       "head_count": 2589,
       "retail_price": 26430,
-      "updated_at": "2027-01-02T12:21:00+09:00"
+      "updated_at": "2027-01-02T20:20:12+09:00"
     },
     {
       "date": "2027-01-01",
