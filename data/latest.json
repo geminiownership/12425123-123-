@@ -8803,7 +8803,7 @@
     }
   ],
   "totalCoopsScanned": 949,
-  "rentalsUpdatedAt": "2027-01-02 12:07 KST",
+  "rentalsUpdatedAt": "2027-01-02 23:18 KST",
   "updatedAt": "2027-01-02 20:20 KST",
   "beef": {
     "label": "한우 (소)",
@@ -13345,7 +13345,7 @@
       "name": "광양농협",
       "url": "http://www.xn--hc0b28fgtv1rp.kr/bbs/board1",
       "isNoticeUrl": true,
-      "siteStatus": "down"
+      "siteStatus": "ok"
     },
     {
       "id": "nh-0099",
