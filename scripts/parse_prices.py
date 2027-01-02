@@ -17,12 +17,22 @@ import re
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 import xml.etree.ElementTree as ET
-import requests
-from bs4 import BeautifulSoup
+try:
+    import requests
+    from bs4 import BeautifulSoup
+except ImportError:
+    requests = None
+    BeautifulSoup = None
 
 KST = timezone(timedelta(hours=9))
 ROOT = Path(__file__).resolve().parent.parent
 DATA_PATH = ROOT / "data" / "latest.json"
+HISTORY_PATH = ROOT / "data" / "price_history.json"
+
+PRICE_BOUNDS = {
+    "beef": {"min_w": 12000, "max_w": 45000, "min_r": 60000, "max_r": 220000},
+    "pork": {"min_w": 3800, "max_w": 12000, "min_r": 15000, "max_r": 60000},
+}
 
 EKAPE_V3_MAIN_URL = "https://www.ekapepia.com/v3/web/main.do?userGroup=common"
 EKAPE_V3_CONSUMER_PERIOD_URL = "https://www.ekapepia.com/v3/price/consumer/periodPrice.do"
@@ -84,6 +94,192 @@ def _short_date_sort_key(short_date: str, now: datetime) -> tuple:
     elif now.month >= 11 and m <= 2:
         yr += 1
     return (yr, m, d)
+
+
+def resolve_iso_date(date_str: str, anchor: datetime) -> str:
+    """'YYYY-MM-DD' 또는 'MM-DD'를 연말/연초 경계를 고려한 'YYYY-MM-DD'로 변환."""
+    s = str(date_str or "").strip()
+    if re.fullmatch(r"\d{4}-\d{2}-\d{2}", s):
+        return s
+    yr, m, d = _short_date_sort_key(s, anchor)
+    if yr <= 0 or not (1 <= m <= 12) or not (1 <= d <= 31):
+        return ""
+    return f"{yr:04d}-{m:02d}-{d:02d}"
+
+
+def _parse_updated_at_kst(raw: str, fallback: datetime) -> datetime:
+    if not raw:
+        return fallback
+    m = re.search(r"(\d{4})-(\d{2})-(\d{2})(?:\s+(\d{2}):(\d{2}))?", str(raw))
+    if not m:
+        return fallback
+    return datetime(
+        int(m.group(1)),
+        int(m.group(2)),
+        int(m.group(3)),
+        int(m.group(4) or 0),
+        int(m.group(5) or 0),
+        tzinfo=KST,
+    )
+
+
+def _valid_price(val, lo: int, hi: int):
+    if val is None:
+        return None
+    try:
+        n = int(round(float(val)))
+    except (TypeError, ValueError):
+        return None
+    return n if lo <= n <= hi else None
+
+
+def _valid_heads(val):
+    if val is None:
+        return None
+    try:
+        n = int(round(float(val)))
+    except (TypeError, ValueError):
+        return None
+    return n if n > 0 else None
+
+
+def load_price_history(history_path: Path = HISTORY_PATH) -> dict:
+    """누적 시세 이력(data/price_history.json)을 {(date, species): record}로 로드."""
+    history_map = {}
+    if not history_path.exists():
+        return history_map
+    try:
+        payload = json.loads(history_path.read_text(encoding="utf-8"))
+        records = payload.get("records") if isinstance(payload, dict) else payload
+        if not isinstance(records, list):
+            return history_map
+        for rec in records:
+            if not isinstance(rec, dict):
+                continue
+            date_s = str(rec.get("date") or "").strip()
+            species = str(rec.get("species") or "").strip()
+            if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", date_s) or species not in PRICE_BOUNDS:
+                continue
+            b = PRICE_BOUNDS[species]
+            price_avg = _valid_price(rec.get("price_avg"), b["min_w"], b["max_w"])
+            head_count = _valid_heads(rec.get("head_count"))
+            retail_price = _valid_price(rec.get("retail_price"), b["min_r"], b["max_r"])
+            if price_avg is None and retail_price is None and head_count is None:
+                continue
+            history_map[(date_s, species)] = {
+                "date": date_s,
+                "species": species,
+                "price_avg": price_avg,
+                "head_count": head_count,
+                "retail_price": retail_price,
+                "updated_at": str(rec.get("updated_at") or ""),
+            }
+    except Exception as exc:
+        print(f"[HISTORY WARN] Failed to load {history_path}: {exc}")
+    return history_map
+
+
+def upsert_history_record(
+    history_map: dict,
+    iso_date: str,
+    species: str,
+    now_iso: str,
+    price_avg=None,
+    head_count=None,
+    retail_price=None,
+) -> bool:
+    """과거 일자별 시세를 유실 없이 누적 upsert (기존 유효값을 None으로 덮어쓰지 않음)."""
+    if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(iso_date or "")) or species not in PRICE_BOUNDS:
+        return False
+    b = PRICE_BOUNDS[species]
+    w_val = _valid_price(price_avg, b["min_w"], b["max_w"])
+    h_val = _valid_heads(head_count)
+    r_val = _valid_price(retail_price, b["min_r"], b["max_r"])
+
+    if w_val is None and h_val is None and r_val is None:
+        return False
+
+    key = (iso_date, species)
+    existing = history_map.get(key)
+    if existing is None:
+        history_map[key] = {
+            "date": iso_date,
+            "species": species,
+            "price_avg": w_val,
+            "head_count": h_val,
+            "retail_price": r_val,
+            "updated_at": now_iso,
+        }
+        return True
+
+    changed = False
+    if w_val is not None and existing.get("price_avg") != w_val:
+        existing["price_avg"] = w_val
+        changed = True
+    if h_val is not None and existing.get("head_count") != h_val:
+        existing["head_count"] = h_val
+        changed = True
+    if r_val is not None and existing.get("retail_price") != r_val:
+        existing["retail_price"] = r_val
+        changed = True
+    if changed:
+        existing["updated_at"] = now_iso
+    return changed
+
+
+def sync_history_from_series(history_map: dict, series: dict, species: str, anchor: datetime, now_iso: str) -> int:
+    """latest.json의 beef/pork 시계열을 누적 이력에 병합."""
+    if not isinstance(series, dict):
+        return 0
+    dates = series.get("dates") or []
+    ws = series.get("wholesale") or []
+    rs = series.get("retail") or []
+    hs = series.get("marketHeads") or []
+    changed = 0
+    for i, sd in enumerate(dates):
+        iso_date = resolve_iso_date(sd, anchor)
+        if not iso_date:
+            continue
+        w = ws[i] if i < len(ws) else None
+        r = rs[i] if i < len(rs) else None
+        h = hs[i] if i < len(hs) else None
+        if upsert_history_record(history_map, iso_date, species, now_iso, price_avg=w, head_count=h, retail_price=r):
+            changed += 1
+    return changed
+
+
+def save_price_history(history_map: dict, updated_at_kst: str, history_path: Path = HISTORY_PATH):
+    """누적 시세 이력을 정렬하여 원자적으로 저장 (길이 절삭 없음)."""
+    records = sorted(history_map.values(), key=lambda r: (r["date"], r["species"]))
+    payload = {
+        "schemaVersion": 1,
+        "updatedAt": updated_at_kst,
+        "records": records,
+    }
+    history_path.parent.mkdir(parents=True, exist_ok=True)
+    tmp_path = history_path.with_suffix(history_path.suffix + ".tmp")
+    tmp_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+    tmp_path.replace(history_path)
+
+
+def seed_history_from_latest(data_path: Path = DATA_PATH, history_path: Path = HISTORY_PATH) -> int:
+    """기존 data/latest.json에서 data/price_history.json을 초기 시드/병합."""
+    if not data_path.exists():
+        return 0
+    data = json.loads(data_path.read_text(encoding="utf-8"))
+    now = datetime.now(KST)
+    anchor = _parse_updated_at_kst(data.get("updatedAt", ""), now)
+    now_iso = anchor.isoformat(timespec="seconds")
+    updated_at_kst = data.get("updatedAt") or anchor.strftime("%Y-%m-%d %H:%M KST")
+
+    history_map = load_price_history(history_path)
+    changed = 0
+    for sp in ("beef", "pork"):
+        if isinstance(data.get(sp), dict):
+            changed += sync_history_from_series(history_map, data[sp], sp, anchor, now_iso)
+    save_price_history(history_map, updated_at_kst, history_path)
+    print(f"Seeded {history_path}: total {len(history_map)} records ({changed} added/updated)")
+    return len(history_map)
 
 
 def sanitize_series(series: dict, min_w: int, max_w: int, min_r: int, max_r: int):
@@ -475,12 +671,25 @@ def upsert_point(series: dict, short_date: str, now: datetime, wholesale=None, r
 
 
 def main():
+    import sys
+    if "--seed-history" in sys.argv:
+        seed_history_from_latest()
+        return
+
     load_dotenv()
     now = datetime.now(KST)
+    now_iso = now.isoformat(timespec="seconds")
     api_key = os.getenv("EKAPE_API_KEY", "").strip()
 
     data = load_existing()
+    prev_anchor = _parse_updated_at_kst(data.get("updatedAt", ""), now)
     data["updatedAt"] = now.strftime("%Y-%m-%d %H:%M KST")
+
+    # 누적 시세 이력 로드 및 기존 latest.json 병합 (과거 데이터 유실 방지)
+    history_map = load_price_history()
+    history_changed = 0
+    history_changed += sync_history_from_series(history_map, data.get("beef"), "beef", prev_anchor, now_iso)
+    history_changed += sync_history_from_series(history_map, data.get("pork"), "pork", prev_anchor, now_iso)
 
     # 이상치 정리
     sanitize_series(data["beef"], min_w=12000, max_w=45000, min_r=60000, max_r=220000)
@@ -494,6 +703,7 @@ def main():
         for offset in range(7, -1, -1):
             target_dt = now - timedelta(days=offset)
             ymd = target_dt.strftime("%Y%m%d")
+            iso_date = target_dt.strftime("%Y-%m-%d")
             short_date = target_dt.strftime("%m-%d")
 
             try:
@@ -508,6 +718,12 @@ def main():
                         wholesale=beef_auct["avg_price"],
                         heads=beef_auct["total_heads"],
                     )
+                    if upsert_history_record(
+                        history_map, iso_date, "beef", now_iso,
+                        price_avg=beef_auct["avg_price"],
+                        head_count=beef_auct["total_heads"],
+                    ):
+                        history_changed += 1
                     if beef_auct.get("regional"):
                         latest_regional = beef_auct["regional"]
                     updated_days += 1
@@ -533,6 +749,12 @@ def main():
                         wholesale=pork_auct["avg_price"],
                         heads=pork_auct["total_heads"],
                     )
+                    if upsert_history_record(
+                        history_map, iso_date, "pork", now_iso,
+                        price_avg=pork_auct["avg_price"],
+                        head_count=pork_auct["total_heads"],
+                    ):
+                        history_changed += 1
                     updated_days += 1
                     print(f"[한돈 경락 {short_date}] {pork_auct['avg_price']}원/kg ({pork_auct['meta']})")
             except Exception as exc:
@@ -544,11 +766,15 @@ def main():
     beef_ret_hist = fetch_ekapepia_retail_history(now, "4301", "22", "03", 60000, 220000)
     for sd, val_kg in beef_ret_hist.items():
         upsert_point(data["beef"], sd, now, retail=val_kg)
+        if upsert_history_record(history_map, resolve_iso_date(sd, now), "beef", now_iso, retail_price=val_kg):
+            history_changed += 1
         updated_days += 1
 
     pork_ret_hist = fetch_ekapepia_retail_history(now, "4304", "27", "", 15000, 60000)
     for sd, val_kg in pork_ret_hist.items():
         upsert_point(data["pork"], sd, now, retail=val_kg)
+        if upsert_history_record(history_map, resolve_iso_date(sd, now), "pork", now_iso, retail_price=val_kg):
+            history_changed += 1
         updated_days += 1
 
     # 3. 축산유통정보 다봄 v3 메인 공식 기준값 (최신 경락가·소비자가·식육포장가격·수급신호등)
@@ -556,14 +782,24 @@ def main():
     if main_info:
         if main_info.get("beef_wholesale") and main_info.get("beef_wholesale_date"):
             upsert_point(data["beef"], main_info["beef_wholesale_date"], now, wholesale=main_info["beef_wholesale"])
+            if upsert_history_record(history_map, resolve_iso_date(main_info["beef_wholesale_date"], now), "beef", now_iso, price_avg=main_info["beef_wholesale"]):
+                history_changed += 1
         if main_info.get("pork_wholesale") and main_info.get("pork_wholesale_date"):
             upsert_point(data["pork"], main_info["pork_wholesale_date"], now, wholesale=main_info["pork_wholesale"])
+            if upsert_history_record(history_map, resolve_iso_date(main_info["pork_wholesale_date"], now), "pork", now_iso, price_avg=main_info["pork_wholesale"]):
+                history_changed += 1
         if main_info.get("beef_retail_kg") and main_info.get("beef_retail_date"):
             upsert_point(data["beef"], main_info["beef_retail_date"], now, retail=main_info["beef_retail_kg"])
             data["beef"]["retailUpdatedDate"] = main_info.get("beef_retail_full_date", "")
+            b_iso = main_info.get("beef_retail_full_date") or resolve_iso_date(main_info["beef_retail_date"], now)
+            if upsert_history_record(history_map, b_iso, "beef", now_iso, retail_price=main_info["beef_retail_kg"]):
+                history_changed += 1
         if main_info.get("pork_retail_kg") and main_info.get("pork_retail_date"):
             upsert_point(data["pork"], main_info["pork_retail_date"], now, retail=main_info["pork_retail_kg"])
             data["pork"]["retailUpdatedDate"] = main_info.get("pork_retail_full_date", "")
+            p_iso = main_info.get("pork_retail_full_date") or resolve_iso_date(main_info["pork_retail_date"], now)
+            if upsert_history_record(history_map, p_iso, "pork", now_iso, retail_price=main_info["pork_retail_kg"]):
+                history_changed += 1
         if main_info.get("packagingPrices"):
             existing_pack = data.get("packagingPrices") or {}
             existing_pack.update(main_info["packagingPrices"])
@@ -584,7 +820,8 @@ def main():
 
     DATA_PATH.parent.mkdir(parents=True, exist_ok=True)
     DATA_PATH.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"Saved {DATA_PATH} (updated {updated_days} entries) at {data['updatedAt']}")
+    save_price_history(history_map, data["updatedAt"])
+    print(f"Saved {DATA_PATH} (updated {updated_days} entries) & {HISTORY_PATH} (total {len(history_map)} records, {history_changed} changed) at {data['updatedAt']}")
 
 
 if __name__ == "__main__":

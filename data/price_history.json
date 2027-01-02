@@ -1,0 +1,486 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2027-01-02 12:21 KST",
+  "records": [
+    {
+      "date": "2026-12-03",
+      "species": "beef",
+      "price_avg": 23588,
+      "head_count": 1856,
+      "retail_price": 112620,
+      "updated_at": "2027-01-02T12:21:00+09:00"
+    },
+    {
+      "date": "2026-12-03",
+      "species": "pork",
+      "price_avg": 5828,
+      "head_count": 2914,
+      "retail_price": 27640,
+      "updated_at": "2027-01-02T12:21:00+09:00"
+    },
+    {
+      "date": "2026-12-04",
+      "species": "beef",
+      "price_avg": 23132,
+      "head_count": 560,
+      "retail_price": 112570,
+      "updated_at": "2027-01-02T12:21:00+09:00"
+    },
+    {
+      "date": "2026-12-04",
+      "species": "pork",
+      "price_avg": 5790,
+      "head_count": 1843,
+      "retail_price": 28160,
+      "updated_at": "2027-01-02T12:21:00+09:00"
+    },
+    {
+      "date": "2026-12-05",
+      "species": "beef",
+      "price_avg": null,
+      "head_count": null,
+      "retail_price": 112260,
+      "updated_at": "2027-01-02T12:21:00+09:00"
+    },
+    {
+      "date": "2026-12-05",
+      "species": "pork",
+      "price_avg": null,
+      "head_count": null,
+      "retail_price": 28030,
+      "updated_at": "2027-01-02T12:21:00+09:00"
+    },
+    {
+      "date": "2026-12-06",
+      "species": "beef",
+      "price_avg": null,
+      "head_count": null,
+      "retail_price": 112270,
+      "updated_at": "2027-01-02T12:21:00+09:00"
+    },
+    {
+      "date": "2026-12-06",
+      "species": "pork",
+      "price_avg": null,
+      "head_count": null,
+      "retail_price": 27990,
+      "updated_at": "2027-01-02T12:21:00+09:00"
+    },
+    {
+      "date": "2026-12-07",
+      "species": "beef",
+      "price_avg": 19849,
+      "head_count": 28,
+      "retail_price": 113150,
+      "updated_at": "2027-01-02T12:21:00+09:00"
+    },
+    {
+      "date": "2026-12-07",
+      "species": "pork",
+      "price_avg": 5739,
+      "head_count": 3255,
+      "retail_price": 28270,
+      "updated_at": "2027-01-02T12:21:00+09:00"
+    },
+    {
+      "date": "2026-12-08",
+      "species": "beef",
+      "price_avg": 23524,
+      "head_count": 3672,
+      "retail_price": 113290,
+      "updated_at": "2027-01-02T12:21:00+09:00"
+    },
+    {
+      "date": "2026-12-08",
+      "species": "pork",
+      "price_avg": 5771,
+      "head_count": 3003,
+      "retail_price": 28240,
+      "updated_at": "2027-01-02T12:21:00+09:00"
+    },
+    {
+      "date": "2026-12-09",
+      "species": "beef",
+      "price_avg": 23618,
+      "head_count": 3522,
+      "retail_price": 111960,
+      "updated_at": "2027-01-02T12:21:00+09:00"
+    },
+    {
+      "date": "2026-12-09",
+      "species": "pork",
+      "price_avg": 5812,
+      "head_count": 2743,
+      "retail_price": 27860,
+      "updated_at": "2027-01-02T12:21:00+09:00"
+    },
+    {
+      "date": "2026-12-10",
+      "species": "beef",
+      "price_avg": 23010,
+      "head_count": 2584,
+      "retail_price": 118930,
+      "updated_at": "2027-01-02T12:21:00+09:00"
+    },
+    {
+      "date": "2026-12-10",
+      "species": "pork",
+      "price_avg": 5770,
+      "head_count": 2921,
+      "retail_price": 26700,
+      "updated_at": "2027-01-02T12:21:00+09:00"
+    },
+    {
+      "date": "2026-12-11",
+      "species": "beef",
+      "price_avg": 22456,
+      "head_count": 788,
+      "retail_price": 119560,
+      "updated_at": "2027-01-02T12:21:00+09:00"
+    },
+    {
+      "date": "2026-12-11",
+      "species": "pork",
+      "price_avg": 5757,
+      "head_count": 1777,
+      "retail_price": 26530,
+      "updated_at": "2027-01-02T12:21:00+09:00"
+    },
+    {
+      "date": "2026-12-12",
+      "species": "beef",
+      "price_avg": null,
+      "head_count": null,
+      "retail_price": 119930,
+      "updated_at": "2027-01-02T12:21:00+09:00"
+    },
+    {
+      "date": "2026-12-12",
+      "species": "pork",
+      "price_avg": null,
+      "head_count": null,
+      "retail_price": 26590,
+      "updated_at": "2027-01-02T12:21:00+09:00"
+    },
+    {
+      "date": "2026-12-13",
+      "species": "beef",
+      "price_avg": null,
+      "head_count": null,
+      "retail_price": 120050,
+      "updated_at": "2027-01-02T12:21:00+09:00"
+    },
+    {
+      "date": "2026-12-13",
+      "species": "pork",
+      "price_avg": null,
+      "head_count": null,
+      "retail_price": 26560,
+      "updated_at": "2027-01-02T12:21:00+09:00"
+    },
+    {
+      "date": "2026-12-14",
+      "species": "beef",
+      "price_avg": 21066,
+      "head_count": 33,
+      "retail_price": 121760,
+      "updated_at": "2027-01-02T12:21:00+09:00"
+    },
+    {
+      "date": "2026-12-14",
+      "species": "pork",
+      "price_avg": 5856,
+      "head_count": 2640,
+      "retail_price": 26830,
+      "updated_at": "2027-01-02T12:21:00+09:00"
+    },
+    {
+      "date": "2026-12-15",
+      "species": "beef",
+      "price_avg": 23298,
+      "head_count": 3747,
+      "retail_price": 121590,
+      "updated_at": "2027-01-02T12:21:00+09:00"
+    },
+    {
+      "date": "2026-12-15",
+      "species": "pork",
+      "price_avg": 5852,
+      "head_count": 2820,
+      "retail_price": 26850,
+      "updated_at": "2027-01-02T12:21:00+09:00"
+    },
+    {
+      "date": "2026-12-16",
+      "species": "beef",
+      "price_avg": 22802,
+      "head_count": 3743,
+      "retail_price": 118400,
+      "updated_at": "2027-01-02T12:21:00+09:00"
+    },
+    {
+      "date": "2026-12-16",
+      "species": "pork",
+      "price_avg": 5651,
+      "head_count": 2990,
+      "retail_price": 26680,
+      "updated_at": "2027-01-02T12:21:00+09:00"
+    },
+    {
+      "date": "2026-12-17",
+      "species": "beef",
+      "price_avg": 22698,
+      "head_count": 3183,
+      "retail_price": 120070,
+      "updated_at": "2027-01-02T12:21:00+09:00"
+    },
+    {
+      "date": "2026-12-17",
+      "species": "pork",
+      "price_avg": 5665,
+      "head_count": 2723,
+      "retail_price": 26820,
+      "updated_at": "2027-01-02T12:21:00+09:00"
+    },
+    {
+      "date": "2026-12-18",
+      "species": "beef",
+      "price_avg": 21726,
+      "head_count": 1344,
+      "retail_price": 119890,
+      "updated_at": "2027-01-02T12:21:00+09:00"
+    },
+    {
+      "date": "2026-12-18",
+      "species": "pork",
+      "price_avg": 5582,
+      "head_count": 1984,
+      "retail_price": 26730,
+      "updated_at": "2027-01-02T12:21:00+09:00"
+    },
+    {
+      "date": "2026-12-19",
+      "species": "beef",
+      "price_avg": null,
+      "head_count": null,
+      "retail_price": 118890,
+      "updated_at": "2027-01-02T12:21:00+09:00"
+    },
+    {
+      "date": "2026-12-19",
+      "species": "pork",
+      "price_avg": null,
+      "head_count": null,
+      "retail_price": 26660,
+      "updated_at": "2027-01-02T12:21:00+09:00"
+    },
+    {
+      "date": "2026-12-20",
+      "species": "beef",
+      "price_avg": null,
+      "head_count": null,
+      "retail_price": 119100,
+      "updated_at": "2027-01-02T12:21:00+09:00"
+    },
+    {
+      "date": "2026-12-20",
+      "species": "pork",
+      "price_avg": null,
+      "head_count": null,
+      "retail_price": 26720,
+      "updated_at": "2027-01-02T12:21:00+09:00"
+    },
+    {
+      "date": "2026-12-21",
+      "species": "beef",
+      "price_avg": 18408,
+      "head_count": 45,
+      "retail_price": 121830,
+      "updated_at": "2027-01-02T12:21:00+09:00"
+    },
+    {
+      "date": "2026-12-21",
+      "species": "pork",
+      "price_avg": 5689,
+      "head_count": 2993,
+      "retail_price": 27010,
+      "updated_at": "2027-01-02T12:21:00+09:00"
+    },
+    {
+      "date": "2026-12-22",
+      "species": "beef",
+      "price_avg": 23260,
+      "head_count": 3712,
+      "retail_price": 121720,
+      "updated_at": "2027-01-02T12:21:00+09:00"
+    },
+    {
+      "date": "2026-12-22",
+      "species": "pork",
+      "price_avg": 5704,
+      "head_count": 3307,
+      "retail_price": 27000,
+      "updated_at": "2027-01-02T12:21:00+09:00"
+    },
+    {
+      "date": "2026-12-23",
+      "species": "beef",
+      "price_avg": 23104,
+      "head_count": 3637,
+      "retail_price": 118070,
+      "updated_at": "2027-01-02T12:21:00+09:00"
+    },
+    {
+      "date": "2026-12-23",
+      "species": "pork",
+      "price_avg": 5580,
+      "head_count": 3339,
+      "retail_price": 26920,
+      "updated_at": "2027-01-02T12:21:00+09:00"
+    },
+    {
+      "date": "2026-12-24",
+      "species": "beef",
+      "price_avg": 22255,
+      "head_count": 3029,
+      "retail_price": 102880,
+      "updated_at": "2027-01-02T12:21:00+09:00"
+    },
+    {
+      "date": "2026-12-24",
+      "species": "pork",
+      "price_avg": 5389,
+      "head_count": 3079,
+      "retail_price": 27650,
+      "updated_at": "2027-01-02T12:21:00+09:00"
+    },
+    {
+      "date": "2026-12-25",
+      "species": "beef",
+      "price_avg": null,
+      "head_count": null,
+      "retail_price": 107270,
+      "updated_at": "2027-01-02T12:21:00+09:00"
+    },
+    {
+      "date": "2026-12-25",
+      "species": "pork",
+      "price_avg": null,
+      "head_count": null,
+      "retail_price": 27690,
+      "updated_at": "2027-01-02T12:21:00+09:00"
+    },
+    {
+      "date": "2026-12-26",
+      "species": "beef",
+      "price_avg": null,
+      "head_count": null,
+      "retail_price": 104900,
+      "updated_at": "2027-01-02T12:21:00+09:00"
+    },
+    {
+      "date": "2026-12-26",
+      "species": "pork",
+      "price_avg": null,
+      "head_count": null,
+      "retail_price": 27710,
+      "updated_at": "2027-01-02T12:21:00+09:00"
+    },
+    {
+      "date": "2026-12-27",
+      "species": "beef",
+      "price_avg": null,
+      "head_count": null,
+      "retail_price": 104090,
+      "updated_at": "2027-01-02T12:21:00+09:00"
+    },
+    {
+      "date": "2026-12-27",
+      "species": "pork",
+      "price_avg": null,
+      "head_count": null,
+      "retail_price": 27690,
+      "updated_at": "2027-01-02T12:21:00+09:00"
+    },
+    {
+      "date": "2026-12-28",
+      "species": "beef",
+      "price_avg": 19717,
+      "head_count": 222,
+      "retail_price": 103610,
+      "updated_at": "2027-01-02T12:21:00+09:00"
+    },
+    {
+      "date": "2026-12-28",
+      "species": "pork",
+      "price_avg": 5640,
+      "head_count": 3133,
+      "retail_price": 28050,
+      "updated_at": "2027-01-02T12:21:00+09:00"
+    },
+    {
+      "date": "2026-12-29",
+      "species": "beef",
+      "price_avg": 23273,
+      "head_count": 3685,
+      "retail_price": 104070,
+      "updated_at": "2027-01-02T12:21:00+09:00"
+    },
+    {
+      "date": "2026-12-29",
+      "species": "pork",
+      "price_avg": 5587,
+      "head_count": 3422,
+      "retail_price": 28060,
+      "updated_at": "2027-01-02T12:21:00+09:00"
+    },
+    {
+      "date": "2026-12-30",
+      "species": "beef",
+      "price_avg": 23658,
+      "head_count": 3292,
+      "retail_price": 101210,
+      "updated_at": "2027-01-02T12:21:00+09:00"
+    },
+    {
+      "date": "2026-12-30",
+      "species": "pork",
+      "price_avg": 5547,
+      "head_count": 3166,
+      "retail_price": 27900,
+      "updated_at": "2027-01-02T12:21:00+09:00"
+    },
+    {
+      "date": "2026-12-31",
+      "species": "beef",
+      "price_avg": 23046,
+      "head_count": 2617,
+      "retail_price": 118070,
+      "updated_at": "2027-01-02T12:21:00+09:00"
+    },
+    {
+      "date": "2026-12-31",
+      "species": "pork",
+      "price_avg": 4977,
+      "head_count": 2589,
+      "retail_price": 26430,
+      "updated_at": "2027-01-02T12:21:00+09:00"
+    },
+    {
+      "date": "2027-01-01",
+      "species": "beef",
+      "price_avg": null,
+      "head_count": null,
+      "retail_price": 107110,
+      "updated_at": "2027-01-02T12:21:00+09:00"
+    },
+    {
+      "date": "2027-01-01",
+      "species": "pork",
+      "price_avg": null,
+      "head_count": null,
+      "retail_price": 26450,
+      "updated_at": "2027-01-02T12:21:00+09:00"
+    }
+  ]
+}
