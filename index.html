@@ -44,6 +44,9 @@
       border: 1px solid #e2e8f0;
       box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
     }
+    details.wage-ref-card > summary { list-style: none; }
+    details.wage-ref-card > summary::-webkit-details-marker { display: none; }
+    details.wage-ref-card[open] .wage-chevron { transform: rotate(180deg); }
   </style>
 </head>
 <body class="min-h-screen pb-24 md:pb-10">
@@ -208,12 +211,51 @@
         </div>
       </div>
 
+      <!-- Chart Date Range & Aggregation Controls -->
+      <div class="card-clean rounded-2xl p-3.5 sm:p-4 space-y-2.5">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
+          <div class="flex flex-wrap items-center gap-1.5" role="group" aria-label="빠른 기간 선택">
+            <span class="text-xs font-bold text-slate-700 mr-1">조회 기간</span>
+            <button type="button" data-price-preset="7d" class="price-preset-btn px-2.5 py-1 rounded-lg text-xs font-semibold border border-slate-200 bg-white text-slate-600 hover:bg-slate-50 transition">최근 7일</button>
+            <button type="button" data-price-preset="1m" class="price-preset-btn px-2.5 py-1 rounded-lg text-xs font-bold border border-emerald-600 bg-emerald-600 text-white transition">1개월</button>
+            <button type="button" data-price-preset="3m" class="price-preset-btn px-2.5 py-1 rounded-lg text-xs font-semibold border border-slate-200 bg-white text-slate-600 hover:bg-slate-50 transition">분기</button>
+            <button type="button" data-price-preset="all" class="price-preset-btn px-2.5 py-1 rounded-lg text-xs font-semibold border border-slate-200 bg-white text-slate-600 hover:bg-slate-50 transition">전체</button>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2">
+            <div class="flex items-center gap-1.5 text-xs">
+              <input type="date" id="chartStartDate" aria-label="조회 시작일" class="px-2.5 py-1 text-xs font-medium border border-slate-300 rounded-lg bg-white text-slate-800 focus:outline-none focus:ring-2 focus:ring-emerald-500 tabular-nums" />
+              <span class="text-slate-400 font-bold">~</span>
+              <input type="date" id="chartEndDate" aria-label="조회 종료일" class="px-2.5 py-1 text-xs font-medium border border-slate-300 rounded-lg bg-white text-slate-800 focus:outline-none focus:ring-2 focus:ring-emerald-500 tabular-nums" />
+            </div>
+            <div class="inline-flex bg-slate-100 p-0.5 rounded-lg text-[11px] border border-slate-200/70" role="group" aria-label="표시 단위">
+              <button type="button" data-chart-agg="auto" class="chart-agg-btn px-2 py-1 rounded-md font-bold bg-white text-slate-900 shadow-xs transition">자동</button>
+              <button type="button" data-chart-agg="daily" class="chart-agg-btn px-2 py-1 rounded-md font-semibold text-slate-500 transition">일별</button>
+              <button type="button" data-chart-agg="weekly" class="chart-agg-btn px-2 py-1 rounded-md font-semibold text-slate-500 transition">주간</button>
+            </div>
+          </div>
+        </div>
+        <div class="flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-500 pt-1.5 border-t border-slate-100">
+          <span id="chartRangeInfo" class="tabular-nums">보유 누적 데이터: 확인 중...</span>
+          <span id="chartAggNotice">주간(7일) 집계: 월~일 기준 · 매입단가는 경락두수 가중평균(두수 미제공 시 단순평균)</span>
+        </div>
+        <p id="chartEmptyNotice" class="hidden text-xs font-semibold text-amber-800 bg-amber-50 border border-amber-200 rounded-xl px-3 py-2">
+          선택한 기간에 저장된 시세 데이터가 없습니다. 보유 데이터 범위 내의 날짜를 선택하거나 [전체] 버튼을 눌러 주세요.
+        </p>
+      </div>
+
       <!-- 3 Dedicated Trend Charts -->
       <div class="grid grid-cols-1 lg:grid-cols-3 gap-4">
         <div class="bg-white rounded-2xl p-4 border border-slate-200 shadow-sm space-y-2">
-          <div class="flex items-center justify-between">
-            <h3 class="text-sm font-bold text-slate-900">매입단가 추이 (소 vs 돼지)</h3>
-            <span class="text-[11px] text-slate-400">원/kg (좌:한우 / 우:한돈)</span>
+          <div class="space-y-0.5">
+            <div class="flex items-center justify-between gap-1">
+              <h3 class="text-sm font-bold text-slate-900">매입단가 추이 (소 vs 돼지)</h3>
+              <span id="chartWholesaleUnitBadge" class="px-1.5 py-0.5 rounded bg-emerald-50 border border-emerald-200 text-[10px] font-bold text-emerald-800 shrink-0">주간(7일)</span>
+            </div>
+            <div class="flex items-center justify-between text-[11px] gap-1">
+              <span id="chartWholesaleMeta" class="text-slate-500 truncate">경락두수 가중평균 · 원/kg</span>
+              <span class="shrink-0 tabular-nums"><span class="text-emerald-700 font-bold">좌:한우</span> <span class="text-slate-300">/</span> <span class="text-rose-600 font-bold">우:한돈</span></span>
+            </div>
           </div>
           <div class="relative h-60 w-full">
             <canvas id="chartWholesale"></canvas>
@@ -221,9 +263,15 @@
         </div>
 
         <div class="bg-white rounded-2xl p-4 border border-slate-200 shadow-sm space-y-2">
-          <div class="flex items-center justify-between">
-            <h3 class="text-sm font-bold text-slate-900">소매단가 추이 (소 vs 돼지)</h3>
-            <span class="text-[11px] text-slate-400">원/kg (좌:등심 / 우:삼겹살)</span>
+          <div class="space-y-0.5">
+            <div class="flex items-center justify-between gap-1">
+              <h3 class="text-sm font-bold text-slate-900">소매단가 추이 (소 vs 돼지)</h3>
+              <span id="chartRetailUnitBadge" class="px-1.5 py-0.5 rounded bg-amber-50 border border-amber-200 text-[10px] font-bold text-amber-800 shrink-0">일별</span>
+            </div>
+            <div class="flex items-center justify-between text-[11px] gap-1">
+              <span id="chartRetailMeta" class="text-slate-500 truncate">일별 시세 · 원/kg</span>
+              <span class="shrink-0 tabular-nums"><span class="text-amber-600 font-bold">좌:등심</span> <span class="text-slate-300">/</span> <span class="text-sky-600 font-bold">우:삼겹살</span></span>
+            </div>
           </div>
           <div class="relative h-60 w-full">
             <canvas id="chartRetail"></canvas>
@@ -231,9 +279,15 @@
         </div>
 
         <div class="bg-white rounded-2xl p-4 border border-slate-200 shadow-sm space-y-2">
-          <div class="flex items-center justify-between">
-            <h3 class="text-sm font-bold text-slate-900">소매-매입 차이 추이</h3>
-            <span class="text-[11px] text-slate-400">원/kg (좌:한우차 / 우:한돈차)</span>
+          <div class="space-y-0.5">
+            <div class="flex items-center justify-between gap-1">
+              <h3 class="text-sm font-bold text-slate-900">소매-매입 차이 추이</h3>
+              <span id="chartSpreadUnitBadge" class="px-1.5 py-0.5 rounded bg-indigo-50 border border-indigo-200 text-[10px] font-bold text-indigo-800 shrink-0">일별</span>
+            </div>
+            <div class="flex items-center justify-between text-[11px] gap-1">
+              <span id="chartSpreadMeta" class="text-slate-500 truncate">일별 차이 · 원/kg</span>
+              <span class="shrink-0 tabular-nums"><span class="text-indigo-600 font-bold">좌:한우차</span> <span class="text-slate-300">/</span> <span class="text-violet-600 font-bold">우:한돈차</span></span>
+            </div>
           </div>
           <div class="relative h-60 w-full">
             <canvas id="chartSpread"></canvas>
@@ -443,6 +497,69 @@
               이 단가·손익 내역 저장
             </button>
           </div>
+
+          <!-- 2027 Minimum Wage & Labor Cost Reference Card (Collapsible) -->
+          <details class="wage-ref-card bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+            <summary class="px-5 py-3.5 flex items-center justify-between gap-2 cursor-pointer select-none hover:bg-slate-50 transition">
+              <div class="flex items-center gap-2 min-w-0">
+                <i data-lucide="scale" class="w-4 h-4 text-emerald-700 shrink-0"></i>
+                <div class="min-w-0">
+                  <div class="text-sm font-bold text-slate-900 truncate">2027년 최저임금 · 인건비 기준 참고</div>
+                  <div class="text-[11px] text-slate-500 tabular-nums">2027.01.01 ~ 2027.12.31 · 시급 10,700원</div>
+                </div>
+              </div>
+              <div class="flex items-center gap-1.5 shrink-0">
+                <span class="px-2 py-0.5 rounded-md bg-emerald-50 border border-emerald-200 text-[10px] font-bold text-emerald-800">고시 기준</span>
+                <i data-lucide="chevron-down" class="wage-chevron w-4 h-4 text-slate-400 transition-transform duration-200"></i>
+              </div>
+            </summary>
+
+            <div class="px-5 pb-5 pt-3 border-t border-slate-100 space-y-3.5 text-xs text-slate-700">
+              <!-- Hourly & Converted Wage -->
+              <div class="rounded-xl bg-slate-50 border border-slate-200/80 p-3.5 space-y-2.5">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-bold text-slate-800">최저시급</span>
+                  <span class="text-base font-extrabold text-emerald-700 tabular-nums">10,700원</span>
+                </div>
+                <div class="pt-2 border-t border-slate-200/70 space-y-1.5 tabular-nums">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="text-slate-600">8시간 기준 (일급)</span>
+                    <span class="font-bold text-slate-900">85,600원</span>
+                  </div>
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="text-slate-600">주휴수당 포함 209시간 기준</span>
+                    <span class="font-bold text-slate-900">2,236,300원</span>
+                  </div>
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="text-slate-600">주휴수당 포함 226시간 기준</span>
+                    <span class="font-bold text-slate-900">2,418,200원</span>
+                  </div>
+                </div>
+                <p class="text-[11px] text-slate-500 pt-1.5 border-t border-slate-200/60">
+                  ※ 위 금액은 <strong>세전 기준</strong>이며, <strong>사업주 부담 4대보험료 및 퇴직급여는 별도</strong>입니다.
+                </p>
+              </div>
+
+              <!-- Scope & Exceptions -->
+              <div class="space-y-1">
+                <div class="font-bold text-slate-900">적용 대상 및 예외</div>
+                <p class="text-[11px] leading-relaxed text-slate-600">
+                  <strong>근로자 1명 이상 전 사업장</strong> 적용. 단, <strong>동거하는 친족만 사용하는 사업</strong>, <strong>가사사용인</strong>, <strong>고용노동부 장관 인가를 받은 정신·신체장애로 근로능력이 현저히 낮은 자</strong>는 적용 제외.
+                </p>
+              </div>
+
+              <!-- Probation Reduction Warning -->
+              <div class="rounded-xl bg-amber-50 border border-amber-300/90 p-3 space-y-1">
+                <div class="font-bold text-amber-950 flex items-center gap-1.5">
+                  <i data-lucide="alert-triangle" class="w-3.5 h-3.5 text-amber-700 shrink-0"></i>
+                  수습 감액 조건 경고
+                </div>
+                <p class="text-[11px] leading-relaxed text-amber-900">
+                  수습 시작일로부터 최장 3개월간 <strong>10% 감액</strong>(<strong class="tabular-nums">시급 9,630원 / 209시간 2,012,670원</strong>)은 <strong>근로계약 기간 1년 이상</strong>이면서 <strong>단순노무업무(청소·포장·배달·진열 등)가 아닌 경우에만</strong> 가능합니다.
+                </p>
+              </div>
+            </div>
+          </details>
         </div>
 
         <!-- Right: BEP & Monthly Net Profit + Simulation Table + Saved List -->
@@ -1238,6 +1355,11 @@
       targetRegionFilter: 'all',
       targetSearchQuery: '',
       data: JSON.parse(JSON.stringify(DEFAULT_DATA)),
+      priceHistory: [],
+      pricePreset: '1m',
+      chartStartDate: '',
+      chartEndDate: '',
+      chartAggMode: 'auto',
       inventoryLogs: {
         beef: [],
         pork: []
@@ -1307,6 +1429,8 @@
     let chartWholesaleInst = null;
     let chartRetailInst = null;
     let chartSpreadInst = null;
+    let lastChartNarrowState = null;
+    const emojiMarkerCache = new Map();
 
     function loadSavedState() {
       try {
@@ -1592,10 +1716,305 @@
       }
     }
 
-    function buildDualLineChart(canvasId, prevInst, labels, leftLabel, leftData, leftColor, rightLabel, rightData, rightColor) {
+    function isNarrowChartScreen() {
+      return typeof window !== 'undefined' && window.innerWidth < 640;
+    }
+
+    function getEmojiMarkerCanvas(emoji, diameter, borderColor) {
+      const key = `${emoji}|${diameter}|${borderColor}`;
+      if (emojiMarkerCache.has(key)) return emojiMarkerCache.get(key);
+      const dpr = 2;
+      const pad = 4;
+      const size = diameter + pad * 2;
+      const c = document.createElement('canvas');
+      c.width = size * dpr;
+      c.height = size * dpr;
+      c.style.width = `${size}px`;
+      c.style.height = `${size}px`;
+      const ctx = c.getContext('2d');
+      ctx.scale(dpr, dpr);
+
+      const cx = size / 2;
+      const cy = size / 2;
+      const r = diameter / 2;
+
+      ctx.save();
+      ctx.shadowColor = 'rgba(15, 23, 42, 0.18)';
+      ctx.shadowBlur = 4;
+      ctx.shadowOffsetY = 1;
+      ctx.beginPath();
+      ctx.arc(cx, cy, r, 0, Math.PI * 2);
+      ctx.fillStyle = '#ffffff';
+      ctx.fill();
+      ctx.restore();
+
+      ctx.beginPath();
+      ctx.arc(cx, cy, r, 0, Math.PI * 2);
+      ctx.lineWidth = 2;
+      ctx.strokeStyle = borderColor;
+      ctx.stroke();
+
+      ctx.font = `${Math.round(diameter * 0.62)}px "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif`;
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillText(emoji, cx, cy + 1);
+
+      emojiMarkerCache.set(key, c);
+      return c;
+    }
+
+    function parseIsoUTC(isoDate) {
+      const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(isoDate || ''));
+      if (!m) return null;
+      return Date.UTC(Number(m[1]), Number(m[2]) - 1, Number(m[3]));
+    }
+
+    function formatIsoUTC(ts) {
+      const d = new Date(ts);
+      return `${d.getUTCFullYear()}-${String(d.getUTCMonth() + 1).padStart(2, '0')}-${String(d.getUTCDate()).padStart(2, '0')}`;
+    }
+
+    function getWeekStartMonday(isoDate) {
+      const ts = parseIsoUTC(isoDate);
+      if (ts === null) return isoDate;
+      const dow = new Date(ts).getUTCDay();
+      const diffToMon = dow === 0 ? -6 : 1 - dow;
+      return formatIsoUTC(ts + diffToMon * 86400000);
+    }
+
+    function formatWeekRangeLabel(weekStartIso) {
+      const startTs = parseIsoUTC(weekStartIso);
+      if (startTs === null) return weekStartIso;
+      const s = new Date(startTs);
+      const e = new Date(startTs + 6 * 86400000);
+      const sm = String(s.getUTCMonth() + 1).padStart(2, '0');
+      const sd = String(s.getUTCDate()).padStart(2, '0');
+      const em = String(e.getUTCMonth() + 1).padStart(2, '0');
+      const ed = String(e.getUTCDate()).padStart(2, '0');
+      return sm === em ? `${sm}/${sd}~${ed}` : `${sm}/${sd}~${em}/${ed}`;
+    }
+
+    function formatShortIsoLabel(isoDate) {
+      return /^\d{4}-\d{2}-\d{2}$/.test(isoDate) ? isoDate.slice(5) : isoDate;
+    }
+
+    function resolveAnchorDateStr(dataObj) {
+      const raw = (dataObj && (dataObj.updatedAt || (dataObj.beef && dataObj.beef.retailUpdatedDate) || (dataObj.pork && dataObj.pork.retailUpdatedDate))) || '';
+      const m = /(\d{4}-\d{2}-\d{2})/.exec(String(raw));
+      return m ? m[1] : getTodayKST();
+    }
+
+    function resolveIsoDateClient(dateStr, anchorDateStr) {
+      const s = String(dateStr || '').trim();
+      if (/^\d{4}-\d{2}-\d{2}$/.test(s)) return s;
+      const pm = /^(\d{1,2})-(\d{1,2})$/.exec(s);
+      const am = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(anchorDateStr || ''));
+      if (!pm || !am) return '';
+      let yr = Number(am[1]);
+      const anchorMonth = Number(am[2]);
+      const m = Number(pm[1]);
+      const d = Number(pm[2]);
+      if (anchorMonth <= 2 && m >= 11) yr -= 1;
+      else if (anchorMonth >= 11 && m <= 2) yr += 1;
+      return `${yr}-${String(m).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
+    }
+
+    function buildHistoryFromSeriesData(dataObj) {
+      const anchor = resolveAnchorDateStr(dataObj);
+      const out = [];
+      ['beef', 'pork'].forEach(sp => {
+        const s = dataObj && dataObj[sp];
+        if (!s || !Array.isArray(s.dates)) return;
+        const ws = s.wholesale || [];
+        const rs = s.retail || [];
+        const hs = s.marketHeads || [];
+        s.dates.forEach((rawD, i) => {
+          const iso = resolveIsoDateClient(rawD, anchor);
+          if (!iso) return;
+          const w = ws[i] ?? null;
+          const r = rs[i] ?? null;
+          const h = hs[i] ?? null;
+          if (w === null && r === null && h === null) return;
+          out.push({
+            date: iso,
+            species: sp,
+            price_avg: w,
+            head_count: h,
+            retail_price: r,
+            updated_at: dataObj.updatedAt || ''
+          });
+        });
+      });
+      return out;
+    }
+
+    function mergePriceHistory(primary, fallback) {
+      const map = new Map();
+      const ingest = (arr) => {
+        if (!Array.isArray(arr)) return;
+        arr.forEach(rec => {
+          if (!rec || !/^\d{4}-\d{2}-\d{2}$/.test(rec.date || '') || (rec.species !== 'beef' && rec.species !== 'pork')) return;
+          const key = `${rec.date}::${rec.species}`;
+          const prev = map.get(key);
+          const w = rec.price_avg !== undefined && rec.price_avg !== null ? Number(rec.price_avg) : null;
+          const h = rec.head_count !== undefined && rec.head_count !== null && Number(rec.head_count) > 0 ? Number(rec.head_count) : null;
+          const r = rec.retail_price !== undefined && rec.retail_price !== null ? Number(rec.retail_price) : null;
+          if (!prev) {
+            map.set(key, {
+              date: rec.date,
+              species: rec.species,
+              price_avg: (w !== null && Number.isFinite(w)) ? w : null,
+              head_count: (h !== null && Number.isFinite(h)) ? h : null,
+              retail_price: (r !== null && Number.isFinite(r)) ? r : null,
+              updated_at: rec.updated_at || ''
+            });
+          } else {
+            if (prev.price_avg === null && w !== null && Number.isFinite(w)) prev.price_avg = w;
+            if (prev.head_count === null && h !== null && Number.isFinite(h)) prev.head_count = h;
+            if (prev.retail_price === null && r !== null && Number.isFinite(r)) prev.retail_price = r;
+            if (!prev.updated_at && rec.updated_at) prev.updated_at = rec.updated_at;
+          }
+        });
+      };
+      ingest(primary);
+      ingest(fallback);
+      return Array.from(map.values()).sort((a, b) => a.date.localeCompare(b.date) || a.species.localeCompare(b.species));
+    }
+
+    function getEffectivePriceHistory() {
+      const fromLatest = buildHistoryFromSeriesData(state.data);
+      return mergePriceHistory(state.priceHistory, fromLatest);
+    }
+
+    function getAvailableHistoryBounds(history) {
+      const dates = Array.from(new Set((history || []).map(r => r.date))).sort();
+      return {
+        dates,
+        minDate: dates[0] || '',
+        maxDate: dates[dates.length - 1] || '',
+        dayCount: dates.length
+      };
+    }
+
+    function applyPricePreset(preset, bounds) {
+      const b = bounds || getAvailableHistoryBounds(getEffectivePriceHistory());
+      state.pricePreset = preset;
+      if (!b.maxDate) {
+        state.chartStartDate = '';
+        state.chartEndDate = '';
+        return;
+      }
+      const endDate = b.maxDate;
+      let startDate = b.minDate;
+      if (preset === '7d') {
+        const cand = addDaysStr(endDate, -6);
+        startDate = cand < b.minDate ? b.minDate : cand;
+      } else if (preset === '1m') {
+        const cand = addDaysStr(endDate, -29);
+        startDate = cand < b.minDate ? b.minDate : cand;
+      } else if (preset === '3m') {
+        const cand = addDaysStr(endDate, -89);
+        startDate = cand < b.minDate ? b.minDate : cand;
+      }
+      state.chartStartDate = startDate;
+      state.chartEndDate = endDate;
+      const startEl = document.getElementById('chartStartDate');
+      const endEl = document.getElementById('chartEndDate');
+      if (startEl) startEl.value = startDate;
+      if (endEl) endEl.value = endDate;
+    }
+
+    function computeHighlightMeta(values, weekKeys, isWeekly, headCounts) {
+      const validIndices = [];
+      for (let i = 0; i < values.length; i++) {
+        if (values[i] !== null && values[i] !== undefined) validIndices.push(i);
+      }
+      const latestIdx = validIndices.length ? validIndices[validIndices.length - 1] : -1;
+      const repSet = new Set();
+
+      if (validIndices.length >= 3) {
+        if (isWeekly) {
+          const step = validIndices.length <= 6 ? 2 : Math.max(2, Math.ceil(validIndices.length / 4));
+          for (let pos = validIndices.length - 1 - step; pos >= 0; pos -= step) {
+            repSet.add(validIndices[pos]);
+          }
+        } else if (values.length > 10) {
+          const byWeek = new Map();
+          validIndices.forEach(idx => {
+            const wk = weekKeys[idx];
+            if (!byWeek.has(wk)) byWeek.set(wk, []);
+            byWeek.get(wk).push(idx);
+          });
+          const candidates = [];
+          byWeek.forEach(idxs => {
+            let best = idxs[idxs.length - 1];
+            if (Array.isArray(headCounts)) {
+              let maxH = -1;
+              idxs.forEach(idx => {
+                const h = Number(headCounts[idx] || 0);
+                if (h > maxH) {
+                  maxH = h;
+                  best = idx;
+                }
+              });
+            }
+            candidates.push(best);
+          });
+          let lastPicked = latestIdx;
+          for (let i = candidates.length - 1; i >= 0; i--) {
+            const c = candidates[i];
+            if (Math.abs(lastPicked - c) >= 4) {
+              repSet.add(c);
+              lastPicked = c;
+            }
+          }
+        }
+      }
+      return { latestIdx, repSet };
+    }
+
+    function buildDualLineChart(canvasId, prevInst, labels, leftLabel, leftData, leftColor, rightLabel, rightData, rightColor, opts = {}) {
       const canvas = document.getElementById(canvasId);
       if (!canvas) return prevInst;
       if (prevInst) prevInst.destroy();
+
+      const isWeekly = Boolean(opts.isWeekly);
+      const weekKeys = opts.weekKeys || labels;
+      const tooltipTitles = opts.tooltipTitles || labels;
+      const leftMeta = opts.leftMeta || [];
+      const rightMeta = opts.rightMeta || [];
+      const leftEmoji = opts.leftEmoji || '🐄';
+      const rightEmoji = opts.rightEmoji || '🐷';
+
+      const narrow = isNarrowChartScreen();
+      const leftHl = computeHighlightMeta(leftData, weekKeys, isWeekly, opts.leftHeads);
+      const rightHl = computeHighlightMeta(rightData, weekKeys, isWeekly, opts.rightHeads);
+
+      const makePointStyleFn = (emoji, color, hl) => (ctx) => {
+        if (narrow) return 'circle';
+        if (ctx.active) return getEmojiMarkerCanvas(emoji, 26, color);
+        if (ctx.dataIndex === hl.latestIdx) return getEmojiMarkerCanvas(emoji, 25, color);
+        if (hl.repSet.has(ctx.dataIndex)) return getEmojiMarkerCanvas(emoji, 20, color);
+        return 'circle';
+      };
+
+      const makePointRadiusFn = (dataArr, hl) => (ctx) => {
+        const v = dataArr[ctx.dataIndex];
+        if (v === null || v === undefined) return 0;
+        if (narrow) return 2.8;
+        if (ctx.active) return 14;
+        if (ctx.dataIndex === hl.latestIdx) return 13;
+        if (hl.repSet.has(ctx.dataIndex)) return 10.5;
+        return isWeekly ? 3.5 : 2.6;
+      };
+
+      const makeTooltipLabel = (c) => {
+        if (c.parsed.y === null || c.parsed.y === undefined) return '';
+        const base = `${c.dataset.label}: ${Math.round(c.parsed.y).toLocaleString('ko-KR')}원/kg`;
+        const meta = c.datasetIndex === 0 ? leftMeta[c.dataIndex] : rightMeta[c.dataIndex];
+        return meta ? `${base} (${meta})` : base;
+      };
+
       return new Chart(canvas.getContext('2d'), {
         type: 'line',
         data: {
@@ -1606,10 +2025,16 @@
               data: leftData,
               borderColor: leftColor,
               backgroundColor: leftColor + '22',
+              pointBackgroundColor: leftColor,
+              pointBorderColor: '#ffffff',
+              pointBorderWidth: 1,
+              pointHoverBorderWidth: 0,
               borderWidth: 2.5,
               tension: 0.25,
               spanGaps: true,
-              pointRadius: 3.5,
+              pointStyle: makePointStyleFn(leftEmoji, leftColor, leftHl),
+              pointRadius: makePointRadiusFn(leftData, leftHl),
+              pointHoverRadius: narrow ? 5.5 : 14,
               yAxisID: 'y'
             },
             {
@@ -1617,11 +2042,17 @@
               data: rightData,
               borderColor: rightColor,
               backgroundColor: rightColor + '22',
+              pointBackgroundColor: rightColor,
+              pointBorderColor: '#ffffff',
+              pointBorderWidth: 1,
+              pointHoverBorderWidth: 0,
               borderWidth: 2.5,
               borderDash: [4, 3],
               tension: 0.25,
               spanGaps: true,
-              pointRadius: 3.5,
+              pointStyle: makePointStyleFn(rightEmoji, rightColor, rightHl),
+              pointRadius: makePointRadiusFn(rightData, rightHl),
+              pointHoverRadius: narrow ? 5.5 : 14,
               yAxisID: 'y1'
             }
           ]
@@ -1629,61 +2060,315 @@
         options: {
           responsive: true,
           maintainAspectRatio: false,
+          layout: {
+            padding: { top: narrow ? 6 : 16, right: narrow ? 6 : 16, left: 2, bottom: 2 }
+          },
           interaction: { mode: 'index', intersect: false },
           plugins: {
-            legend: { position: 'bottom', labels: { boxWidth: 10, font: { size: 11 } } },
+            legend: {
+              position: 'bottom',
+              labels: { boxWidth: 12, boxHeight: 3, font: { size: 11 } }
+            },
             tooltip: {
               callbacks: {
-                label: (c) => c.parsed.y !== null ? `${c.dataset.label}: ${Math.round(c.parsed.y).toLocaleString('ko-KR')}원/kg` : ''
+                title: (items) => {
+                  if (!items || !items.length) return '';
+                  const idx = items[0].dataIndex;
+                  return tooltipTitles[idx] || items[0].label || '';
+                },
+                label: makeTooltipLabel
               }
             }
           },
           scales: {
+            x: {
+              ticks: {
+                font: { size: 10 },
+                maxRotation: 0,
+                autoSkip: true,
+                maxTicksLimit: isWeekly ? 6 : 7
+              },
+              grid: { display: false }
+            },
             y: {
               position: 'left',
+              border: { color: leftColor, width: 1.5 },
               grid: { color: '#f1f5f9' },
-              ticks: { font: { size: 10 }, callback: v => v.toLocaleString('ko-KR') }
+              ticks: { color: leftColor, font: { size: 10, weight: '600' }, callback: v => v.toLocaleString('ko-KR') }
             },
             y1: {
               position: 'right',
+              border: { color: rightColor, width: 1.5 },
               grid: { drawOnChartArea: false },
-              ticks: { font: { size: 10 }, callback: v => v.toLocaleString('ko-KR') }
+              ticks: { color: rightColor, font: { size: 10, weight: '600' }, callback: v => v.toLocaleString('ko-KR') }
             }
           }
         }
       });
     }
 
-    function renderThreeCharts() {
-      const beef = state.data.beef;
-      const pork = state.data.pork;
-      const labels = Array.from(new Set([...(beef.dates || []), ...(pork.dates || [])])).sort();
+    function aggregateDailyPriceRows(dates, byDateBeef, byDatePork) {
+      const bW = dates.map(d => byDateBeef.get(d)?.price_avg ?? null);
+      const pW = dates.map(d => byDatePork.get(d)?.price_avg ?? null);
+      const bH = dates.map(d => byDateBeef.get(d)?.head_count ?? null);
+      const pH = dates.map(d => byDatePork.get(d)?.head_count ?? null);
+      const bR = dates.map(d => byDateBeef.get(d)?.retail_price ?? null);
+      const pR = dates.map(d => byDatePork.get(d)?.retail_price ?? null);
 
-      const align = (ds, key) => labels.map(d => {
-        const idx = (ds.dates || []).indexOf(d);
-        return idx >= 0 ? ds[key][idx] : null;
-      });
-
-      const bW = align(beef, 'wholesale');
-      const pW = align(pork, 'wholesale');
-      const bR = align(beef, 'retail');
-      const pR = align(pork, 'retail');
+      const bWMeta = bH.map(h => h ? `${h.toLocaleString('ko-KR')}두` : '');
+      const pWMeta = pH.map(h => h ? `${h.toLocaleString('ko-KR')}두` : '');
 
       // 주말·공휴일 등 도매 경락 휴장일에도 직전 유효 매입단가를 이어받아 소매-매입 차이 추이가 끊기지 않게 계산
       let lastBW = bW.find(v => v !== null) ?? null;
-      const bSpread = labels.map((_, i) => {
+      const bSpread = dates.map((_, i) => {
         if (bW[i] !== null) lastBW = bW[i];
         return (bR[i] !== null && lastBW !== null) ? (bR[i] - lastBW) : null;
       });
       let lastPW = pW.find(v => v !== null) ?? null;
-      const pSpread = labels.map((_, i) => {
+      const pSpread = dates.map((_, i) => {
         if (pW[i] !== null) lastPW = pW[i];
         return (pR[i] !== null && lastPW !== null) ? (pR[i] - lastPW) : null;
       });
 
-      chartWholesaleInst = buildDualLineChart('chartWholesale', chartWholesaleInst, labels, '한우 매입가', bW, '#047857', '한돈 매입가', pW, '#e11d48');
-      chartRetailInst = buildDualLineChart('chartRetail', chartRetailInst, labels, '한우 등심 소매가', bR, '#d97706', '한돈 삼겹살 소매가', pR, '#0284c7');
-      chartSpreadInst = buildDualLineChart('chartSpread', chartSpreadInst, labels, '한우 단가차이', bSpread, '#4f46e5', '한돈 단가차이', pSpread, '#7c3aed');
+      return {
+        labels: dates.map(formatShortIsoLabel),
+        weekKeys: dates.map(getWeekStartMonday),
+        tooltipTitles: dates,
+        bW, pW, bH, pH, bWMeta, pWMeta,
+        bR, pR,
+        bSpread, pSpread
+      };
+    }
+
+    function aggregateWeeklyPriceRows(dates, byDateBeef, byDatePork) {
+      const buckets = new Map();
+      dates.forEach(d => {
+        const wk = getWeekStartMonday(d);
+        if (!buckets.has(wk)) buckets.set(wk, []);
+        buckets.get(wk).push(d);
+      });
+      const weekStarts = Array.from(buckets.keys()).sort();
+
+      const calcWholesaleWeek = (dayList, byDate) => {
+        let weightedSum = 0;
+        let headSum = 0;
+        let simpleSum = 0;
+        let priceDays = 0;
+        dayList.forEach(d => {
+          const rec = byDate.get(d);
+          if (!rec || rec.price_avg === null || rec.price_avg === undefined) return;
+          const p = Number(rec.price_avg);
+          const h = rec.head_count ? Number(rec.head_count) : 0;
+          simpleSum += p;
+          priceDays += 1;
+          if (h > 0) {
+            weightedSum += p * h;
+            headSum += h;
+          }
+        });
+        if (priceDays === 0) return { price: null, heads: null, meta: '', method: 'none' };
+        if (headSum > 0) {
+          const wp = Math.round(weightedSum / headSum);
+          return {
+            price: wp,
+            heads: headSum,
+            meta: `가중평균 · ${priceDays}일 · ${headSum.toLocaleString('ko-KR')}두`,
+            method: 'weighted'
+          };
+        }
+        return {
+          price: Math.round(simpleSum / priceDays),
+          heads: null,
+          meta: `단순평균 · ${priceDays}일 · 두수 미제공`,
+          method: 'simple'
+        };
+      };
+
+      const calcRetailWeek = (dayList, byDate) => {
+        let sum = 0;
+        let cnt = 0;
+        dayList.forEach(d => {
+          const rec = byDate.get(d);
+          if (!rec || rec.retail_price === null || rec.retail_price === undefined) return;
+          sum += Number(rec.retail_price);
+          cnt += 1;
+        });
+        if (cnt === 0) return { price: null, meta: '' };
+        return { price: Math.round(sum / cnt), meta: `단순평균 · ${cnt}일` };
+      };
+
+      const bW = [], pW = [], bH = [], pH = [], bWMeta = [], pWMeta = [];
+      const bR = [], pR = [], bRMeta = [], pRMeta = [];
+      const tooltipTitles = [];
+      let usedSimpleFallback = false;
+
+      weekStarts.forEach(wk => {
+        const dayList = buckets.get(wk);
+        const bw = calcWholesaleWeek(dayList, byDateBeef);
+        const pw = calcWholesaleWeek(dayList, byDatePork);
+        const br = calcRetailWeek(dayList, byDateBeef);
+        const pr = calcRetailWeek(dayList, byDatePork);
+        if (bw.method === 'simple' || pw.method === 'simple') usedSimpleFallback = true;
+        bW.push(bw.price); pW.push(pw.price);
+        bH.push(bw.heads); pH.push(pw.heads);
+        bWMeta.push(bw.meta); pWMeta.push(pw.meta);
+        bR.push(br.price); pR.push(pr.price);
+        bRMeta.push(br.meta); pRMeta.push(pr.meta);
+        tooltipTitles.push(`${wk} ~ ${formatIsoUTC(parseIsoUTC(wk) + 6 * 86400000)} (${dayList[0].slice(5)}~${dayList[dayList.length - 1].slice(5)})`);
+      });
+
+      let lastBW = bW.find(v => v !== null) ?? null;
+      const bSpread = weekStarts.map((_, i) => {
+        if (bW[i] !== null) lastBW = bW[i];
+        return (bR[i] !== null && lastBW !== null) ? (bR[i] - lastBW) : null;
+      });
+      let lastPW = pW.find(v => v !== null) ?? null;
+      const pSpread = weekStarts.map((_, i) => {
+        if (pW[i] !== null) lastPW = pW[i];
+        return (pR[i] !== null && lastPW !== null) ? (pR[i] - lastPW) : null;
+      });
+
+      return {
+        labels: weekStarts.map(formatWeekRangeLabel),
+        weekKeys: weekStarts,
+        tooltipTitles,
+        bW, pW, bH, pH, bWMeta, pWMeta,
+        bR, pR, bRMeta, pRMeta,
+        bSpread, pSpread,
+        usedSimpleFallback
+      };
+    }
+
+    function updatePriceFilterControls(bounds) {
+      document.querySelectorAll('.price-preset-btn').forEach(btn => {
+        const active = btn.dataset.pricePreset === state.pricePreset;
+        btn.className = active
+          ? 'price-preset-btn px-2.5 py-1 rounded-lg text-xs font-bold border border-emerald-600 bg-emerald-600 text-white transition'
+          : 'price-preset-btn px-2.5 py-1 rounded-lg text-xs font-semibold border border-slate-200 bg-white text-slate-600 hover:bg-slate-50 transition';
+      });
+      document.querySelectorAll('.chart-agg-btn').forEach(btn => {
+        const active = btn.dataset.chartAgg === state.chartAggMode;
+        btn.className = active
+          ? 'chart-agg-btn px-2 py-1 rounded-md font-bold bg-white text-slate-900 shadow-xs transition'
+          : 'chart-agg-btn px-2 py-1 rounded-md font-semibold text-slate-500 transition';
+      });
+      const infoEl = document.getElementById('chartRangeInfo');
+      if (infoEl) {
+        infoEl.textContent = bounds.dayCount > 0
+          ? `보유 누적 데이터: ${bounds.minDate} ~ ${bounds.maxDate} (총 ${bounds.dayCount}일)`
+          : '보유 누적 데이터 없음';
+      }
+      const startEl = document.getElementById('chartStartDate');
+      const endEl = document.getElementById('chartEndDate');
+      if (startEl && state.chartStartDate && startEl.value !== state.chartStartDate) startEl.value = state.chartStartDate;
+      if (endEl && state.chartEndDate && endEl.value !== state.chartEndDate) endEl.value = state.chartEndDate;
+    }
+
+    function renderThreeCharts() {
+      const history = getEffectivePriceHistory();
+      const bounds = getAvailableHistoryBounds(history);
+
+      if (!state.chartStartDate || !state.chartEndDate) {
+        applyPricePreset(state.pricePreset || '1m', bounds);
+      }
+      updatePriceFilterControls(bounds);
+
+      const startD = state.chartStartDate || bounds.minDate;
+      const endD = state.chartEndDate || bounds.maxDate;
+
+      const byDateBeef = new Map();
+      const byDatePork = new Map();
+      history.forEach(rec => {
+        if ((startD && rec.date < startD) || (endD && rec.date > endD)) return;
+        if (rec.species === 'beef') byDateBeef.set(rec.date, rec);
+        if (rec.species === 'pork') byDatePork.set(rec.date, rec);
+      });
+
+      const filteredDates = Array.from(new Set([...byDateBeef.keys(), ...byDatePork.keys()])).sort();
+      const emptyEl = document.getElementById('chartEmptyNotice');
+      if (emptyEl) emptyEl.classList.toggle('hidden', filteredDates.length > 0);
+
+      const sTs = parseIsoUTC(startD);
+      const eTs = parseIsoUTC(endD);
+      const spanDays = (sTs !== null && eTs !== null && eTs >= sTs) ? (Math.round((eTs - sTs) / 86400000) + 1) : filteredDates.length;
+
+      // 매입단가 추이는 기본(자동) 보기에서 14일 초과 시 주간(7일) 단위 집계로 표시
+      const wholesaleWeekly = state.chartAggMode === 'weekly' || (state.chartAggMode === 'auto' && spanDays > 14);
+      const otherWeekly = state.chartAggMode === 'weekly' || (state.chartAggMode === 'auto' && spanDays > 45);
+
+      const daily = aggregateDailyPriceRows(filteredDates, byDateBeef, byDatePork);
+      const weekly = aggregateWeeklyPriceRows(filteredDates, byDateBeef, byDatePork);
+
+      const wSrc = wholesaleWeekly ? weekly : daily;
+      const oSrc = otherWeekly ? weekly : daily;
+
+      const wBadge = document.getElementById('chartWholesaleUnitBadge');
+      const wMeta = document.getElementById('chartWholesaleMeta');
+      if (wBadge) wBadge.textContent = wholesaleWeekly ? '주간(7일)' : '일별';
+      if (wMeta) {
+        wMeta.textContent = wholesaleWeekly
+          ? (weekly.usedSimpleFallback ? '경락두수 가중평균(일부 단순평균) · 원/kg' : '경락두수 가중평균 · 원/kg')
+          : '일별 경락평균 · 원/kg';
+      }
+
+      const rBadge = document.getElementById('chartRetailUnitBadge');
+      const rMeta = document.getElementById('chartRetailMeta');
+      if (rBadge) rBadge.textContent = otherWeekly ? '주간(7일)' : '일별';
+      if (rMeta) rMeta.textContent = otherWeekly ? '주간 단순평균 · 원/kg' : '일별 시세 · 원/kg';
+
+      const sBadge = document.getElementById('chartSpreadUnitBadge');
+      const sMeta = document.getElementById('chartSpreadMeta');
+      if (sBadge) sBadge.textContent = otherWeekly ? '주간(7일)' : '일별';
+      if (sMeta) sMeta.textContent = otherWeekly ? '주간 평균차 · 원/kg' : '일별 차이 · 원/kg';
+
+      lastChartNarrowState = isNarrowChartScreen();
+
+      chartWholesaleInst = buildDualLineChart(
+        'chartWholesale', chartWholesaleInst, wSrc.labels,
+        '한우 매입가', wSrc.bW, '#047857',
+        '한돈 매입가', wSrc.pW, '#e11d48',
+        {
+          isWeekly: wholesaleWeekly,
+          weekKeys: wSrc.weekKeys,
+          tooltipTitles: wSrc.tooltipTitles,
+          leftMeta: wSrc.bWMeta,
+          rightMeta: wSrc.pWMeta,
+          leftHeads: wSrc.bH,
+          rightHeads: wSrc.pH,
+          leftEmoji: '🐄',
+          rightEmoji: '🐷'
+        }
+      );
+
+      chartRetailInst = buildDualLineChart(
+        'chartRetail', chartRetailInst, oSrc.labels,
+        '한우 등심 소매가', oSrc.bR, '#d97706',
+        '한돈 삼겹살 소매가', oSrc.pR, '#0284c7',
+        {
+          isWeekly: otherWeekly,
+          weekKeys: oSrc.weekKeys,
+          tooltipTitles: oSrc.tooltipTitles,
+          leftMeta: otherWeekly ? weekly.bRMeta : [],
+          rightMeta: otherWeekly ? weekly.pRMeta : [],
+          leftEmoji: '🐄',
+          rightEmoji: '🐷'
+        }
+      );
+
+      chartSpreadInst = buildDualLineChart(
+        'chartSpread', chartSpreadInst, oSrc.labels,
+        '한우 단가차이', oSrc.bSpread, '#4f46e5',
+        '한돈 단가차이', oSrc.pSpread, '#7c3aed',
+        {
+          isWeekly: otherWeekly,
+          weekKeys: oSrc.weekKeys,
+          tooltipTitles: oSrc.tooltipTitles,
+          leftMeta: otherWeekly ? oSrc.weekKeys.map(() => '주간 소매-매입차') : [],
+          rightMeta: otherWeekly ? oSrc.weekKeys.map(() => '주간 소매-매입차') : [],
+          leftEmoji: '🐄',
+          rightEmoji: '🐷'
+        }
+      );
     }
 
     function renderInventoryList() {
@@ -2604,6 +3289,52 @@
         renderPriceDashboard();
       });
 
+      document.querySelectorAll('.price-preset-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          applyPricePreset(btn.dataset.pricePreset);
+          renderThreeCharts();
+        });
+      });
+
+      document.querySelectorAll('.chart-agg-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.chartAggMode = btn.dataset.chartAgg;
+          renderThreeCharts();
+        });
+      });
+
+      const onCustomDateChange = () => {
+        const startEl = document.getElementById('chartStartDate');
+        const endEl = document.getElementById('chartEndDate');
+        if (!startEl || !endEl) return;
+        let s = startEl.value;
+        let e = endEl.value;
+        if (s && e && s > e) {
+          const tmp = s;
+          s = e;
+          e = tmp;
+          startEl.value = s;
+          endEl.value = e;
+        }
+        state.pricePreset = 'custom';
+        state.chartStartDate = s;
+        state.chartEndDate = e;
+        renderThreeCharts();
+      };
+      document.getElementById('chartStartDate')?.addEventListener('change', onCustomDateChange);
+      document.getElementById('chartEndDate')?.addEventListener('change', onCustomDateChange);
+
+      let chartResizeTimer = null;
+      window.addEventListener('resize', () => {
+        clearTimeout(chartResizeTimer);
+        chartResizeTimer = setTimeout(() => {
+          if (state.activeTab !== 'prices') return;
+          if (isNarrowChartScreen() !== lastChartNarrowState) {
+            renderThreeCharts();
+          }
+        }, 150);
+      });
+
       document.getElementById('btnGoToCalc').addEventListener('click', () => {
         const ds = state.data[state.species];
         const w = getLastValid(ds.wholesale).value;
@@ -3095,6 +3826,7 @@
               state.data.rentals = [...userKept, ...cleanedIncoming];
             }
             persistState();
+            if (state.pricePreset !== 'custom') applyPricePreset(state.pricePreset || '1m');
             renderPriceDashboard();
             renderRentals();
             showToast('최신 수집 JSON 데이터를 불러왔습니다.');
@@ -3310,11 +4042,26 @@
               );
               state.data.rentals = [...userKept, ...cleanedIncoming];
             }
+            if (state.pricePreset !== 'custom') applyPricePreset(state.pricePreset || '1m');
             renderPriceDashboard();
             renderRentals();
           }
         } catch (e) {
           // Stay on bundled initial snapshot
+        }
+        try {
+          const phRes = await fetch('./data/price_history.json?t=' + Date.now());
+          if (phRes.ok) {
+            const phJson = await phRes.json();
+            const records = Array.isArray(phJson?.records) ? phJson.records : (Array.isArray(phJson) ? phJson : []);
+            if (records.length > 0) {
+              state.priceHistory = mergePriceHistory(records, buildHistoryFromSeriesData(state.data));
+              if (state.pricePreset !== 'custom') applyPricePreset(state.pricePreset || '1m');
+              if (state.activeTab === 'prices') renderThreeCharts();
+            }
+          }
+        } catch (e) {
+          // History file optional; falls back to latest.json series
         }
         try {
           const hRes = await fetch('./data/scrape_health.json?t=' + Date.now());

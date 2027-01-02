@@ -24,7 +24,7 @@ python scripts/parse_prices.py
 echo ==============================================
 echo [4/4] GitHub Pages로 최신 데이터 자동 업로드 중...
 echo ==============================================
-git add data/latest.json config/all_coops.json
+git add data/latest.json data/price_history.json config/all_coops.json
 git commit -m "chore: update meat prices & rental notices" 2>nul
 git push
 
